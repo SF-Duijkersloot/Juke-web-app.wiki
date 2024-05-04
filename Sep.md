@@ -28,6 +28,12 @@ _Herhaal deze structuur voor elke projectweek_
 ## Week 8
 
 # Technisch onderzoek
+## Spotify API OAuth (& Endpoints)
+* Ik heb mijzelf verdiept in de Spotify Web API, met name hoe de autorisatie werkt end ook een eerste duik in de verschillende endpoints.
+* Voor dit onderzoek heb ik de Spotify developer documentatie gebruikt: https://developer.spotify.com/documentation/web-api
+* Uit mijn onderzoek is gebleken dat spotify een zeer uitgebreide documentatie heeft, wat erg fijn was en mij enorm heeft geholpen met het uitvinden van hoe alles werkt. Daarnaast heb ik een werkend protoype kunnen maken waar de gebruiker zich verifiërd en vervolgens een lijst van aanbevolen nummers krijgen (voor nu in de console), die gebaseert is op de top 5 nummers van de gebruiker. Dit idee lijkt erg op ons concept voor de app, dus dit heeft veel waarde voor ons team, zodat we weten dat we verder kunnen gaan met dit concept.
+Link naar de demo GitHub repo: https://github.com/SF-Duijkersloot/spotify-api-test
+
 ## Naam onderwerp
 Beschrijf het volgende:
 * Welk technisch onderwerp heb je onderzocht?
@@ -36,7 +42,6 @@ Beschrijf het volgende:
 * Welke alternatieve oplossingen heb je onderzocht? Denk bv aan verschillende libraries of modules, frontend of backend oplossingen, verschillende manieren om je data te organiseren etc.
 * Welke oplossing heb je gekozen en waarom?
 
-## Naam onderwerp
 ## Naam onderwerp
 _Vul naar behoefte aan met meer onderwerpen_
 
