@@ -1,7 +1,17 @@
-_Elk teamlid maakt een eigen persoonlijke pagina._
-
 # Verslag per week
 ## Week 3
+### Wat heb ik deze week gedaan per competentie?
+Orienteren en begrijpen -> Ik heb deze week op mijzelf onderzoek gedaan naar de OAuth van spotify en de diverse endpoints die hun Web API heeft, meer info is te vinden bij het [onderzoek](##spotify-api-oauth-(&-Endpoints)). Daarnaast heb ik verder de volgende tutorials gevolgd om github beter te begrijpen/leren: [Github crashcourse](https://www.youtube.com/watch?v=RGOj5yH7evk)
+\
+Prototpyen en uitwerken -> Ik heb een werkend prototype gemaakt waarin ik kan verbinden met de Spotify Web API met de OAuth. In dit prototype krijg ik ook wat nummers aanbevolen, op basis van artiesten en nummers die ik heb aangegeven. Op dit principe gaat onze app werken. Meer info bij het [onderzoek](##spotify-api-oauth-(&-Endpoints))
+
+### Welke hulpvragen heb ik?
+Deze week nog niks.
+
+### Welke feedbackvragen heb ik?
+- (Team) Is het concept wat jullie ook voor ogen hadden?
+
+## Week 4
 ### Wat heb ik deze week gedaan per competentie?
 Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
 
@@ -13,14 +23,6 @@ Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je
 
 ### Welke feedback heb ik ontvangen?
 Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
-
-## Week 4
-_Herhaal deze structuur voor elke projectweek_
-
-### Wat heb ik deze week gedaan per competentie?
-### Welke hulpvragen heb ik?
-### Welke feedbackvragen heb ik?
-### Welke feedback heb ik ontvangen?
 
 ## Week 5
 ## Week 6
