@@ -1,5 +1,4 @@
 # Beschrijving van mogelijke concepten
-Beschrijf (tenminste drie) verschillende ideeën en concepten voor een matching applicatie die jullie kunnen bouwen. 
 
 ### Muziek ontdekkings app
 Met deze app kunnen muziekliefhebbers nieuwe muziek ontdekken, gebaseert op hun muziek smaak. Dit doen we door de account te linken aan de gebruiker's Spotify, hiermee heeft de app meteen in goed inzicht over de de muziek smaak en geschiedenis van de gebruiker. Vervolgens kunnen de gebruikers als een soort tinder swipen op de muziek wat ze wel of niet leuk vinden. Ook zou het mooi zijn om ervoor te zorgen dat je nieuwe nummers kan zoeken op basis van artiesten, genres of gewoon een bepaald nummer. Zo geven we de gebruikers veel vrijheid om nieuwe muziek te ontdekken op basis van hun eigen voorkeuren.
@@ -11,9 +10,8 @@ Een app die de gebruikers helpt om reisgezelschap te zoeken voor hun volgende av
 Deze app koppelt taalstudenten aan moedertaalsprekers voor conversatie en taaluitwisseling op basis van gedeelde interessegebieden en beschikbaarheid. Gebruikers geven aan welke talen ze willen leren en welke ze kunnen onderwijzen, waarna ze gematcht worden op basis van hun taalniveau. Dit biedt studenten praktijkervaring en de mogelijkheid om direct met moedertaalsprekers te oefenen, terwijl taaldocenten anderen kunnen helpen en hun eigen kennis kunnen delen.
 
 # Onderbouwde keuze voor definitief concept
-Welk concept gaan jullie verder uitwerken en waarom is dit concept gekozen?
+Ons definitieve concept wordt de **Muziek ontdekkings app**, wij gaan door met dit concept omdat het ten eerste ook relevant is voor ons...
 
-## Muziek ontdekkings app
 #### Mogelijke naam: SoundScout
 
 # Beschrijving van de doelgroep
