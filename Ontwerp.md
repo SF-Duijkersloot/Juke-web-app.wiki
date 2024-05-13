@@ -1,24 +1,40 @@
 # Beschrijving van mogelijke concepten
 Beschrijf (tenminste drie) verschillende ideeën en concepten voor een matching applicatie die jullie kunnen bouwen. 
 
-Je kunt hierbij gebruik maken van de volgende CMD methods:
-* [https://cmdmethods.nl/cards/stepping-stones/concept](https://cmdmethods.nl/cards/stepping-stones/concept)
-* [https://cmdmethods.nl/cards/workshop/ideation](https://cmdmethods.nl/cards/workshop/ideation)
+### Muziek ontdekkings app
+Met deze app kunnen muziekliefhebbers nieuwe muziek ontdekken, gebaseert op hun muziek smaak. Dit doen we door de account te linken aan de gebruiker's Spotify, hiermee heeft de app meteen in goed inzicht over de de muziek smaak en geschiedenis van de gebruiker. Vervolgens kunnen de gebruikers als een soort tinder swipen op de muziek wat ze wel of niet leuk vinden. Ook zou het mooi zijn om ervoor te zorgen dat je nieuwe nummers kan zoeken op basis van artiesten, genres of gewoon een bepaald nummer. Zo geven we de gebruikers veel vrijheid om nieuwe muziek te ontdekken op basis van hun eigen voorkeuren.
+
+### Reisbuddy matchmaker
+Een app die de gebruikers helpt om reisgezelschap te zoeken voor hun volgende avontuur. Gebruikers kunnen hun reisplannen en interesses delen, zoals bestemmingen, reisdata, activiteiten die ze willen doen, budget en reisstijl (bijvoorbeeld avontuurlijk, cultureel, ontspannend). Op basis van deze informatie zoekt de app naar potentiële reisbuddies die overeenkomende plannen en interesses hebben. Gebruikers kunnen profielen bekijken, chatten en mogelijk afspreken om samen te reizen als ze een goede match vinden.
+
+### Taaluitwisselingsplatform
+Deze app koppelt taalstudenten aan moedertaalsprekers voor conversatie en taaluitwisseling op basis van gedeelde interessegebieden en beschikbaarheid. Gebruikers geven aan welke talen ze willen leren en welke ze kunnen onderwijzen, waarna ze gematcht worden op basis van hun taalniveau. Dit biedt studenten praktijkervaring en de mogelijkheid om direct met moedertaalsprekers te oefenen, terwijl taaldocenten anderen kunnen helpen en hun eigen kennis kunnen delen.
 
 # Onderbouwde keuze voor definitief concept
 Welk concept gaan jullie verder uitwerken en waarom is dit concept gekozen?
 
-# Beschrijving van de doelgroep
-Beschrijf je doelgroep:
-* wat weten jullie over deze personen?
-* wat zijn hun wensen, doelen en uitdagingen?
-* is online meer informatie over onderzoek over deze doelgroep te vinden?
-* kun je een aantal mensen uit de doelgroep interviewen om een beter beeld te krijgen?
+## Muziek ontdekkings app
+#### Mogelijke naam: SoundScout
 
-Je kunt hierbij gebruik maken van de volgende CMD methods:
-* [https://cmdmethods.nl/cards/stepping-stones/empathy-map](https://cmdmethods.nl/cards/stepping-stones/empathy-map)
-* [https://cmdmethods.nl/cards/field/interview](https://cmdmethods.nl/cards/field/interview)
-* [https://cmdmethods.nl/cards/field/focus-group](https://cmdmethods.nl/cards/field/focus-group)
+# Beschrijving van de doelgroep
+- Kenmerken:
+  - Leeftijd: Voornamelijk jongvolwassenen en volwassenen tussen 18 en 35 jaar.
+  - Interesses: Passie voor muziek, van casual luisteraars tot fanatieke muziekliefhebbers.
+  - Technologiegebruik: Comfortabel met het gebruik van digitale platforms zoals Spotify en mobiele apps.
+
+- Wensen en doelen:
+  - Ontdekken van nieuwe muziek: Ze willen hun muzikale horizon verbreden en nieuwe artiesten en nummers ontdekken die passen bij hun smaak en voorkeuren.
+  - Personalisatie: Ze willen graag op maat gemaakte aanbevelingen die zijn afgestemd op hun individuele luistergeschiedenis en voorkeuren.
+  - Gemak: Ze zoeken naar een eenvoudige en intuïtieve manier om nieuwe muziek te ontdekken, zonder veel tijd te hoeven besteden aan het zoeken naar geschikte nummers.
+
+- Uitdagingen:
+  - Overweldiging: Het grote aanbod van muziek kan overweldigend zijn, waardoor het moeilijk kan zijn om nieuwe artiesten en nummers te vinden die echt aanspreken.
+  - Muzikale stagnatie: Sommige gebruikers kunnen vast komen te zitten in een routine van het luisteren naar dezelfde muziekgenres of artiesten, en hebben moeite om nieuwe inspiratie op te doen.
+
+## Empathy map
+#### Voor deze doelgroep hebben wij ook een empathy map gemaakt, de empathy map is gebaseert op het huidige gedrag van de gebruiker.
+<img src="https://i.ibb.co/0Cz5Gp9/IMG-0475.jpg" width="700" alt="Empathy map">
+
 
 # Onderzoek naar vergelijkbare sites
 Welke vergelijkbare applicaties heb je bekeken? Wat voor features hebben die sites of wat lijkt daar juist te ontbreken? Wat kun je daaruit gebruiken om je eigen ontwerp te verbeteren?
