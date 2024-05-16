@@ -47,30 +47,49 @@ Welke vergelijkbare applicaties heb je bekeken? Wat voor features hebben die sit
 
 ## Apps die vergelijkbaar zijn met ons concept zijn en:
  - Spotify
- - Spotistats (Stats.fm)
+ - Stats.fm (Spotistats)
+ - Tinder
 
-### Features die wij willen overnemen van spotify:
- - Delen van de styling
+### Features die wij willen overnemen van **Spotify**:
+ - Data van Spotify (Web API)
+ - Styling baseren op die van spotify
+ - Playlists/Collections maken
 
-Je kunt hierbij gebruik maken van de volgende CMD methods:
-* [https://cmdmethods.nl/cards/library/benchmark-creation](https://cmdmethods.nl/cards/library/benchmark-creation)
-* [https://cmdmethods.nl/cards/library/best-good-and-bad-practices](https://cmdmethods.nl/cards/library/best-good-and-bad-practices)
-* [https://cmdmethods.nl/cards/library/competitive-analysis](https://cmdmethods.nl/cards/library/competitive-analysis)
+### Features die wij willen overnemen van **Stats.fm**:
+ - Visualistie en verzamelen van Spotify data
+   - Zoals: Top nummers, genres, recente activiteit op spotify
+
+### Features die wij willen overnemen van **Tinder**:
+ - Items (in ons geval nummers) laten zien in cards
+ - Het swipe systeen
+   - Rechts = Like
+   - Links = Dislike
+   - Onderin = Skip / Neutral
+
+Gebruikte CMD Methode:
+[https://cmdmethods.nl/cards/library/benchmark-creation](https://cmdmethods.nl/cards/library/benchmark-creation)
 
 # Job stories
 Beschrijf de functionaliteit die jullie willen gaan realiseren in de vorm van meerdere job stories. Zie: [https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27](https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27).
 
+ - Wanneer ik de aanvelingen van Juke ga luisteren, wil ik een korte snippet van het nummer horen, zodat ik niet lang hoef te wachten op het refrein/belangrijke stuk van het nummer.
+ - Wanneer ik een nummer hoor dat ik leuk vind tijdens het beluisteren van de Juke aanbevelingen, wil ik de optie hebben om het nummer op te slaan in mijn Spotify-afspeellijst (of makkelijk een nieuwe lijst kunnen aanmaken), zodat ik het later gemakkelijk terug kan vinden.
+ - Wanneer ik niet geïnteresseerd ben in een bepaald nummer dat wordt aanbevolen door Juke, wil ik de mogelijkheid hebben om het nummer over te slaan of af te wijzen, zodat mijn aanbevelingen beter aansluiten bij mijn smaakvoorkeuren
+ - Wanneer... , wil ik... , zodat...
+
 # Wireframes en schermontwerpen
 Maak wireframes en schermontwerpen voor de verschillende pagina's in je interface. Het kan heel nuttig zijn om, voordat je gaat coderen, van de verschillende pagina's van je site een wireflow of flowchart te maken, zodat je een goed beeld krijgt hoe de gebruiker door je site heen navigeert en hoe de verschillende onderdelen van je site met elkaar samenhangen.
 
-Je kunt hierbij gebruik maken van de volgende CMD methods:
-* [https://cmdmethods.nl/cards/workshop/sketching](https://cmdmethods.nl/cards/workshop/sketching)
-* [https://cmdmethods.nl/cards/stepping-stones/design-specification](https://cmdmethods.nl/cards/stepping-stones/design-specification)
+## Moodboard
+<img src="https://i.ibb.co/74kGtxy/moodboard.png" width="700" alt="Moodboard for the Juke web-app">
+
+### Logo ideeën
+<img src="https://i.ibb.co/TL5BYdN/Juke-logo-ideas.png" width="700" alt="Logo ideas for the Juke web-app">
+
+We hebben uiteindelijk gekozen voor een woordlogo met het font "Unbounded".
+
 
 # Stijlblad
 Leg hier gezamenlijke stijlelementen vast:
-* gebruikte kleuren en lettertypes
-* globale indeling van pagina's
-* vormgeving van buttons en andere controls
 * gezamenlijke iconen en navigatiestructuren
-* etc.
+<img src="https://i.ibb.co/dbB5ZtY/Juke-styleguide.png" width="700" alt="Styleguide for the Juke web-app">
