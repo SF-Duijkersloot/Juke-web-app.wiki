@@ -1,9 +1,9 @@
 # Verslag per week
 ## Week 3
 ### Wat heb ik deze week gedaan per competentie?
-Orienteren en begrijpen -> Ik heb deze week op mijzelf onderzoek gedaan naar de OAuth van spotify en de diverse endpoints die hun Web API heeft, meer info is te vinden bij het [onderzoek](##spotify-api-oauth-(&-Endpoints)). Daarnaast heb ik verder de volgende tutorials gevolgd om github beter te begrijpen/leren: [Github crashcourse](https://www.youtube.com/watch?v=RGOj5yH7evk)
-\
-Prototpyen en uitwerken -> Ik heb een werkend prototype gemaakt waarin ik kan verbinden met de Spotify Web API met de OAuth. In dit prototype krijg ik ook wat nummers aanbevolen, op basis van artiesten en nummers die ik heb aangegeven. Op dit principe gaat onze app werken. Meer info bij het [onderzoek](##spotify-api-oauth-(&-Endpoints))
+- **Orienteren en begrijpen** -> Ik heb deze week op mijzelf onderzoek gedaan naar de OAuth van spotify en de diverse endpoints die hun Web API heeft, meer info is te vinden bij het [onderzoek](##spotify-api-oauth-(&-Endpoints)). Daarnaast heb ik verder de volgende tutorials gevolgd om github beter te begrijpen/leren: [Github crashcourse](https://www.youtube.com/watch?v=RGOj5yH7evk)
+
+- **Prototpyen en uitwerken** -> Ik heb een werkend prototype gemaakt waarin ik kan verbinden met de Spotify Web API met de OAuth. In dit prototype krijg ik ook wat nummers aanbevolen, op basis van artiesten en nummers die ik heb aangegeven. Op dit principe gaat onze app werken. Meer info bij het [onderzoek](##spotify-api-oauth-(&-Endpoints))
 
 ### Welke hulpvragen heb ik?
 Deze week nog niks.
@@ -13,6 +13,12 @@ Deze week nog niks.
 
 ## Week 4
 ### Wat heb ik deze week gedaan per competentie?
+
+- **Verbeelden en conceptualiseren** -> Ik heb gewerkt (samen met het team) aan ons concept, wat nu Juke is geworden. Hier heb ik meegeholpen aan een moodboard, logo ideatie. Daarnaast heb ik een persona, empathy map en job stories gemaakt, wat aansluit bij ons persona en hun benodigheden. Resultaten zijn te zien op de **ontwerp pagina** (Moodboard, logo, stylesheet)
+
+- **Samen ontwerpen** -> In groepsverband hebben we gewerkt aan het design en concept van onze web-app, wat nu **Juke** gaat heten. Tijdens deze werkgroep hebben we actief feedback aan elkaar gevraagd en zijn zo samen tot een mooi en passende oplossing gekomen, resultaat hiervan is te vinden op de **ontwerp pagina** (Moodboard, logo, stylesheet)
+
+
 Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
 
 ### Welke hulpvragen heb ik?
