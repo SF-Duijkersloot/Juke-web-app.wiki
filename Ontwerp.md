@@ -42,6 +42,16 @@ Ons definitieve concept wordt de **Muziek ontdekkings app**, wij gaan door met d
 # Onderzoek naar vergelijkbare sites
 Welke vergelijkbare applicaties heb je bekeken? Wat voor features hebben die sites of wat lijkt daar juist te ontbreken? Wat kun je daaruit gebruiken om je eigen ontwerp te verbeteren?
 
+# Onderzoek naar vergelijkbare sites
+Welke vergelijkbare applicaties heb je bekeken? Wat voor features hebben die sites of wat lijkt daar juist te ontbreken? Wat kun je daaruit gebruiken om je eigen ontwerp te verbeteren?
+
+## Apps die vergelijkbaar zijn met ons concept zijn en:
+ - Spotify
+ - Spotistats (Stats.fm)
+
+### Features die wij willen overnemen van spotify:
+ - Delen van de styling
+
 Je kunt hierbij gebruik maken van de volgende CMD methods:
 * [https://cmdmethods.nl/cards/library/benchmark-creation](https://cmdmethods.nl/cards/library/benchmark-creation)
 * [https://cmdmethods.nl/cards/library/best-good-and-bad-practices](https://cmdmethods.nl/cards/library/best-good-and-bad-practices)
