@@ -12,7 +12,12 @@ Deze app koppelt taalstudenten aan moedertaalsprekers voor conversatie en taalui
 # Onderbouwde keuze voor definitief concept
 Ons definitieve concept wordt de **Muziek ontdekkings app**, wij gaan door met dit concept omdat het ten eerste ook relevant is voor ons...
 
-#### Mogelijke naam: SoundScout
+#### Mogelijke naam: 
+* SoundScout
+* Chorus
+* Resonate
+* JukeBox
+* Juke
 
 # Beschrijving van de doelgroep
 - Kenmerken:
