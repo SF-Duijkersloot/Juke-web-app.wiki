@@ -77,44 +77,49 @@ Beschrijf de functionaliteit die jullie willen gaan realiseren in de vorm van me
  - Wanneer ik niet geïnteresseerd ben in een bepaald nummer dat wordt aanbevolen door Juke, wil ik de mogelijkheid hebben om het nummer over te slaan of af te wijzen, zodat mijn aanbevelingen beter aansluiten bij mijn smaakvoorkeuren
  - Wanneer... , wil ik... , zodat...
 
-# Requirement list
-Gebruikersvereisten
+# User Requirement List
+Hieronder is onze user requirement list te zien, de verschillende requirements hebben een prioriteit gekregen door de MoSCoW methode te gebruiken.
+- **M** -> Must have
+- **S** -> Should have
+- **C** -> Could have
+- **W** -> Won't have
 
-Aanmeldings- en Gebruikersbeheer
-MH. Gebruikers moeten zich kunnen aanmelden met hun Spotify-account.
-MH. Gebruikers moeten hun profiel kunnen bekijken en bewerken.
-MH. Gebruikers moeten zich kunnen afmelden van de web-app.
+- Aanmeldings- en Gebruikersbeheer
+  - **(M)** Gebruikers moeten zich kunnen aanmelden met hun Spotify-account.
+  - **(M)** Gebruikers moeten hun profiel kunnen bekijken en bewerken.
+  - **(M)** Gebruikers moeten zich kunnen afmelden van de web-app.
 
-Muziekaanbevelingen
-MH. Aanbevelingen op Basis van Luistergeschiedenis: De web-app moet aanbevelingen doen op basis van de recente luistergeschiedenis van de gebruiker op Spotify.
-MH. Aanbevelingen op Basis van persoonlijke top Nummers: De web-app moet aanbevelingen doen op basis van de top nummers van de gebruiker op Spotify.
-CH. Populaire Aanbevelingen: De web-app moet populaire nummers aanbevelen die veel worden beluisterd door andere gebruikers met vergelijkbare smaak.
+- Muziekaanbevelingen
+  - **(M)** Aanbevelingen op Basis van Luistergeschiedenis: De web-app moet aanbevelingen doen op basis van de recente luistergeschiedenis van de gebruiker op Spotify.
+  - **(M)** Aanbevelingen op Basis van persoonlijke top Nummers: De web-app moet aanbevelingen doen op basis van de top nummers van de gebruiker op Spotify.
+  - **(C)** Populaire Aanbevelingen: De web-app moet populaire nummers aanbevelen die veel worden beluisterd door andere gebruikers met vergelijkbare smaak.
 
-Interactie met Aanbevelingen
-MH. Swipe Functie: Gebruikers moeten nummers naar rechts kunnen swipen als ze het nummer leuk vinden en naar links kunnen swipen als ze het nummer niet leuk vinden.
-MH. Nummer Opslaan: Gebruikers moeten de optie hebben om een nummer dat ze leuk vinden op te slaan in een Spotify-afspeellijst.
-MH. Nummer Overslaan: Gebruikers moeten de optie hebben om een nummer over te slaan als ze het niet leuk vinden.
+- Interactie met Aanbevelingen
+  - **(M)** Swipe Functie: Gebruikers moeten nummers naar rechts kunnen swipen als ze het nummer leuk vinden en naar links kunnen swipen als ze het nummer niet leuk vinden.
+  - **(M)** Nummer Opslaan: Gebruikers moeten de optie hebben om een nummer dat ze leuk vinden op te slaan in een Spotify-afspeellijst.
+  - **(M)** Nummer Overslaan: Gebruikers moeten de optie hebben om een nummer over te slaan als ze het niet leuk vinden.
 
-Gebruikerservaring
-MH. Zoekfunctie: Gebruikers moeten handmatig naar nummers of artiesten kunnen zoeken binnen de web-app.
-MH. Afspelen van Fragmenten: Gebruikers moeten een fragment van elk aanbevolen nummer kunnen beluisteren voordat ze besluiten het leuk te vinden of over te slaan.
-WH. Dagelijkse Aanbevelingen: De web-app moet dagelijks nieuwe aanbevelingen presenteren aan de gebruikers.
+- Gebruikerservaring
+  - **(M)** Zoekfunctie: Gebruikers moeten handmatig naar nummers of artiesten kunnen zoeken binnen de web-app.
+  - **(M)** Afspelen van Fragmenten: Gebruikers moeten een fragment van elk aanbevolen nummer kunnen beluisteren voordat ze besluiten het leuk te vinden of over te slaan.
+  - **(M)** Dagelijkse Aanbevelingen: De web-app moet dagelijks nieuwe aanbevelingen presenteren aan de gebruikers.
 
-Feedback en Optimalisatie
-WH. Feedback Functie: Gebruikers moeten feedback kunnen geven over de nauwkeurigheid van de aanbevelingen.
-CH. Voorkeuren Instellen: Gebruikers moeten hun muziekvoorkeuren kunnen instellen of aanpassen voor betere aanbevelingen.
+- Feedback en Optimalisatie
+  - **(W)** Feedback Functie: Gebruikers moeten feedback kunnen geven over de nauwkeurigheid van de aanbevelingen.
+  - **(C)** Voorkeuren Instellen: Gebruikers moeten hun muziekvoorkeuren kunnen instellen of aanpassen voor betere aanbevelingen.
 
-Integratie met Spotify
-SH. Synchronisatie met Spotify: De web-app moet naadloos synchroniseren met de Spotify-bibliotheek van de gebruiker.
-CH. Afspelen op Spotify: Gebruikers moeten de mogelijkheid hebben om een aanbevolen nummer direct af te spelen op Spotify.
-CH. Afspeellijsten Beheren: Gebruikers moeten hun Spotify-afspeellijsten kunnen beheren binnen de web-app.
+- Integratie met Spotify
+  - **(S)** Synchronisatie met Spotify: De web-app moet naadloos synchroniseren met de Spotify-bibliotheek van de gebruiker.
+  - **(C)** Afspelen op Spotify: Gebruikers moeten de mogelijkheid hebben om een aanbevolen nummer direct af te spelen op Spotify.
+  - **(C)** Afspeellijsten Beheren: Gebruikers moeten hun Spotify-afspeellijsten kunnen beheren binnen de web-app.
 
-Beveiliging en Privacy
-SH. Gegevensbescherming: De web-app moet voldoen aan de GDPR en andere relevante regelgeving omtrent gegevensbescherming.
-SH. Privacy Instellingen: Gebruikers moeten hun privacy-instellingen kunnen beheren, zoals welke gegevens worden gedeeld en hoe hun gegevens worden gebruikt.
-Ondersteuning en Hulp
-CH. Helpsectie: De web-app moet een helpsectie bevatten waar gebruikers antwoorden kunnen vinden op veelgestelde vragen.
-CH. Contact Ondersteuning: Gebruikers moeten contact kunnen opnemen met de ondersteuningsteam voor hulp en technische ondersteuning.
+- Beveiliging en Privacy
+  - **(S)** Gegevensbescherming: De web-app moet voldoen aan de GDPR en andere relevante regelgeving omtrent gegevensbescherming.
+  - **(S)** Privacy Instellingen: Gebruikers moeten hun privacy-instellingen kunnen beheren, zoals welke gegevens worden gedeeld en hoe hun gegevens worden gebruikt.
+
+- Ondersteuning en Hulp
+  - **(C)** Helpsectie: De web-app moet een helpsectie bevatten waar gebruikers antwoorden kunnen vinden op veelgestelde vragen.
+  - **(C)** Contact Ondersteuning: Gebruikers moeten contact kunnen opnemen met de ondersteuningsteam voor hulp en technische ondersteuning.
 
 # Wireframes en schermontwerpen
 Maak wireframes en schermontwerpen voor de verschillende pagina's in je interface. Het kan heel nuttig zijn om, voordat je gaat coderen, van de verschillende pagina's van je site een wireflow of flowchart te maken, zodat je een goed beeld krijgt hoe de gebruiker door je site heen navigeert en hoe de verschillende onderdelen van je site met elkaar samenhangen.
