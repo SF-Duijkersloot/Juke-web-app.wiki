@@ -18,7 +18,21 @@ Deze week nog niks.
 
 - **Samen ontwerpen** -> In groepsverband hebben we gewerkt aan het design en concept van onze web-app, wat nu **Juke** gaat heten. Tijdens deze werkgroep hebben we actief feedback aan elkaar gevraagd en zijn zo samen tot een mooi en passende oplossing gekomen, resultaat hiervan is te vinden op de **ontwerp pagina** (Moodboard, logo, stylesheet)
 
+### Welke hulpvragen heb ik?
+Welke dingen zijn nog niet duidelijk of moeilijk, waarbij kun je hulp gebruiken?
+- (Docent) Vraag over endpoints, hoe gaat het werken met dat :id? Bijvoorbeeld om een genre te discoveren
 
+### Welke feedbackvragen heb ik?
+Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je teamgenoten en/of docenten wilt stellen
+- (Team) Wat zouden jullie veranderen aan de wireframes?
+- (Team) Denk je dat je als buitenstaander zou kunnen begrijpen wat de app nu doet?
+- (Team) Zijn de huidige job stories in orde, en wat zouden jullie nog toevoegen?
+
+### Welke feedback heb ik ontvangen?
+Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
+
+
+## Week 5
 Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
 
 ### Welke hulpvragen heb ik?
@@ -30,10 +44,41 @@ Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je
 ### Welke feedback heb ik ontvangen?
 Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
 
-## Week 5
 ## Week 6
+Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
+
+### Welke hulpvragen heb ik?
+Welke dingen zijn nog niet duidelijk of moeilijk, waarbij kun je hulp gebruiken?
+
+### Welke feedbackvragen heb ik?
+Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je teamgenoten en/of docenten wilt stellen
+
+### Welke feedback heb ik ontvangen?
+Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
+
 ## Week 7
+Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
+
+### Welke hulpvragen heb ik?
+Welke dingen zijn nog niet duidelijk of moeilijk, waarbij kun je hulp gebruiken?
+
+### Welke feedbackvragen heb ik?
+Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je teamgenoten en/of docenten wilt stellen
+
+### Welke feedback heb ik ontvangen?
+Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
+
 ## Week 8
+Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
+
+### Welke hulpvragen heb ik?
+Welke dingen zijn nog niet duidelijk of moeilijk, waarbij kun je hulp gebruiken?
+
+### Welke feedbackvragen heb ik?
+Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je teamgenoten en/of docenten wilt stellen
+
+### Welke feedback heb ik ontvangen?
+Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
 
 # Technisch onderzoek
 ## Spotify API OAuth (& Endpoints)
