@@ -3,9 +3,7 @@ _Elk teamlid maakt een eigen persoonlijke pagina._
 # Verslag per week
 ## Week 3
 ### Wat heb ik deze week gedaan per competentie?
-> Prototypen en uitwerken: MongoDB aangemaakt
-> <img width="533" alt="Scherm­afbeelding 2024-05-17 om 09 52 33" src="https://github.com/SF-Duijkersloot/tech-music-app/assets/58852113/a869a134-008c-4b8e-b349-c8959df9ad29">
-error gekregen > straks oplossen
+> Prototypen en uitwerken: MongoDB aangemaakt!
 > Ontwerpen: UI doorgenomen(mijn groepje heeft het ontworpen)
 
 ### Welke hulpvragen heb ik?
