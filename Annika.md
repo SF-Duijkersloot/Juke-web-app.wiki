@@ -18,8 +18,26 @@ Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je 
 _Herhaal deze structuur voor elke projectweek_
 
 ### Wat heb ik deze week gedaan per competentie?
+####Orienteren & Begrijpen:
+Ik heb Onderzoek gedaan naar bestaande muziek apps om met mijn team tot een idee te komen, waar we dus de naam, de kleuren en de uiteindelijke stijlblad hebben gemaakt.
+
+hier urls waar ik inspiratie heb opgedaan
+- https://huemint.com/
+- https://developer.spotify.com/community
+- https://www.realtimecolors.com/
+- https://dribbble.com/
+
+####Conceptualiseren:
+Ik heb samen met mijn team een besluit genomen hoe onze app er uit willen gaan zien
+
+####Prototype uitwerken:
+Ik liep een beetje achter, waardoor ik deze week de github oefeningen heb gedaan en MongoDB heb geinstalleerd. 
+
 ### Welke hulpvragen heb ik?
+-Ik krijg een error bij MongoDB, hoe zorg ik ervoor dat die weg gaat?
+
 ### Welke feedbackvragen heb ik?
+
 ### Welke feedback heb ik ontvangen?
 
 ## Week 5
