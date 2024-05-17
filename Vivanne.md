@@ -3,10 +3,13 @@ _Elk teamlid maakt een eigen persoonlijke pagina._
 # Verslag per week
 ## Week 3
 ### Wat heb ik deze week gedaan per competentie?
-Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
+> Prototypen en uitwerken: MongoDB aangemaakt
+> <img width="533" alt="Scherm­afbeelding 2024-05-17 om 09 52 33" src="https://github.com/SF-Duijkersloot/tech-music-app/assets/58852113/a869a134-008c-4b8e-b349-c8959df9ad29">
+error gekregen > straks oplossen
+> Ontwerpen: UI doorgenomen(mijn groepje heeft het ontworpen)
 
 ### Welke hulpvragen heb ik?
-Welke dingen zijn nog niet duidelijk of moeilijk, waarbij kun je hulp gebruiken?
+> Wat is MongoDB precies. Database?
 
 ### Welke feedbackvragen heb ik?
 Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je teamgenoten en/of docenten wilt stellen
