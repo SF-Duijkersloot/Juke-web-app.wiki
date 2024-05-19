@@ -21,6 +21,10 @@ _Herhaal deze structuur voor elke projectweek_
 ####Orienteren & Begrijpen:
 Ik heb Onderzoek gedaan naar bestaande muziek apps om met mijn team tot een idee te komen, waar we dus de naam, de kleuren en de uiteindelijke stijlblad hebben gemaakt.
 
+https://www.youtube.com/watch?v=MwG7INyr1DE
+
+Daarnaast ben ik een beetje aan het kijken geweest hoe de swipe effect gemaakt kan worden toegepast om dan te kunnen gaan gebruiken.
+
 hier urls waar ik inspiratie heb opgedaan
 - https://huemint.com/
 - https://developer.spotify.com/community
