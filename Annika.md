@@ -54,11 +54,11 @@ Ik liep een beetje achter, waardoor ik deze week de github oefeningen heb gedaan
 
 Ik heb in week 5 gevraagd aan Chatgpt of hij me kan helpen om het swipe effect te krijgen en dan leren hoe chatgpt het doet om dan je eigen draai er aan te maken. 
 
-<img width="960" alt="Screenshot 2024-05-20 at 13 53 53" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/8d3383ff-9e38-42ac-a803-4045b07469c6">
-<img width="671" alt="Screenshot 2024-05-20 at 13 55 09" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/09e4d75a-0777-434d-a5b3-de581f8cc524">
-<img width="480" alt="Screenshot 2024-05-20 at 13 55 32" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/e20432e1-c101-4665-9db1-b6ae5e335e5d">
+<img width="500" alt="Screenshot 2024-05-20 at 13 53 53" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/8d3383ff-9e38-42ac-a803-4045b07469c6">
+<img width="500" alt="Screenshot 2024-05-20 at 13 55 09" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/09e4d75a-0777-434d-a5b3-de581f8cc524">
+<img width="500" alt="Screenshot 2024-05-20 at 13 55 32" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/e20432e1-c101-4665-9db1-b6ae5e335e5d">
 
-<img width="573" alt="Screenshot 2024-05-20 at 13 56 06" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/65b91653-ae23-4b08-ad58-f12530b4e962">
+<img width="500" alt="Screenshot 2024-05-20 at 13 56 06" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/65b91653-ae23-4b08-ad58-f12530b4e962">
 
 Beschrijf het volgende:
 * Welk technisch onderwerp heb je onderzocht?
