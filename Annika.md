@@ -52,7 +52,9 @@ Ik liep een beetje achter, waardoor ik deze week de github oefeningen heb gedaan
 # Technisch onderzoek
 ## Naam onderwerp
 
+Ik heb in week 5 gevraagd aan Chatgpt of hij me kan helpen om het swipe effect te krijgen en dan leren hoe chatgpt het doet om dan je eigen draai er aan te maken. 
 
+[Javacode of the swipe effect first part](13.49)
 
 Beschrijf het volgende:
 * Welk technisch onderwerp heb je onderzocht?
