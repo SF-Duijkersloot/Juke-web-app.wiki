@@ -51,6 +51,9 @@ Ik liep een beetje achter, waardoor ik deze week de github oefeningen heb gedaan
 
 # Technisch onderzoek
 ## Naam onderwerp
+
+
+
 Beschrijf het volgende:
 * Welk technisch onderwerp heb je onderzocht?
 * Welke bronnen heb je geraadpleegd?
