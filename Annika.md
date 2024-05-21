@@ -60,6 +60,11 @@ Ik heb in week 5 gevraagd aan Chatgpt of hij me kan helpen om het swipe effect t
 
 <img width="500" alt="Screenshot 2024-05-20 at 13 56 06" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/65b91653-ae23-4b08-ad58-f12530b4e962">
 
+<img width="530" alt="Screenshot 2024-05-20 at 14 50 05" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/ed4eeb20-5256-442c-85f4-e9238e1735bd">
+ 
+
+
+
 Beschrijf het volgende:
 * Welk technisch onderwerp heb je onderzocht?
 * Welke bronnen heb je geraadpleegd?
