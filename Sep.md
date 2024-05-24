@@ -30,6 +30,8 @@ Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je
 
 ### Welke feedback heb ik ontvangen?
 Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
+- De menubalk is niet ideaal voor een web applicatie, daarom gaan we dit veranderen naar een soort humburger menu variant. Verder onderzoek naar mogelijkheden is nog nodig.
+- Job stories, waren in orde. Hebben wel een User Requirement list opgesteld, die we hebben gerangschikt op belangrijk, m.b.v. de MoSCoW techniek, zie ontwerp pagina voor meer info.
 
 
 ## Week 5
@@ -37,9 +39,12 @@ Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we 
 
 ### Welke hulpvragen heb ik?
 Welke dingen zijn nog niet duidelijk of moeilijk, waarbij kun je hulp gebruiken?
+- Welke Authorization flow moet ik gaan gebruiken?
 
 ### Welke feedbackvragen heb ik?
 Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je teamgenoten en/of docenten wilt stellen
+- Geen vraag, maar ik ga het hebben over code standards met het team.
+- Navragen over login page design.
 
 ### Welke feedback heb ik ontvangen?
 Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
