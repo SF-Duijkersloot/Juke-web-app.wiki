@@ -35,6 +35,10 @@ Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je 
 
 
 ## Week 5
+### Wat heb ik deze week gedaan per competentie?
+- **Prototypen en uitwerken** ->
+https://github.com/spotify/web-api-examples/tree/master/authorization/authorization_code
+
 Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
 
 ### Welke hulpvragen heb ik?
@@ -50,6 +54,7 @@ Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je
 Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
 
 ## Week 6
+### Wat heb ik deze week gedaan per competentie?
 Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
 
 ### Welke hulpvragen heb ik?
@@ -62,6 +67,7 @@ Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je
 Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
 
 ## Week 7
+### Wat heb ik deze week gedaan per competentie?
 Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
 
 ### Welke hulpvragen heb ik?
@@ -74,6 +80,7 @@ Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je
 Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
 
 ## Week 8
+### Wat heb ik deze week gedaan per competentie?
 Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
 
 ### Welke hulpvragen heb ik?
@@ -92,6 +99,14 @@ Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je 
 * Uit mijn onderzoek is gebleken dat spotify een zeer uitgebreide documentatie heeft, wat erg fijn was en mij enorm heeft geholpen met het uitvinden van hoe alles werkt. Daarnaast heb ik een werkend protoype kunnen maken waar de gebruiker zich verifiërd en vervolgens een lijst van aanbevolen nummers krijgen (voor nu in de console), die gebaseert is op de top 5 nummers van de gebruiker. Dit idee lijkt erg op ons concept voor de app, dus dit heeft veel waarde voor ons team, zodat we weten dat we verder kunnen gaan met dit concept.
 Link naar de demo GitHub repo: https://github.com/SF-Duijkersloot/spotify-api-test
 
+## Verdiepend OAuth flow onderzoek
+Beschrijf het volgende:
+* Voor dit onderzoek heb ik gekeken naar welke OAuth flow we moeten/het beste kunnen gebruiken. Aangezien ik hier een fout in had gemaakt bij mijn vorige onderzoek.
+* Voor dit onderzoek heb ik de Spotify developer documentatie gebruikt: https://developer.spotify.com/documentation/web-api
+* - Bij mijn eerste onderzoek had ik de "Authorization code with PKCE" flow gebruikt. Maar die flow was blijkbaar bedoelt voor client-side code. Tijdens mijn onderzoek ben ik erachter gekomen dat we de "Authoruization flow" kunnen gebruiken en daar een server-side secret key te gebruiken. Daarnaast had ik een probleem met het laten zien van de scopes zodat gebruiker hierop kan agree-en. Dit kon ik oplossen door paramater: "show_dialog: true" mee te geven aan "https://accounts.spotify.com/authorize?"
+* Ik kreeg een tijd de authorization niet werkend met de "Authorization flow" en had daarom de "Authorization flow PKCE" geprobeerd. deze werkte wel met voorbereide code van spotify, maar dit bleek toch niet de juiste en gepaste flow te zijn voor onze app.
+* Wij gaan dus verder met de authorization flow aangezien we deze veilig werkend kunnen krijgen op onze server-side code en dit maakt de code voor het inloggen ook een stukje eenvoudiger dan met PKCE
+
 ## Naam onderwerp
 Beschrijf het volgende:
 * Welk technisch onderwerp heb je onderzocht?
@@ -101,7 +116,12 @@ Beschrijf het volgende:
 * Welke oplossing heb je gekozen en waarom?
 
 ## Naam onderwerp
-_Vul naar behoefte aan met meer onderwerpen_
+Beschrijf het volgende:
+* Welk technisch onderwerp heb je onderzocht?
+* Welke bronnen heb je geraadpleegd?
+* Wat heb je geleerd over het onderwerp, welke conclusies heb je getrokken?
+* Welke alternatieve oplossingen heb je onderzocht? Denk bv aan verschillende libraries of modules, frontend of backend oplossingen, verschillende manieren om je data te organiseren etc.
+* Welke oplossing heb je gekozen en waarom?
 
 # Evaluatie
 Beschrijf het volgende:
