@@ -64,7 +64,6 @@ Welke vergelijkbare applicaties heb je bekeken? Wat voor features hebben die sit
  - Het swipe systeen
    - Rechts = Like
    - Links = Dislike
-   - Onderin = Skip / Neutral
 
 Gebruikte CMD Methode:
 [https://cmdmethods.nl/cards/library/benchmark-creation](https://cmdmethods.nl/cards/library/benchmark-creation)
@@ -86,7 +85,7 @@ Hieronder is onze user requirement list te zien, de verschillende requirements h
 
 - Aanmeldings- en Gebruikersbeheer
   - **(M)** Gebruikers moeten zich kunnen aanmelden met hun Spotify-account.
-  - **(M)** Gebruikers moeten hun profiel kunnen bekijken en bewerken.
+  - **(M)** Gebruikers moeten hun profiel kunnen bekijken.
   - **(M)** Gebruikers moeten zich kunnen afmelden van de web-app.
 
 - Muziekaanbevelingen
@@ -100,9 +99,8 @@ Hieronder is onze user requirement list te zien, de verschillende requirements h
   - **(M)** Nummer Overslaan: Gebruikers moeten de optie hebben om een nummer over te slaan als ze het niet leuk vinden.
 
 - Gebruikerservaring
-  - **(M)** Zoekfunctie: Gebruikers moeten handmatig naar nummers of artiesten kunnen zoeken binnen de web-app.
+  - **(S)** Zoekfunctie: Gebruikers moeten handmatig naar nummers of artiesten kunnen zoeken binnen de web-app.
   - **(M)** Afspelen van Fragmenten: Gebruikers moeten een fragment van elk aanbevolen nummer kunnen beluisteren voordat ze besluiten het leuk te vinden of over te slaan.
-  - **(M)** Dagelijkse Aanbevelingen: De web-app moet dagelijks nieuwe aanbevelingen presenteren aan de gebruikers.
 
 - Feedback en Optimalisatie
   - **(W)** Feedback Functie: Gebruikers moeten feedback kunnen geven over de nauwkeurigheid van de aanbevelingen.
