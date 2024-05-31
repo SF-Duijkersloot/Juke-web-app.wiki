@@ -62,6 +62,93 @@ Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we 
 
 - **Samen ontwerpen** -> Ik had met Vivanne (back-ender) gewerkt aan een ToDo list voor onze back-end taken, zodat we deze konden verdelen, om zo een goede balans te behouden tussen ons werk.
 
+- **Oriënteren en begrijpen** -> Ik heb mijzelf verdiept in database structuren. Voor onze applicatie willen we voornamelijk: de recommended nummers en gebruikers activiteit opslaan in de database. Ik heb dit geprompt bij wat AI-tools:
+
+### ChatGPT
+
+User collection:
+```{
+  "_id": ObjectId("user_id"),
+  "spotifyId": "user_spotify_id",
+  "displayName": "User Name",
+  "email": "user@example.com",
+  "likedSongs": [
+    ObjectId("song_id1"),
+    ObjectId("song_id2"),
+    ...
+  ],
+  "dislikedSongs": [
+    ObjectId("song_id3"),
+    ObjectId("song_id4"),
+    ...
+  ],
+  "swipeHistory": [
+    {
+      "songId": ObjectId("song_id1"),
+      "action": "liked",
+      "timestamp": ISODate("2024-05-30T12:34:56Z")
+    },
+    {
+      "songId": ObjectId("song_id3"),
+      "action": "disliked",
+      "timestamp": ISODate("2024-05-30T12:35:56Z")
+    },
+    ...
+  ]
+}
+```
+
+Songs collection:
+```
+{
+  "_id": ObjectId("song_id"),
+  "title": "Song Title",
+  "artist": "Artist Name",
+  "album": "Album Name",
+  "spotifyId": "song_spotify_id",
+  "duration": 210, // duration in seconds
+  "genre": "Genre",
+  ...
+}
+```
+
+
+Swipe collection (geschiedenis)
+```
+{
+  "_id": ObjectId("swipe_id"),
+  "userId": ObjectId("user_id"),
+  "songId": ObjectId("song_id"),
+  "action": "liked", // or "disliked"
+  "timestamp": ISODate("2024-05-30T12:34:56Z")
+}
+```
+
+### Claude AI
+
+User collection:
+```
+db.users.insertOne({
+  name: "John Doe",
+  email: "john@example.com",
+  likedSongs: [],
+  dislikedSongs: []
+})
+```
+
+Songs collection:
+```
+db.songs.insertOne({
+  title: "Song Title",
+  artist: "Artist Name",
+  album: "Album Name",
+  likes: [],
+  dislikes: [],
+  swipes: 0
+})
+```
+Ik ga de database structuur baseren op het idee van Claude AI, omdat deze efficienter voor ons geval en doeleind is. De structuur van Claude AI is ook overzichtelijker, door maar 2 collections te gebruiken i.p.v. 3.
+
 ### Welke hulpvragen heb ik?
 - Vraag over database structuur, had aan wat AI tools gevraagd om te helpen met database structuren te bedenken. Samen met docent kijken welke we kunnen toepassen of wat we moeten aanpassen.
 - Vraag over hoe we vanuit front-end, back-end functies moeten aanroepen? Bv. Song liken: event triggered, en hoe dan naar database en in spotify playlist?
