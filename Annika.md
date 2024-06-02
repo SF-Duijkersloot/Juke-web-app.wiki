@@ -18,7 +18,7 @@ Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je 
 _Herhaal deze structuur voor elke projectweek_
 
 ### Wat heb ik deze week gedaan per competentie?
-#### Orienteren & Begrijpen:
+### Orienteren & Begrijpen:
 Ik heb Onderzoek gedaan naar bestaande muziek apps om met mijn team tot een idee te komen, waar we dus de naam, de kleuren en de uiteindelijke stijlblad hebben gemaakt.
 
 https://www.youtube.com/watch?v=MwG7INyr1DE
@@ -31,10 +31,10 @@ hier urls waar ik inspiratie heb opgedaan
 - https://www.realtimecolors.com/
 - https://dribbble.com/
 
-#### Conceptualiseren:
+### Conceptualiseren:
 Ik heb samen met mijn team een besluit genomen hoe onze app er uit willen gaan zien
 
-#### Prototype uitwerken:
+### Prototype uitwerken:
 Ik liep een beetje achter, waardoor ik deze week de github oefeningen heb gedaan en MongoDB heb geinstalleerd. 
 
 ### Welke hulpvragen heb ik?
@@ -46,19 +46,19 @@ Ik liep een beetje achter, waardoor ik deze week de github oefeningen heb gedaan
 
 ## Week 5
 
-##### Orienteren:
+### Orienteren:
 
 https://stackoverflow.com/questions/9326352/is-it-possible-to-style-a-value-of-an-input-text
 
 ik ben bezigf geweest met twee paginas te stylen. De aanmeld Pagina en de swipe pagina. En zelf wist ik nog niet hoe ik precies de input kon stylen, maar is dus gelukt met typografie en kleur en vorm.
 
-#### conceptualiseren:
+### conceptualiseren:
 
 Ik heb deze week een paar wireframes gemaakt
 
 <img width="300" alt="Screenshot 2024-05-24 at 14 00 03" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/1ace78f7-6205-42f9-b144-c847ce21062c">
 
-#### Prototype
+### Prototype
 
 daarnaast heb ik dus ook al 2 paginas in html gecodeerd en getest of het werkt
 
@@ -68,13 +68,13 @@ daarnaast heb ik dus ook al 2 paginas in html gecodeerd en getest of het werkt
 ## Week 6
 FYI Ik weet dat ik veel ChatGPT gebruik, maar heb op gemerkt deze week dat het me super heeft geholpen. Ik heb deze week namelijk een domme fout gemaakt en niks opgeslagen in github en in de verkeerde branch gezeten dus ik was al mijn werk kwijt die ik deze week had gemaakt, maar door chatGPT kon ik grootendeels weer terug vinden:)
 
-##### orienteren
+### orienteren
 Ik heb deze week onderzoek gedaan naar de navigatie. Ik heb vooral gekeken naar mijn vorige project bij FED met de hamburger menu en die deels overgenomen, maar omdat het wel de standaard menu was en dit weer totaal andere heb ik daarnaast ChatGPT gevraagd of die mij kon helpen. 
 
 <img width="300" alt="Screenshot 2024-06-02 at 20 31 54" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/709ae071-0471-45ad-8b1b-a14f33029251">
 <img width="300" alt="Screenshot 2024-06-02 at 20 32 10" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/081d3b21-5b6f-4978-a446-992812394fe2">
 
-##### Conceptualiseren 
+### Conceptualiseren 
 Met de aanmeld pagina heb ik goed onderzocht hoe ik de belangrijkste dingen goed kon highlighten en wat secondair was. 
 <img width="300" alt="Screenshot 2024-06-02 at 20 39 35" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/8e497f58-50da-4a0f-a5e9-1020eb62fe1e">
 <img width="1000" alt="Screenshot 2024-06-02 at 20 48 38" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/c5cdceb6-496e-49c6-9d8a-f52978ac5cc8">
@@ -84,7 +84,7 @@ Hier de fotos (desktop en telefoon versie), waar je het logo, uitleg, button en 
 
 Om echt de aandacht te trekken heb ik een animatie in het logo toegevoegd wat een draaiende LP moet voorstellen. 
 
-##### Prototype
+### Prototype
 
 Ik heb deze week aanmeldpagina veranderd naar het begin scherm zonder formulier en alleen een button met 'verbind met spotify' en die ook meteen responsive gemaakt (zie fotos bij conceptualiseren) en ook de swipe pagina meteen afgemaakt. 
 
