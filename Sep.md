@@ -149,6 +149,124 @@ db.songs.insertOne({
 ```
 Ik ga de database structuur baseren op het idee van Claude AI, omdat deze efficienter voor ons geval en doeleind is. De structuur van Claude AI is ook overzichtelijker, door maar 2 collections te gebruiken i.p.v. 3.
 
+- **Prototypen en uitwerken** -> Ik ben bezig geweest met de functionaliteit van nummers liken en disliken. Ik heb er voornamelijk voor gezorgd dat de back-end de data van de front-end goed krijgt doorgegeven en daarna heb ervoor gezorgd dat de liked en disliked nummer worden opslagen in de database onder de juiste gebruiker. Ook heb ik gewerkt aan de functionaliteit van playlists toevoegen aan Spotify. Een obstakel waar ik tegenaan liep was dat ik wou kijken of er al een "My Juke Playlist" was aangemaakt, zodat we daar weer nummers in konden plaatsen. Ik had toen dit geschreven:
+```
+async function fetchUserPlaylists(req) {
+    try {
+        const playlists = await fetchWebApi(
+            req,
+            'v1/me/playlists', 
+            'GET'
+        )
+        console.log('Fetched playlists:', playlists.items) // Debug log
+        return playlists.items
+    } catch (error) {
+        console.error('Error fetching user playlists:', error)
+    }
+}
+
+// Function to create the Juke Playlist
+async function createJukePlaylist(req) {
+    try {
+        const userInfo = req.session.user
+
+        // Fetch user's playlists
+        const userPlaylists = await fetchUserPlaylists(req)
+
+        if (!userPlaylists) {
+            throw new Error('Failed to fetch user playlists.')
+        }
+
+        // Check if "Your Juke Playlist" exists
+        const existingPlaylist = userPlaylists.find(playlist => playlist.name === "Your Juke Playlist")
+
+        if (existingPlaylist) {
+            console.log('Playlist "Your Juke Playlist" already exists:', existingPlaylist)
+            return existingPlaylist
+        } else {
+            // Create the playlist if it doesn't exist
+            const newPlaylist = await fetchWebApi(
+                req,
+                `v1/users/${userInfo.id}/playlists`, 
+                'POST', 
+                {
+                    name: "Your Juke Playlist",
+                    description: "Playlist created by the tutorial on developer.spotify.com",
+                    public: false
+                }
+            )
+            console.log('Created new playlist:', newPlaylist)
+            return newPlaylist
+        }
+    } catch (error) {
+        console.error('Error creating playlist:', error)
+    }
+}
+
+// Route to handle playlist creation
+app.get('/create-playlist', async (req, res) => {
+    try {
+        const playlist = await createJukePlaylist(req)
+        console.log("createdPlaylist", playlist)
+        res.redirect('/')
+    } catch (error) {
+        console.error('Error url - creating playlist:', error)
+    }
+})
+```
+Maar ik besefte mij dat dit erg veel request en code was voor een eigenlijk simpele taak. Ook zou deze code breken als de gebruiker de naam van de playlist zou veranderen etc. Ik ben toen op het idee gekomen om gewoon het ID van de playlist 1 keer op te slaan in de database onder de gebruikers naam, zodat ik deze altijd snel en makkelijk kon vinden en het minder ingewikkeld werd. 
+
+### Dit is de uiteindelijke code geworden:
+```
+async function JukePlaylist(req) {
+    try {
+        const userInfo = req.session.user
+        const user = await usersCollection.findOne({ _id: userInfo.id }, { playlist_id: 1 }) // playlist_id: 1, to only return the playlist_id field
+
+        if (user.playlist_id) {
+            console.log('Playlist_id exists:', user.playlist_id)
+
+            return user.playlist_id
+        } else {
+            console.log('Playlist does not exist yet')
+
+            const playlist = await fetchWebApi(
+                req,
+                `v1/users/${userInfo.id}/playlists`, 
+                'POST', 
+                {
+                    name: "My Juke Playlist",
+                    description: "Playlist created by the tutorial on developer.spotify.com",
+                    public: false
+                }
+            )
+
+            // Set playlist_id in the user's DB object
+            await usersCollection.updateOne(
+                { _id: userInfo.id },
+                { $set: { playlist_id: playlist.id } }
+            )
+
+            console.log('Created playlist:', playlist.id)
+            return playlist.id
+        }
+    } catch (error) {
+        console.error('Error creating playlist:', error)
+    }
+}
+
+// Route to handle playlist creation
+app.get('/create-playlist', async (req, res) => {
+    try {
+        const playlist = await JukePlaylist(req)
+        // console.log("createdPlaylist", playlist)
+        res.redirect('/')
+    } catch (error) {
+        console.error('Error url - creating playlist:', error)
+    }
+})
+```
+
 ### Welke hulpvragen heb ik?
 - Vraag over database structuur, had aan wat AI tools gevraagd om te helpen met database structuren te bedenken. Samen met docent kijken welke we kunnen toepassen of wat we moeten aanpassen.
 - Vraag over hoe we vanuit front-end, back-end functies moeten aanroepen? Bv. Song liken: event triggered, en hoe dan naar database en in spotify playlist?
