@@ -56,20 +56,21 @@ ik ben bezigf geweest met twee paginas te stylen. De aanmeld Pagina en de swipe 
 
 Ik heb deze week een paar wireframes gemaakt
 
-<img width="500" alt="Screenshot 2024-05-24 at 14 00 03" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/1ace78f7-6205-42f9-b144-c847ce21062c">
+<img width="300" alt="Screenshot 2024-05-24 at 14 00 03" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/1ace78f7-6205-42f9-b144-c847ce21062c">
 
 #### Prototype
 
 daarnaast heb ik dus ook al 2 paginas in html gecodeerd en getest of het werkt
 
-<img width="500" alt="Screenshot 2024-05-24 at 14 01 30" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/7480affa-d9f1-43d3-9a03-3f22c3edc044">
-<img width="500" alt="Screenshot 2024-05-24 at 14 02 23" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/fa82b1d4-73f4-4514-8fdd-4e02a4838c5d">
+<img width="300" alt="Screenshot 2024-05-24 at 14 01 30" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/7480affa-d9f1-43d3-9a03-3f22c3edc044">
+<img width="300" alt="Screenshot 2024-05-24 at 14 02 23" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/fa82b1d4-73f4-4514-8fdd-4e02a4838c5d">
 
 ## Week 6
 FYI Ik weet dat ik veel ChatGPT gebruik, maar heb op gemerkt deze week dat het me super heeft geholpen. Ik heb deze week namelijk een domme fout gemaakt en niks opgeslagen in github en in de verkeerde branch gezeten dus ik was al mijn werk kwijt die ik deze week had gemaakt, maar door chatGPT kon ik grootendeels weer terug vinden:)
 
 ##### orienteren
 Ik heb deze week onderzoek gedaan naar de navigatie. Ik heb vooral gekeken naar mijn vorige project bij FED met de hamburger menu en die deels overgenomen, maar omdat het wel de standaard menu was en dit weer totaal andere heb ik daarnaast ChatGPT gevraagd of die mij kon helpen. 
+
 <img width="300" alt="Screenshot 2024-06-02 at 20 31 54" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/709ae071-0471-45ad-8b1b-a14f33029251">
 <img width="300" alt="Screenshot 2024-06-02 at 20 32 10" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/081d3b21-5b6f-4978-a446-992812394fe2">
 
