@@ -77,7 +77,7 @@ Ik heb deze week onderzoek gedaan naar de navigatie. Ik heb vooral gekeken naar 
 ##### Conceptualiseren 
 Met de aanmeld pagina heb ik goed onderzocht hoe ik de belangrijkste dingen goed kon highlighten en wat secondair was. 
 <img width="300" alt="Screenshot 2024-06-02 at 20 39 35" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/8e497f58-50da-4a0f-a5e9-1020eb62fe1e">
-<img width="1300" alt="Screenshot 2024-06-02 at 20 48 38" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/c5cdceb6-496e-49c6-9d8a-f52978ac5cc8">
+<img width="1000" alt="Screenshot 2024-06-02 at 20 48 38" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/c5cdceb6-496e-49c6-9d8a-f52978ac5cc8">
 
 
 Hier de fotos (desktop en telefoon versie), waar je het logo, uitleg, button en een animatie ziet. Voor de gebruiksvriendelijkheid heb ik een uitleg bij geschreven om met spotify te kunnen connecten zodat mensen weten dat dat essentieel is en mensen aan te trekken om de website te gebruiken. Daarnaast heb ik de nadruk gelegd op de button, omdat die natuurlijk het belangrijkste is van de pagina en die je als eerste moet zien ook voor mensen die het al vaker gebruiken niet worden afgeleid door alle niet belangrijke elementen die de pagina moeten opvullen. 
@@ -86,7 +86,10 @@ Om echt de aandacht te trekken heb ik een animatie in het logo toegevoegd wat ee
 
 ##### Prototype
 
-Ik heb deze week aanmeldpagina veranderd
+Ik heb deze week aanmeldpagina veranderd naar het begin scherm zonder formulier en alleen een button met 'verbind met spotify' en die ook meteen responsive gemaakt (zie fotos bij conceptualiseren) en ook de swipe pagina meteen afgemaakt. 
+
+<img width="300" alt="Screenshot 2024-06-02 at 20 55 04" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/79492e58-1e31-4ce2-8041-a0ec7734bd0a">
+<img width="1000" alt="Screenshot 2024-06-02 at 20 54 37" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/b239cd20-c974-41c8-b44d-a2da88b9cc2e">
 
 
 
