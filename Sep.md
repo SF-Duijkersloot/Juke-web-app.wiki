@@ -294,6 +294,66 @@ Todo:
   - Onderzoek
   - URL?
 
+```
+async function getRecommendations(req, seedTracks, limit) {
+    try {
+        let approvedRecommendations = [];
+        let remainingLimit = limit;
+
+        while (remainingLimit > 0) {
+            const recommendations = (
+                await fetchWebApi(
+                    req,
+                    `v1/recommendations?limit=${remainingLimit}&seed_tracks=${seedTracks.join(',')}`,
+                    'GET'
+                )
+            ).tracks;
+
+            const filteredRecommendations = await filterRecommendations(req, recommendations);
+            approvedRecommendations.push(...filteredRecommendations);
+            remainingLimit = limit - approvedRecommendations.length;
+        }
+
+        return approvedRecommendations.slice(0, limit);
+    } catch (error) {
+        console.error('Error getting recommendations:', error);
+    }
+}
+
+async function filterRecommendations(req, recommendations) {
+    try {
+        const filteredRecommendations = recommendations.filter(async (track) => {
+            if (!hasPreviewUrl(track)) {
+                console.log(`Track "${track.name}" doesn't have a preview_url`);
+                return null;
+            }
+
+            const userRecommendations = await usersCollection.findOne(
+                {
+                    _id: req.session.user.id,
+                    'recommendations._id': track.id
+                },
+                { projection: { _id: 1 } }
+            );
+
+            if (userRecommendations) {
+                console.log(`Track "${track.name}" already registered.`);
+                return null;
+            }
+
+            return track;
+        });
+
+        return filteredRecommendations.filter(Boolean);
+    } catch (error) {
+        console.error('Error filtering recommendations:', error);
+    }
+}
+
+function hasPreviewUrl(track) {
+    return track.preview_url !== null && track.preview_url !== '';
+}
+```
 
 ### Welke hulpvragen heb ik?
 Welke dingen zijn nog niet duidelijk of moeilijk, waarbij kun je hulp gebruiken?
