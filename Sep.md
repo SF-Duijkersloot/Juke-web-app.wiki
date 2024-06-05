@@ -284,7 +284,15 @@ Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je 
 Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
 
 Topics:
-- Optimization: alleen nodige track info versturen.
+- Optimization: alleen nodige track info versturen. [D]
+  - Welke verbeteringen zou je in een volgende iteratie van het ontwerpproces willen doorvoeren? [E]
+- Github branches: ervoor gezorgd dat iedereen steeds in aparte branches werkt, zodat de samenwerkt soepel verloopt [E]
+- Samen werken: laten zien waar ik de andere mee heb geholpen.
+
+Todo:
+- Voorbeelden geven bij oude competenties bv:
+  - Onderzoek
+  - URL?
 
 
 ### Welke hulpvragen heb ik?
