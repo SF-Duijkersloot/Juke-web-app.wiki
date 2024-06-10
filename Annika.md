@@ -98,6 +98,13 @@ Ik heb deze week aanmeldpagina veranderd naar het begin scherm zonder formulier 
 
 Deze week is deze error in mijn terminal gekomen, en wil gaan uitzoeken wat er aan de hand is. - dit was omdat de route van de back end is veranderd. 
 
+
+### Conceptualiseren
+
+Mijn taak voor vormgeving was het verbeteren van de pagina's zelf en de links naar liked en disliked. Ik heb de buttons zo vormgegeven, omdat het duidelijk aangeeft wat het is, met de icoon en de hint 'bekijk je gelikete nummers' en een pijl om te laten zien dat dit een link is die naar een andere pagina gaat. 
+
+Ook heb ik de activiteit blokken/'cards' op de profiel pagina opnieuw gestyled, zodat er consistentie staat met de card die je op de swipe pagina staat en dus weet dat dat het nummer is die je naar links of rechts hebt geswiped. 
+
 <img width="500" alt="Screenshot 2024-06-10 at 13 09 57" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/6f3bf68b-6dcb-4354-9592-f64e18546610">
 <img width="200" alt="Screenshot 2024-06-10 at 13 10 16" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/14513b85-909c-4f82-97fc-ceee5acea337">
 
