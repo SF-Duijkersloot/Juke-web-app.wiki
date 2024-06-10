@@ -106,9 +106,9 @@ Mijn taak voor vormgeving was het verbeteren van de pagina's zelf en de links na
 Ook heb ik de activiteit blokken/'cards' op de profiel pagina opnieuw gestyled, zodat er consistentie staat met de card die je op de swipe pagina staat en dus weet dat dat het nummer is die je naar links of rechts hebt geswiped. 
 
 <img width="500" alt="Screenshot 2024-06-10 at 13 09 57" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/6f3bf68b-6dcb-4354-9592-f64e18546610">
-<img width="200" alt="Screenshot 2024-06-1
-<img width="1061" alt="Screenshot 2024-06-10 at 13 28 35" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/7819b96a-0555-4ef1-b4ba-7b5a9199e185">
-0 at 13 10 16" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/14513b85-909c-4f82-97fc-ceee5acea337">
+<img width="200" alt="Screenshot 2024-06-10 at 13 10 16" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/14513b85-909c-4f82-97fc-ceee5acea337">
+<img width="500" alt="Screenshot 2024-06-10 at 13 28 35" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/7819b96a-0555-4ef1-b4ba-7b5a9199e185">
+
 
 ### prototype en uitwerken
 
