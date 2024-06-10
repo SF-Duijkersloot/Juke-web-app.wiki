@@ -105,6 +105,7 @@ Deze week heb ik de liked en disliked pagina gemaakt en de links naar die pagina
 ### prototype en uitwerken
 
 ik heb deze week geprobeerd met display flex responsive the maken als je genoeg ruimte hebt om zo veel mogelijk naast elkaar te hebben en anders twee collumns hebt. 
+
 <img width="500" alt="Screenshot 2024-06-10 at 13 14 30" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/fae56434-fb9e-42c1-a152-842b2ac19347">
 <img width="500" alt="Screenshot 2024-06-10 at 13 14 47" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/99bb3e18-14a0-44b9-9dc5-584249651b25">
 <img width="200" alt="Screenshot 2024-06-10 at 13 15 18" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/dedc6b27-47e6-45f2-ad11-4561006280f5">
