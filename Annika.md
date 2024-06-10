@@ -102,7 +102,7 @@ Deze week is deze error in mijn terminal gekomen, en wil gaan uitzoeken wat er a
 https://codepen.io/patriciamolnar/pen/NWgPZJq
 Ik wilde graag een animatie aan de favorieten icon toevoegen, maar deze heb ik voor deze week laten liggen omdat er andere dingen belangrijker waren dan een animatie toevoegen. Hier heb ik dan wel onderzoek gedaan om te kijken hoe ik een animatie aan een svg kan toevoegen. 
 
-Ook vroeg ik me af hoe ik een icon kleur veranderen als het een andere screenwidth heeft(in de navigatie)
+Ook vroeg ik me af hoe ik een icon kleur veranderen als het een andere screenwidth heeft(in de navigatie), en heb dit ook toegepast op de images van de links naar liked en disliked, omdat het origineel witte icons waren en die ik daar zwart wil hebben. 
 
 <img width="500" alt="Screenshot 2024-06-10 at 13 37 43" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/77386eaa-7106-45a7-9035-134867e26d0a">
 
