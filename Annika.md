@@ -50,7 +50,7 @@ Ik liep een beetje achter, waardoor ik deze week de github oefeningen heb gedaan
 
 https://stackoverflow.com/questions/9326352/is-it-possible-to-style-a-value-of-an-input-text
 
-ik ben bezigf geweest met twee paginas te stylen. De aanmeld Pagina en de swipe pagina. En zelf wist ik nog niet hoe ik precies de input kon stylen, maar is dus gelukt met typografie en kleur en vorm.
+ik ben bezig geweest met twee paginas te stylen. De aanmeld Pagina en de swipe pagina. En zelf wist ik nog niet hoe ik precies de input kon stylen, maar is dus gelukt met typografie en kleur en vorm.
 
 ### conceptualiseren:
 
@@ -64,6 +64,9 @@ daarnaast heb ik dus ook al 2 paginas in html gecodeerd en getest of het werkt
 
 <img width="300" alt="Screenshot 2024-05-24 at 14 01 30" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/7480affa-d9f1-43d3-9a03-3f22c3edc044">
 <img width="300" alt="Screenshot 2024-05-24 at 14 02 23" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/fa82b1d4-73f4-4514-8fdd-4e02a4838c5d">
+
+## Hulpvragen
+
 
 ## Week 6
 FYI Ik weet dat ik veel ChatGPT gebruik, maar heb op gemerkt deze week dat het me super heeft geholpen. Ik heb deze week namelijk een domme fout gemaakt en niks opgeslagen in github en in de verkeerde branch gezeten dus ik was al mijn werk kwijt die ik deze week had gemaakt, maar door chatGPT kon ik grootendeels weer terug vinden:)
