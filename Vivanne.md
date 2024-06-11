@@ -10,20 +10,42 @@ _Elk teamlid maakt een eigen persoonlijke pagina._
 > Wat is MongoDB precies. Database?
 
 ### Welke feedbackvragen heb ik?
-Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je teamgenoten en/of docenten wilt stellen
+/
 
 ### Welke feedback heb ik ontvangen?
-Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
+/
 
 ## Week 4
 _Herhaal deze structuur voor elke projectweek_
 
 ### Wat heb ik deze week gedaan per competentie?
-### Welke hulpvragen heb ik?
+> **Verbeelden en conceptualiseren**: Ik heb onderzoek gedaan naar de Spotify API. En vanuit het perspectief van de gebruiker bepaald welke endpoints en requests we allemaal nodig gingen hebben. En daar een lijstje van gemaakt. Dit zal er voor zorgen dat we tijdens het bouwen makkelijker weten wat we wel en niet kunnen bouwen en linkjes naar de info ervan hebben. Op deze manier ben ik ook bekender geworden met de termen uit de api.
+
+> **Oriënteren en begrijpen**: We hebben deze week gespard over ons concept en schermen flow, zodat iedereen op een lijn zat met welke pagina's we zouden gaan maken en wisten wat wel en niet mogelijk was met de app. Bijvoorbeeld muziek swipen gebaseerd op genre. We hebben dus de keuze gemaakt om alleen te kunnen swipen op tracks en artiesten.
+
+### Welke hulpvragen heb ik? /
 ### Welke feedbackvragen heb ik?
+
+> Hoe moet ik nu verder? Ik heb nooit eerder met backend code gewerkt en het is me niet duidelijk waar ik nu moet beginnen. Vooral omdat Sep ook wel al wat dingen had opgezet. Hier was ik nog maar een klein beetje over ingelicht.
+
 ### Welke feedback heb ik ontvangen?
+> Sep heeft wat uitleg gegeven over hoe verder en wat hij al had opgezet qua code. Ook heb ik gehoord dat het handig was om de uitleg video over Github te kijken. Dit zou later in het project minder chaos veroorzaken.
 
 ## Week 5
+
+### Wat heb ik deze week gedaan per competentie?
+> Prototypen en uitwerken: MongoDB aangemaakt!
+> Samen ontwerpen / Oriënteren en begrijpen: Ik heb samen met Sep de User Requirement list opgesteld. Om daaruit prioriteiten te stellen hebben we de MoSCoW methode toegepast op de lijst.
+
+### Welke hulpvragen heb ik?
+> Wat is MongoDB precies. Database?
+
+### Welke feedbackvragen heb ik?
+/
+
+### Welke feedback heb ik ontvangen?
+/
+
 ## Week 6
 ## Week 7
 ## Week 8
