@@ -66,6 +66,9 @@ daarnaast heb ik dus ook al 2 paginas in html gecodeerd en getest of het werkt
 <img width="300" alt="Screenshot 2024-05-24 at 14 02 23" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/fa82b1d4-73f4-4514-8fdd-4e02a4838c5d">
 
 ## Hulpvragen
+Willen we een aanmeld scherm of een verbind met spotify pagina?
+wat is de regel voor dit project voor de aanmelden pagina?
+willen we beginnen met dark of lightmode?
 
 
 ## Week 6
@@ -94,6 +97,10 @@ Ik heb deze week aanmeldpagina veranderd naar het begin scherm zonder formulier 
 <img width="300" alt="Screenshot 2024-06-02 at 20 55 04" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/79492e58-1e31-4ce2-8041-a0ec7734bd0a">
 <img width="1000" alt="Screenshot 2024-06-02 at 20 54 37" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/b239cd20-c974-41c8-b44d-a2da88b9cc2e">
 
+
+### Vragen
+
+button orange of zwart?
 
 
 ## Week 7
