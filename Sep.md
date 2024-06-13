@@ -6,18 +6,41 @@
 
 - **Prototpyen en uitwerken** -> Ik heb een werkend prototype gemaakt waarin ik kan verbinden met de Spotify Web API met de OAuth. In dit prototype krijg ik ook wat nummers aanbevolen, op basis van artiesten en nummers die ik heb aangegeven. Op dit principe gaat onze app werken. Meer info bij het [onderzoek](##spotify-api-oauth-(&-Endpoints))
 
-### Welke hulpvragen heb ik?
-Deze week nog niks.
-
-### Welke feedbackvragen heb ik?
-- (Team) Is het concept wat jullie ook voor ogen hadden?
-
 ## Week 4
 ### Wat heb ik deze week gedaan per competentie?
 
+***
+
 - **Verbeelden en conceptualiseren** -> Ik heb gewerkt (samen met het team) aan ons concept, wat nu Juke is geworden. Hier heb ik meegeholpen aan een moodboard, logo ideatie. Daarnaast heb ik een persona, empathy map en job stories gemaakt, wat aansluit bij ons persona en hun benodigheden. Resultaten zijn te zien op de **ontwerp pagina** (Moodboard, logo, stylesheet)
 
+#### Beschrijving van de doelgroep
+- Kenmerken:
+  - Leeftijd: Voornamelijk jongvolwassenen en volwassenen tussen 18 en 35 jaar.
+  - Interesses: Passie voor muziek, van casual luisteraars tot fanatieke muziekliefhebbers.
+  - Technologiegebruik: Comfortabel met het gebruik van digitale platforms zoals Spotify en mobiele apps.
+
+- Wensen en doelen:
+  - Ontdekken van nieuwe muziek: Ze willen hun muzikale horizon verbreden en nieuwe artiesten en nummers ontdekken die passen bij hun smaak en voorkeuren.
+  - Personalisatie: Ze willen graag op maat gemaakte aanbevelingen die zijn afgestemd op hun individuele luistergeschiedenis en voorkeuren.
+  - Gemak: Ze zoeken naar een eenvoudige en intuïtieve manier om nieuwe muziek te ontdekken, zonder veel tijd te hoeven besteden aan het zoeken naar geschikte nummers.
+
+- Uitdagingen:
+  - Overweldiging: Het grote aanbod van muziek kan overweldigend zijn, waardoor het moeilijk kan zijn om nieuwe artiesten en nummers te vinden die echt aanspreken.
+  - Muzikale stagnatie: Sommige gebruikers kunnen vast komen te zitten in een routine van het luisteren naar dezelfde muziekgenres of artiesten, en hebben moeite om nieuwe inspiratie op te doen.
+
+## Empathy map
+#### Voor deze doelgroep hebben wij ook een empathy map gemaakt, de empathy map is gebaseert op het huidige gedrag van de gebruiker.
+<img src="https://i.ibb.co/0Cz5Gp9/IMG-0475.jpg" width="700" alt="Empathy map">
+
+***
+
 - **Samen ontwerpen** -> In groepsverband hebben we gewerkt aan het design en concept van onze web-app, wat nu **Juke** gaat heten. Tijdens deze werkgroep hebben we actief feedback aan elkaar gevraagd en zijn zo samen tot een mooi en passende oplossing gekomen, resultaat hiervan is te vinden op de **ontwerp pagina** (Moodboard, logo, stylesheet)
+#### Moodboard
+<img src="https://i.ibb.co/74kGtxy/moodboard.png" width="700" alt="Moodboard for the Juke web-app">
+
+#### Logo ideeën
+<img src="https://i.ibb.co/TL5BYdN/Juke-logo-ideas.png" width="700" alt="Logo ideas for the Juke web-app">
+
 
 ### Welke hulpvragen heb ik?
 Welke dingen zijn nog niet duidelijk of moeilijk, waarbij kun je hulp gebruiken?
@@ -37,11 +60,59 @@ Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je 
 
 ## Week 5
 ### Wat heb ik deze week gedaan per competentie?
-- **Prototypen en uitwerken** -> Authorization prototype gemaakt, maar nu zonder PKCE standard. Dus standard "authorization code", hiervoor gekozen omdat het beter past bij server-side JavaScript. Link naar [prototype](https://github.com/spotify/web-api-examples/tree/master/authorization/authorization_code)
+- **Prototypen en uitwerken** -> Authorization prototype gemaakt, maar nu zonder PKCE standard. Dus standard "authorization code", hiervoor gekozen omdat het beter past bij server-side JavaScript. \
+Link naar [prototype](https://github.com/spotify/web-api-examples/tree/master/authorization/authorization_code)
 
 - **Oriënteren en begrijpen** -> Verder onderzoek gedaan naar spotify authorization, ben erachter gekomen dat we de "authorization code" flow moesten gebruiken, aangezien deze beter past bij bij een server-side JS. Meer info te vinden bij het onderzoek over de spotify OAuth
 
-- **Oriënteren en begrijpen** -> Ik heb, samen met Vivanne, de User Requirement List opgesteld, zodat we de eindbelangen van de gebruiker goed kunnen neerzetten. Daarna hadden we deze gerangschikt met de MoSCoW methode, dit helpt met onze prioriteiten.
+***
+
+- **Verbeelden en conceptualiseren** -> Ik heb, samen met Vivanne, de User Requirement List opgesteld, zodat we de eindbelangen van de gebruiker goed kunnen neerzetten. Daarna hadden we deze gerangschikt met de MoSCoW methode, dit helpt met onze prioriteiten.
+
+#### User Requirement List
+Hieronder is onze user requirement list te zien, de verschillende requirements hebben een prioriteit gekregen door de MoSCoW methode te gebruiken.
+- **M** -> Must have
+- **S** -> Should have
+- **C** -> Could have
+- **W** -> Won't have
+
+- Aanmeldings- en Gebruikersbeheer
+  - **(M)** Gebruikers moeten zich kunnen aanmelden met hun Spotify-account.
+  - **(M)** Gebruikers moeten hun profiel kunnen bekijken.
+  - **(M)** Gebruikers moeten zich kunnen afmelden van de web-app.
+
+- Muziekaanbevelingen
+  - **(M)** Aanbevelingen op Basis van Luistergeschiedenis: De web-app moet aanbevelingen doen op basis van de recente luistergeschiedenis van de gebruiker op Spotify.
+  - **(M)** Aanbevelingen op Basis van persoonlijke top Nummers: De web-app moet aanbevelingen doen op basis van de top nummers van de gebruiker op Spotify.
+  - **(C)** Populaire Aanbevelingen: De web-app moet populaire nummers aanbevelen die veel worden beluisterd door andere gebruikers met vergelijkbare smaak.
+
+- Interactie met Aanbevelingen
+  - **(M)** Swipe Functie: Gebruikers moeten nummers naar rechts kunnen swipen als ze het nummer leuk vinden en naar links kunnen swipen als ze het nummer niet leuk vinden.
+  - **(M)** Nummer Opslaan: Gebruikers moeten de optie hebben om een nummer dat ze leuk vinden op te slaan in een Spotify-afspeellijst.
+  - **(M)** Nummer Overslaan: Gebruikers moeten de optie hebben om een nummer over te slaan als ze het niet leuk vinden.
+
+- Gebruikerservaring
+  - **(S)** Zoekfunctie: Gebruikers moeten handmatig naar nummers of artiesten kunnen zoeken binnen de web-app.
+  - **(M)** Afspelen van Fragmenten: Gebruikers moeten een fragment van elk aanbevolen nummer kunnen beluisteren voordat ze besluiten het leuk te vinden of over te slaan.
+
+- Feedback en Optimalisatie
+  - **(W)** Feedback Functie: Gebruikers moeten feedback kunnen geven over de nauwkeurigheid van de aanbevelingen.
+  - **(C)** Voorkeuren Instellen: Gebruikers moeten hun muziekvoorkeuren kunnen instellen of aanpassen voor betere aanbevelingen.
+
+- Integratie met Spotify
+  - **(S)** Synchronisatie met Spotify: De web-app moet naadloos synchroniseren met de Spotify-bibliotheek van de gebruiker.
+  - **(C)** Afspelen op Spotify: Gebruikers moeten de mogelijkheid hebben om een aanbevolen nummer direct af te spelen op Spotify.
+  - **(C)** Afspeellijsten Beheren: Gebruikers moeten hun Spotify-afspeellijsten kunnen beheren binnen de web-app.
+
+- Beveiliging en Privacy
+  - **(S)** Gegevensbescherming: De web-app moet voldoen aan de GDPR en andere relevante regelgeving omtrent gegevensbescherming.
+  - **(S)** Privacy Instellingen: Gebruikers moeten hun privacy-instellingen kunnen beheren, zoals welke gegevens worden gedeeld en hoe hun gegevens worden gebruikt.
+
+- Ondersteuning en Hulp
+  - **(C)** Helpsectie: De web-app moet een helpsectie bevatten waar gebruikers antwoorden kunnen vinden op veelgestelde vragen.
+  - **(C)** Contact Ondersteuning: Gebruikers moeten contact kunnen opnemen met de ondersteuningsteam voor hulp en technische ondersteuning.
+
+***
 
 - **Samen ontwerpen** -> Zoals ik net had vermeld, had ik samen met Vivanne gewerkt aan de User Requirement List en deze gerangschikt met de MoSCoW methode.
 
@@ -61,7 +132,7 @@ Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je 
 ### Wat heb ik deze week gedaan per competentie?
 Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
 
-- **Samen ontwerpen** -> Ik had met Vivanne (back-ender) gewerkt aan een ToDo list voor onze back-end taken, zodat we deze konden verdelen, om zo een goede balans te behouden tussen ons werk.
+- **Samen ontwerpen** -> Ik had met Vivanne gewerkt aan een ToDo list voor onze back-end taken, zodat we deze konden verdelen, om zo een goede balans te behouden tussen ons werk.
 
 - **Oriënteren en begrijpen** -> Ik heb mijzelf verdiept in database structuren. Voor onze applicatie willen we voornamelijk: de recommended nummers en gebruikers activiteit opslaan in de database. Ik heb dit geprompt bij wat AI-tools:
 
@@ -278,11 +349,122 @@ Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je
 - Wanneer willen we front-end en back-end gaan samenvoegen?
 
 ### Welke feedback heb ik ontvangen?
-Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
+- Database structuur van claude.ai is, zoals ik had vermoedt, de beter optie uit de twee. Er zullen nog wel wat aanpassingen aan gedaan moeten worden. Maar het is een solide begin.
+- Van Berry: We kunnen data en request versturen vanuit de front-end naar de back-end met de fetch en dan een url, dus fetch('/route'). We kunnen deze informatie post naar de server of via een get request.
+
 
 ## Week 7
 ### Wat heb ik deze week gedaan per competentie?
 Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
+
+- **Samen ontwerpen** -> Vivanne was bezig met de overzichts pagina's voor de liked en disliked recommendations. Een onderdeel hiervan was de functionaliteit om gelikete nummers te kunnen un-liken en vice versa. Maar dit kreeg ze niet werkend en vroeg om mijn hulp. Wij hebben er samen even naar gekeken en het probleem bleek te zitten in de back-end functie die het de "action" property van het nummer in de database niet goed was geschreven. \
+Dit is de code geworden die we samen hebben geschreven:
+
+server.js:
+```
+app.post('/unlike', async (req, res) => {
+    const { track_id } = req.body;
+
+    if (!track_id) {
+        return res.status(400).send({ status: 'No track_id found' });
+    }
+
+    try {
+        const userId = req.session.user.id; // Get the user ID from the session
+
+        // Check if the user exists in the database
+        const user = await usersCollection.findOne({ _id: userId });
+
+        if (!user) {
+            return res.status(404).send({ status: 'error', message: 'User not found' });
+        }
+
+        // Remove the track from the user's recommendations array
+        await usersCollection.updateOne(
+            { _id: userId, "recommendations._id": track_id },
+            { 
+                $set: { "recommendations.$.action": "dislike" },
+                $inc: { 'swipes.likes': -1 }
+            }
+        );
+        
+        console.log(`Song removed with id: ${track_id}`);
+
+        // Remove the song from the playlist
+        await removeSongFromPlaylist(req);
+
+        // Update the song in the songs collection
+        await songsCollection.updateOne(
+            { _id: track_id },
+            { $pull: { likes: userId } }
+        );
+
+        res.status(200).send({ status: 'success' });
+    } catch (err) {
+        console.error(err);
+        res.status(500).send({ status: 'error', message: err.message });
+    }
+});
+```
+
+app.js:
+```
+ocument.addEventListener('DOMContentLoaded', () => {
+  const allHearts = document.querySelectorAll('#heart');
+
+  const likeUnlikePost = (heart) => {
+      const trackId = heart.dataset.trackId;
+      const trackName = heart.dataset.trackName;
+      const trackArtists = heart.dataset.trackArtists.split(',');
+      const trackImages = heart.dataset.trackImages.split(',');
+      const isLiked = heart.classList.contains('like');
+      const action = isLiked ? 'unlike' : 'like';
+      const url = `/${action}`;
+
+      const bodyData = { track_id: trackId };
+
+      if (!isLiked) {
+          bodyData.track_name = trackName;
+          bodyData.track_artists = trackArtists;
+          bodyData.track_images = trackImages;
+      }
+
+      fetch(url, {
+          method: 'POST',
+          headers: {
+              'Content-Type': 'application/json',
+          },
+          body: JSON.stringify(bodyData),
+      })
+      .then(response => response.json())
+      .then(data => {
+          if (data.status === 'success') {
+              heart.classList.toggle('like', !isLiked);
+              heart.classList.toggle('unlike', isLiked);
+
+              // Verwijder de huidige LI van de lijst na een korte vertraging
+              setTimeout(() => {
+                  const listItem = heart.closest('li');
+                  listItem.remove();
+              }, 2200); // Pas de vertraging aan op basis van je animatieduur
+              
+          } else {
+              console.error('Error:', data.message);
+          }
+      })
+      .catch(error => {
+          console.error('Error:', error);
+      });
+  };
+
+  allHearts.forEach(heart => {
+      heart.addEventListener('click', () => {
+          likeUnlikePost(heart);
+      });
+  });
+});
+```
+
 
 - **Evalueren** -> Tijdens het testen van de site kwam Vivanne erachter dat niet elke recommendation die wij opvragen van de Spotify web API, een preview_url heeft die wij kunnen gebruiken om een kort voorstuk van het nummer te laten horen aan de gebruiker. Dit zou voor een slechte gebruikers ervaring zorgen, daarom vroeg Vivanne aan mij: "Sommige recommendations hebben geen preview link, zou je ervoor kunnen zorgen dat we alleen de nummers gebruiken die wel een preview hebben?". Daarom ben ik aan de slag gegaan met het maken van een functie die de recommendation filtert. Tijdens dit process was ik erachter gekomen dat nummers soms dubbel werden aanbevolen, terwijl je ze al had geliked of disliked. Dit zou ook echt vervelend zijn voor de gebruikers ervaring. Dus ben ik gaan door itereren op de filter functionaliteit en hier een oplossing voor gemaakt.
 
@@ -431,16 +613,60 @@ async function getRecommendations(req, limit, seed_type, seed_uri) {
 }
 ```
 
+searchResults.ejs snippet:
+```
+<section class="searchResultList">
+            <h2>Artiesten</h2>
+            <ul>
+                <% results.artists.items.forEach(artist => { %>
+                <li>
+                    <img src="<%= artist.images[0]?.url %>" alt="<%= artist.name %>">
+                    <div>
+                        <p class="textOverflow"><%= artist.name %></p>
+                    </div>
 
+                    <form action="/search-recommendations" method="get">
+                        <input type="hidden" name="seed_uri" value="<%= artist.id %>">
+                        <input type="hidden" name="seed_type" value="seed_artists">
+                        <input type="hidden" name="seed_name" value="<%= artist.name %>">
+                        <input type="submit" value="Swipe" class="swipeButton">
+                    </form>   
+                </li>
+                <% }); %>
+            </ul>
+        </section>
+```
 
-### Welke hulpvragen heb ik?
-Welke dingen zijn nog niet duidelijk of moeilijk, waarbij kun je hulp gebruiken?
+handleSwiping.js verandering:
+```
+// Haal seed_uri en seed_type op uit de url
+const urlParams = new URLSearchParams(window.location.search);
+const seed_uri = urlParams.get('seed_uri');
+const seed_type = urlParams.get('seed_type');
 
-### Welke feedbackvragen heb ik?
-Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je teamgenoten en/of docenten wilt stellen
+// Haal nieuwe recommendation op
+const newRecommendation = await fetchNewRecommendation(isSearch, seed_type, seed_uri);
+const newCard = createCardElement(newRecommendation, isSearch);
 
-### Welke feedback heb ik ontvangen?
-Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
+cardsContainer.appendChild(newCard);
+
+async function fetchNewRecommendation(isSearch, seed_type, seed_uri) {
+    // Standard url
+    let url = '/new-recommendation';
+    
+    // Als search recommendation, verander url
+    if (isSearch) {
+        url = `/new-search-recommendation?seed_type=${seed_type}&seed_uri=${seed_uri}`;
+    }
+
+    const res = await fetch(url);
+    if (res.ok) {
+        const data = await res.json();
+        return data.recommendation;
+    }
+    return null;
+}
+```
 
 # Technisch onderzoek
 ## Spotify API OAuth (& Endpoints)
