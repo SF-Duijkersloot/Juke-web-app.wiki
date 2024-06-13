@@ -38,6 +38,7 @@ Daarnaast zijn Joost en ik deze week begonnen met de lo-fi wireframes om een bee
 
 <img height="300" alt="Screenshot 2024-05-24 at 14 00 03" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/1ace78f7-6205-42f9-b144-c847ce21062c">
 
+Ik heb ook individueel 
 Na de wireframes te hebben gemaakt ben ik begonnen aan het coderen van de swipe en aanmeld pagina. Door Chatgpt is het me best goed gelukt om de swipefunctie te krijgen met het effect van tinder, dus daar was ik super blij mee! Ik was super trots op mezelf over hoe het aanmeld formulier en uit zag en was er zeker tevreden mee. 
 
 <img height="500" alt="Screenshot 2024-05-24 at 14 01 30" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/7480affa-d9f1-43d3-9a03-3f22c3edc044">
