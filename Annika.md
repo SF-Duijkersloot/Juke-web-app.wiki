@@ -36,7 +36,7 @@ Ik heb deze week onderzoek gedaan naar de formulieren, omdat ik zelf niet goed w
 
 Daarnaast zijn Joost en ik deze week begonnen met de lo-fi wireframes om een beeld te krijgen wat we precies willen en waar het moet zitten. Dit zijn de wireframes die we ik week 5 hebben gemaakt:
 
-<img height="500" alt="Screenshot 2024-05-24 at 14 00 03" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/1ace78f7-6205-42f9-b144-c847ce21062c">
+<img height="300" alt="Screenshot 2024-05-24 at 14 00 03" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/1ace78f7-6205-42f9-b144-c847ce21062c">
 
 Na de wireframes te hebben gemaakt ben ik begonnen aan het coderen van de swipe en aanmeld pagina. Door Chatgpt is het me best goed gelukt om de swipefunctie te krijgen met het effect van tinder, dus daar was ik super blij mee! Ik was super trots op mezelf over hoe het aanmeld formulier en uit zag en was er zeker tevreden mee. 
 
