@@ -41,15 +41,15 @@ Na de wireframes te hebben gemaakt ben ik begonnen aan het coderen van de swipe 
 
 Dit is de javascript code van de swipe functie: 
 
-<img height="400" alt="Screenshot 2024-05-20 at 13 53 53" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/8d3383ff-9e38-42ac-a803-4045b07469c6">
-<img height="400" alt="Screenshot 2024-05-20 at 13 55 09" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/09e4d75a-0777-434d-a5b3-de581f8cc524">
-<img height="400" alt="Screenshot 2024-05-20 at 13 55 32" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/e20432e1-c101-4665-9db1-b6ae5e335e5d">
+<img height="300" alt="Screenshot 2024-05-20 at 13 53 53" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/8d3383ff-9e38-42ac-a803-4045b07469c6">
+<img height="300" alt="Screenshot 2024-05-20 at 13 55 09" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/09e4d75a-0777-434d-a5b3-de581f8cc524">
+<img height="300" alt="Screenshot 2024-05-20 at 13 55 32" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/e20432e1-c101-4665-9db1-b6ae5e335e5d">
 
-<img height="400" alt="Screenshot 2024-05-20 at 13 56 06" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/65b91653-ae23-4b08-ad58-f12530b4e962">
+<img height="300" alt="Screenshot 2024-05-20 at 13 56 06" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/65b91653-ae23-4b08-ad58-f12530b4e962">
 
-<img width="300" alt="Screenshot 2024-05-20 at 14 50 05" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/ed4eeb20-5256-442c-85f4-e9238e1735bd">
+<img height="300" alt="Screenshot 2024-05-20 at 14 50 05" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/ed4eeb20-5256-442c-85f4-e9238e1735bd">
 
-Zo ziet het er uit met onze eigen icons:
+Zo ziet het er uit met onze eigen icons en het aanmeldformulier:
 
 <img height="500" alt="Screenshot 2024-05-24 at 14 01 30" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/7480affa-d9f1-43d3-9a03-3f22c3edc044">
 <img height="500" alt="Screenshot 2024-05-24 at 14 02 23" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/fa82b1d4-73f4-4514-8fdd-4e02a4838c5d">
