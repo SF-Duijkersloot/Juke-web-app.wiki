@@ -47,13 +47,14 @@ Ik heb aan het einde van de week laten zien wat ik heb gedaan en mijn team vond 
 Alleen ik kreeg wel als feedback dat het formulier weg moest, omdat we alleen een knop met 'verbind met spotify' op de pagina wilden en niet een heel formulier. 
 
 ### Dit waren ook mijn vragen van week 5:
-- Willen we een aanmeld scherm of een verbind met spotify pagina?
---- dus de verbind met spotify button en geen aanmeldformulier, omdat je dan makkelijk met spotify kan connecten en je ook alleen de website kan gebruiken als je een spotify account hebt. 
+> Willen we een aanmeld scherm of een verbind met spotify pagina?
+> - dus de verbind met spotify button en geen aanmeldformulier, omdat je dan makkelijk met spotify kan connecten en je ook alleen de website kan gebruiken als je een spotify account hebt. 
 
-- wat is de regel voor dit project voor de aanmelden pagina?
---- de button verbind met spotify is goed gekeurd en hoefden geen formulier te gebruiken per se. 
-- willen we beginnen met dark of lightmode?
---- we hebben besloten om te beginnen met light mode en dan last minute de darkmode feature toe te voegen. 
+> wat is de regel voor dit project voor de aanmelden pagina?
+> - de button verbind met spotify is goed gekeurd en hoefden geen formulier te gebruiken per se. 
+
+> willen we beginnen met dark of lightmode?
+> - we hebben besloten om te beginnen met light mode en dan last minute de darkmode feature toe te voegen. 
 
 
 Samen met Joost heb ik ook voor gekozen om deze navigatie te gebruiken, omdat we naar de gebruiksvriendelijkheid en de functionaliteit hebben gekeken en de navigatie met de verschillende de bollen pakte te veel ruimte in en vonden we de navigatie die alleen naar boven slide handiger. 
