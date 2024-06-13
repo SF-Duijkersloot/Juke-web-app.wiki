@@ -121,8 +121,8 @@ Mijn taak voor vormgeving was het verbeteren van de pagina's zelf en de links na
 
 Ook heb ik de activiteit blokken/'cards' op de profiel pagina opnieuw gestyled, zodat er consistentie staat met de card die je op de swipe pagina staat en dus weet dat dat het nummer is die je naar links of rechts hebt geswiped. 
 
-<img height="200" alt="Screenshot 2024-06-10 at 13 09 57" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/6f3bf68b-6dcb-4354-9592-f64e18546610">
-<img height="200" alt="Screenshot 2024-06-10 at 13 10 16" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/14513b85-909c-4f82-97fc-ceee5acea337">
+<img height="150" alt="Screenshot 2024-06-10 at 13 09 57" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/6f3bf68b-6dcb-4354-9592-f64e18546610">
+<img height="150" alt="Screenshot 2024-06-10 at 13 10 16" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/14513b85-909c-4f82-97fc-ceee5acea337">
 <img height="400" alt="Screenshot 2024-06-10 at 13 28 35" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/7819b96a-0555-4ef1-b4ba-7b5a9199e185">
 
 Ik heb deze week de pagina's 'liked' en 'disliked' gemaakt. Dit zijn lijstjes met alle nummers die je naar links of rechts hebt geswiped. Op deze pagina's kan je als gebruiker een geliket nummer alsnog 'disliken', waarna het nummer naar de 'disliked' pagina verplaatst wordt, en andersom.
@@ -137,7 +137,15 @@ Dit is de css code die ik ervoor heb gebruikt.
 
 <img width="500" alt="Screenshot 2024-06-10 at 13 32 50" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/4deb0de5-4804-473d-84e6-8f086b686458">
 
+Mijn vragen van week 7 zijn:
+> moet er nog een hart icoon komen of houden we disliked en liked text op activiteit?
+> ja, en er moet duidelijk te zien zijn dat het gefavoriet is en nog onzeker hoe we dat willen doen
 
+> als we icoon doen, willen we een animatie bij toevoegen?
+> het is wel leuk, maar alleen als er tijd vrij is. 
+
+> wat moet er nog meer gebeuren?
+> light/darkmode vooral.
 ## Week 8
 
 Deze week heb ik me georienteerd op de animatie en de laatste punthjes op de i. 
