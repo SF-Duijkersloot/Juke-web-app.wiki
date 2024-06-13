@@ -27,18 +27,17 @@ Voor Conceptualiseren, prototype en evalueren hebben we nog niks gedaan, omdat w
 ## Week 5
 Voor als evaluatie aan het begin van de week, hebben we afgesproken dat we op de telefoon versie zouden beginnen en dan verder zouden werken naar desktop. 
 
-Deze week heb ik een goede start kunnen maken. Ik heb namelijk deze week voor het eerst gecodereerd van het project. ik ben begonnen met de aanmeld pagina met een aanmeld formulier en de swipe pagina. 
+Deze week heb ik een goede start kunnen maken. Ik heb namelijk voor het eerst gecodeerd aan het project. Ik ben begonnen met de aanmeldpagina met een aanmeldformulier en de swipepagina.
 
 Ik heb deze week onderzoek gedaan naar de formulieren, omdat ik zelf niet goed wist hoe ik die moest gebruiken en vooral moest stijlen. Dit zijn een paar bronnen die ik heb gebruikt voor het stylen van de form en vooral de input:
 -https://developer.mozilla.org/en-US/docs/Learn/Forms/Styling_web_forms
 -https://stackoverflow.com/questions/9326352/is-it-possible-to-style-a-value-of-an-input-text
 -https://www.w3schools.com/css/tryit.asp?filename=trycss_form_button
 
-Daarnaast zijn Joost en ik deze week begonnen met de lo-fi wireframes om een beeld te krijgen wat we precies willen en waar het moet zitten. 
+Daarnaast zijn Joost en ik deze week begonnen met de lo-fi wireframes om een beeld te krijgen wat we precies willen en waar het moet zitten. Dit zijn de wireframes die we ik week 5 hebben gemaakt:
 
 <img width="500" alt="Screenshot 2024-05-24 at 14 00 03" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/1ace78f7-6205-42f9-b144-c847ce21062c">
 
-### Prototype
 
 daarnaast heb ik dus ook al 2 paginas in html gecodeerd en getest of het werkt
 
