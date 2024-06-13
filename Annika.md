@@ -94,12 +94,12 @@ Zoals je hierboven kan zien, heb ik deze week de aanmeldpagina veranderd doormid
 <img height="300" alt="Screenshot 2024-06-02 at 20 55 04" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/79492e58-1e31-4ce2-8041-a0ec7734bd0a">
 <img height="300" alt="Screenshot 2024-06-02 at 20 54 37" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/b239cd20-c974-41c8-b44d-a2da88b9cc2e">
 
-## Vragen van week 6
+**Vragen van week 6**
 
-- is de aanmeld pagina nu zo goed? 
---- ja team is heel tevreden over hoe het er nu uit ziet!
-- willen we de button nu zwart of orange?
---- om meer aandacht te trekken voor de connect button is juke. logo nu zwart en de button orange!
+>  is de aanmeld pagina nu zo goed? 
+> ja team is heel tevreden over hoe het er nu uit ziet!
+> - willen we de button nu zwart of orange?
+> --- om meer aandacht te trekken voor de connect button is juke. logo nu zwart en de button orange!
 
 
 
