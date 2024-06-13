@@ -1,7 +1,7 @@
 Beschrijf de binnen het team afgesproken code standards.
 
 # css
-kleuren: 
+### kleuren
 *     --primary: #EB8802;
 *     --secondary: #FFC570;
 *     --accent: #FFD774;
@@ -10,7 +10,7 @@ kleuren:
 *     --grey: #8b8b8b;
 *     --gray: #c4c4c4;
 
-typografie:
+### typografie
 *     --d1: 3em;
 *     --h1: 2.5em;
 *     --h2: 2em;
