@@ -116,7 +116,7 @@ https://codepen.io/patriciamolnar/pen/NWgPZJq
 Ik had het erover met Joost en we zeiden allebei dat het niet een high important ding op het moment was en heb ik het deze week laten liggen en als we er tijd voor gaan hebben en wel gaan toepassen. 
 Ook vroeg ik me af hoe ik een icon kleur kan veranderen als het een andere screenwidth heeft(in de navigatie), en heb dit ook toegepast op de images van de links naar liked en disliked, omdat het origineel witte icons waren en die ik daar zwart wil hebben. 
 
-<img width="500" alt="Screenshot 2024-06-10 at 13 37 43" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/77386eaa-7106-45a7-9035-134867e26d0a">
+<img width="700" alt="Screenshot 2024-06-10 at 13 37 43" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/77386eaa-7106-45a7-9035-134867e26d0a">
 
 
 ### Conceptualiseren
