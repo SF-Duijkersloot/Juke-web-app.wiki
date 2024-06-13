@@ -106,6 +106,7 @@ Zoals je hierboven kan zien, heb ik deze week de aanmeldpagina veranderd doormid
 
 
 ## Week 7
+Deze week begon goed, omdat ik meteen een error kreeg dat de browser was gecrasht!- not
 <img width="500" alt="Screenshot 2024-06-06 at 21 42 27" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/42bc0127-f580-4209-8452-b25727db7b0c">
 
 Deze week is deze error in mijn terminal gekomen, en wil gaan uitzoeken wat er aan de hand is. - dit was omdat de route van de back end is veranderd. 
