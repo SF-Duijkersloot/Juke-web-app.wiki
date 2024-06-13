@@ -7,7 +7,7 @@ Deze week was dus les volgen en de benodigde dingen die we in de les moesten doe
 
 
 ## Week 4
-Deze week zijn we begonnen met de naam en ontwerp te bedenken. Voor Orienteren & Begrijpen en Samen ontwerpen heb ik dus deze week met mijn team een moodboard gemaakt om te kijken hoe een muziek app er uit ziet en wat wij er van willen gebruiken, met de juiste kleuren. Daarna hebben we lang nagedacht over hoe we het willen noemen en kwamen uiteindelijk door een woordenboek bij ##### **Juke.** wat dus afstamt van een jukebox met een platenspeler. 
+Deze week zijn we begonnen met de naam en ontwerp te bedenken. Voor Orienteren & Begrijpen en Samen ontwerpen heb ik dus deze week met mijn team een moodboard gemaakt om te kijken hoe een muziek app er uit ziet en wat wij er van willen gebruiken, met de juiste kleuren. Daarna hebben we lang nagedacht over hoe we het willen noemen en kwamen uiteindelijk door een woordenboek bij ##### Juke. wat dus afstamt van een jukebox met een platenspeler. 
 
 <img width="500" alt="Screenshot 2024-06-13 at 16 48 45" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/ee7f158f-a4b9-4908-85c9-d2a6cdc0cabf">
 <img width="500" alt="Screenshot 2024-06-13 at 16 48 57" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/8ef8d60e-a3af-4767-a6ba-1977795cbbc4">
