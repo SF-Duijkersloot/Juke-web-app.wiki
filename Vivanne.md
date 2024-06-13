@@ -54,7 +54,16 @@ Profielgegevens opvragen:
 
 <img width="460" alt="Scherm­afbeelding 2024-06-13 om 17 15 37" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/58852113/79b3ddba-e44c-450c-9c88-54cf83c38875">
 
-Begin gemaakt aan het liken en disliken van nummers (het lukte me nog niet helemaal. Sep heeft het uiteindelijk wel helemaal werkend gemaakt met zijn verdere code): zie ChatGPT chat: https://chatgpt.com/share/e4259390-f82a-41b0-bd90-670ce1cda0e1
+Sep had het voor elkaar gekregen om de toptracks aan te vragen, dus ben ik aan de slag gegaan met het opvragen recommendations op basis van die toptracks. Dit is me uiteindelijk goed gelukt. Wel had ik wat errors die ik uiteindelijk in chatGPT heb gezet. Zie bron: https://chatgpt.com/share/11f59830-5e14-43c0-b184-7dfb79c088b2. 
+
+<img width="733" alt="Scherm­afbeelding 2024-06-13 om 17 53 51" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/58852113/f526d03d-af32-4513-af0b-f653d1270718">
+
+<img width="821" alt="Scherm­afbeelding 2024-06-13 om 17 55 47" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/58852113/53924464-4021-419f-a328-49cc6919c8c6">
+
+<img width="954" alt="Scherm­afbeelding 2024-06-13 om 17 56 49" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/58852113/9ac156b1-6fa7-4096-b7ed-1151c0fe6407">
+
+
+Begin gemaakt aan het liken en disliken van nummers (het lukte me nog niet helemaal. Sep heeft het uiteindelijk wel helemaal werkend gemaakt met zijn verdere code): zie ChatGPT chat: https://chatgpt.com/share/e4259390-f82a-41b0-bd90-670ce1cda0e1.
 
 Aan het eind van de week ben ik ook nog begonnen aan de searchResults en verkennen pagina. Allereerst heb ik bij verkennen een zoekbalk erin gecodeerd. We hebben er voor besloten om dit niet met list.js te doen, maar via de backend. List.js hebben we uiteindelijk wel op andere plekken nog toe kunnen passen (Joost). 
 
