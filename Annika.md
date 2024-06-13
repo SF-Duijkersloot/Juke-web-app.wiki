@@ -1,4 +1,4 @@
-_Elk teamlid maakt een eigen persoonlijke pagina._
+_Welkom_ bij mijn Wiki :)
 
 # Verslag per week
 ## Week 3
