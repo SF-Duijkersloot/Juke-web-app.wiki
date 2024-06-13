@@ -7,42 +7,27 @@ Deze week was dus les volgen en de benodigde dingen die we in de les moesten doe
 
 
 ## Week 4
-Deze week zijn we begonnen met de naam en ontwerp te bedenken. Voor Orienteren & Begrijpen en Samen ontwerpen heb ik dus deze week met mijn team een moodboard gemaakt om te kijken hoe een muziek app er uit ziet en wat wij er van willen gebruiken, met de juiste kleuren. Daarna hebben we lang nagedacht over hoe we het willen noemen en kwamen uiteindelijk door een woordenboek bij **Juke.** wat dus afstamt van een jukebox met een platenspeler. 
+Deze week zijn we begonnen met de naam en ontwerp te bedenken. Voor Orienteren & Begrijpen en Samen ontwerpen heb ik dus deze week met mijn team een moodboard gemaakt om te kijken hoe een muziek app er uit ziet en wat wij er van willen gebruiken, met de juiste kleuren. Daarna hebben we lang nagedacht over hoe we het willen noemen en kwamen uiteindelijk door een woordenboek bij **Juke.** wat dus afstamt van een jukebox met een platenspeler. Ook hebben we samen met het hele team een user requirement list gemaakt om te gaan kijken wat de gebruiker wilt en nodig heeft. DIt zijn de bronnen die ik deze week heb gebruikt:
 
-<img width="500" alt="Screenshot 2024-06-13 at 16 48 45" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/ee7f158f-a4b9-4908-85c9-d2a6cdc0cabf">
-<img width="500" alt="Screenshot 2024-06-13 at 16 48 57" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/8ef8d60e-a3af-4767-a6ba-1977795cbbc4">
-<img width="500" alt="Screenshot 2024-06-13 at 16 49 06" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/191d9230-df36-4236-b4f3-6f7dc6c15f67">
-
-
-### Orienteren & Begrijpen:
-Ik heb Onderzoek gedaan naar bestaande muziek apps om met mijn team tot een idee te komen, waar we dus de naam, de kleuren en de uiteindelijke stijlblad hebben gemaakt.
-
-https://www.youtube.com/watch?v=MwG7INyr1DE
-
-Daarnaast ben ik een beetje aan het kijken geweest hoe de swipe effect gemaakt kan worden toegepast om dan te kunnen gaan gebruiken.
-
-hier urls waar ik inspiratie heb opgedaan
 - https://huemint.com/
 - https://developer.spotify.com/community
 - https://www.realtimecolors.com/
 - https://dribbble.com/
 
-### Conceptualiseren:
-Ik heb samen met mijn team een besluit genomen hoe onze app er uit willen gaan zien
+Daarnaast heb ik individiueel onderzoek gedaan naar de swipe functie die we willen toevoegen op de website. 
+Dit is de video die ik heb gekeken https://www.youtube.com/watch?v=MwG7INyr1DE
 
-### Prototype uitwerken:
-Ik liep een beetje achter, waardoor ik deze week de github oefeningen heb gedaan en MongoDB heb geinstalleerd. 
+Voor Conceptualiseren, prototype en evalueren hebben we nog niks gedaan, omdat we niet compleet en aan het opstarten waren. 
 
-### Welke hulpvragen heb ik?
--Ik krijg een error bij MongoDB, hoe zorg ik ervoor dat die weg gaat?
-
-### Welke feedbackvragen heb ik?
-
-### Welke feedback heb ik ontvangen?
+<img width="500" alt="Screenshot 2024-06-13 at 16 48 45" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/ee7f158f-a4b9-4908-85c9-d2a6cdc0cabf">
+<img width="500" alt="Screenshot 2024-06-13 at 16 48 57" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/8ef8d60e-a3af-4767-a6ba-1977795cbbc4">
+<img width="500" alt="Screenshot 2024-06-13 at 16 49 06" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/191d9230-df36-4236-b4f3-6f7dc6c15f67">
+<img width="500" alt="Screenshot 2024-06-13 at 16 55 13" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/35da4f8d-bfc9-442c-b92e-65babf0d9479">
 
 ## Week 5
+Deze week heb ik een goede start kunnen maken. Ik heb namelijk deze week voor het eerst gecodereerd van het project. ik ben begonnen met de aanmeld pagina met een aanmeld formulier en de swipe pagina. 
 
-### Orienteren:
+Ik heb deze week onderzoek gedaan naar de formulieren, omdat ik zelf niet goed wist hoe ik die moest gebruiken en vooral moest stijlen. 
 
 https://stackoverflow.com/questions/9326352/is-it-possible-to-style-a-value-of-an-input-text
 
