@@ -84,8 +84,25 @@ Daarnaast heb ik ook geleerd hoe ik er voor zorg dat een tekst op een regel blij
 
 ![image](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/8d6c4d64-0237-414b-90cb-b1f6acf7714a)
 
-
+Voor de genre horizontale scroll heb ik ook hier weer gebruik gemaakt van overflow, maar ik kreeg hierbij omdat het een scroll werd ook een scroll bar die niet passende bij onze vormgeving en ook niet nodig was aangezien je al aan de blokken die aan de rechter kant half verdwenen te zien was dat het scrolbaar was. Daarom wou ik die weg halen en heb na wat zoeken de volgende informatie opgedaan.
 bron: https://www.w3schools.com/howto/howto_css_hide_scrollbars.asp
+
+![image](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/621f364a-9cf1-4715-9d81-b7e8ad9c0657)
+
+Als laatst wou ik deze week ook nog listJs gebruiken voor de genre pagina omdat die informatie niet uit de Spotify API halen. Ik had de opdracht ook al een keer in de les gedaan maar was dit nu al weer vergeten en heb nogeens naar Les 2.3 gekeken en de opdracht bekeken. Daarnaast heb ik ook de listjs website nog eens geinspecteerd en heb toen met npm install listjs gewerkt maar dat werkte niet dus ben ik eerst het gaan vragen aan chatgpt en daar kwam het volgende uit:
+
+![image 51](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/93a7c245-3065-4abc-8563-e10fc3d09cdf)
+
+![image 49](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/f2b816fa-8ac8-49da-ac30-8e1c2ef03fe0)
+
+![image](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/7abcd1e1-fd1f-481f-baf1-a6666c081e87)
+
+Dit had ik nog eens nagevraagd aan Ivo en die zei inderdaad dat npm install niet nodig is.
+  
+bron:
+- https://listjs.com/
+- https://codepen.io/shooft/pen/PodJmzy  
+- https://chatgpt.com/
 
 - **Samen ontwerpen** ->
 ### Welke feedbackvragen heb ik?
