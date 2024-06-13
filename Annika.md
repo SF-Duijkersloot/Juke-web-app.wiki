@@ -125,12 +125,12 @@ Ook heb ik de activiteit blokken/'cards' op de profiel pagina opnieuw gestyled, 
 <img height="200" alt="Screenshot 2024-06-10 at 13 10 16" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/14513b85-909c-4f82-97fc-ceee5acea337">
 <img height="400" alt="Screenshot 2024-06-10 at 13 28 35" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/7819b96a-0555-4ef1-b4ba-7b5a9199e185">
 
-Ik deze week de liked en disliked pagina gemaakt, waarbij het een lijstje is met alle nummers die je of links of rechts hebt geswiped. Op deze pagina kan je als gebruiker toch een gelikete nummer 'disliken' en dat het nummer naar de disliked pagina gaat en andersom. 
-Dit is een heel belangrijk onderdeel voor de responsiveness en heb gebruik gemaakt van display flex en een widht en height te geven zodat het op de mobiele versie 2 kollomen zijn en als er meer ruimte is, meer kollomen komt. 
+Ik heb deze week de pagina's 'liked' en 'disliked' gemaakt. Dit zijn lijstjes met alle nummers die je naar links of rechts hebt geswiped. Op deze pagina's kan je als gebruiker een geliket nummer alsnog 'disliken', waarna het nummer naar de 'disliked' pagina verplaatst wordt, en andersom.
+
+Dit is een heel belangrijk onderdeel voor de responsiviteit. Ik heb gebruikgemaakt van display flex en heb een width en height ingesteld zodat er op de mobiele versie twee kolommen zijn en, als er meer ruimte beschikbaar is, meer kolommen verschijnen.
 
 <img height="400" alt="Screenshot 2024-06-10 at 13 14 30" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/fae56434-fb9e-42c1-a152-842b2ac19347">
 <img height="400" alt="Screenshot 2024-06-10 at 13 14 47" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/99bb3e18-14a0-44b9-9dc5-584249651b25">
-
 <img height="400" alt="Screenshot 2024-06-10 at 13 15 18" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/dedc6b27-47e6-45f2-ad11-4561006280f5">
 
 Dit is de css code die ik ervoor heb gebruikt. 
