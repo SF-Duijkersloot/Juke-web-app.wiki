@@ -47,10 +47,21 @@ _Herhaal deze structuur voor elke projectweek_
 > **Prototypen en uitwerken**: Deze week heb ik gewerkt aan wat simpele functies waarvan we ook zeker wisten dat we dit wilde verwerken in de website. Denk aan een logout button, het ophalen van profielgegevens en ik heb een begin gemaakt aan het toevoegen van een nummer in een playlist.
 
 Logout:
+
 <img width="492" alt="Scherm­afbeelding 2024-06-13 om 17 14 08" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/58852113/42d081d5-d3bf-4376-98fd-16f435443dd2">
 
 Profielgegevens opvragen: 
+
 <img width="460" alt="Scherm­afbeelding 2024-06-13 om 17 15 37" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/58852113/79b3ddba-e44c-450c-9c88-54cf83c38875">
+
+Begin gemaakt aan het liken en disliken van nummers (het lukte me nog niet helemaal. Sep heeft het uiteindelijk wel helemaal werkend gemaakt met zijn verdere code): zie ChatGPT chat: https://chatgpt.com/share/e4259390-f82a-41b0-bd90-670ce1cda0e1
+
+Aan het eind van de week ben ik ook nog begonnen aan de searchResults en verkennen pagina. Allereerst heb ik bij verkennen een zoekbalk erin gecodeerd. We hebben er voor besloten om dit niet met list.js te doen, maar via de backend. List.js hebben we uiteindelijk wel op andere plekken nog toe kunnen passen (Joost). 
+
+zie searchbar code: 
+<img width="1117" alt="Scherm­afbeelding 2024-06-13 om 17 30 35" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/58852113/1b9b931c-ac79-424f-ac68-757040c34c64">
+
+<img width="903" alt="Scherm­afbeelding 2024-06-13 om 17 29 46" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/58852113/f4cd1891-5230-4c59-8c10-41b37faf839b">
 
 
 > **Oriënteren en begrijpen**: We hebben deze week gespard over ons concept en schermen flow, zodat iedereen op een lijn zat met welke pagina's we zouden gaan maken en wisten wat wel en niet mogelijk was met de app. Bijvoorbeeld muziek swipen gebaseerd op genre. We hebben dus de keuze gemaakt om alleen te kunnen swipen op tracks en artiesten.
