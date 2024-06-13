@@ -1,11 +1,11 @@
 # _Welkom_ bij mijn Wiki :)
 
-# Week 3
+## Week 3
 Deze week hebben we vrij weinig gedaan, omdat we nog aan het orienteren waren wat we wilden doen. We waren toen in week 3 ook niet met het hele team aanwezig en hebben gewacht tot we met iedereen konden beginnen met het ontwerpen. 
 Deze week was dus les volgen en de benodigde dingen die we in de les moesten doen uitwerken, daarnaast dus ook de repository aangemaakt. 
 
 
-# Week 4
+## Week 4
 Deze week zijn we begonnen met de naam en ontwerp te bedenken. Voor Orienteren & Begrijpen en Samen ontwerpen heb ik dus deze week met mijn team een moodboard gemaakt om te kijken hoe een muziek app er uit ziet en wat wij er van willen gebruiken, met de juiste kleuren. Daarna hebben we lang nagedacht over hoe we het willen noemen en kwamen uiteindelijk door een woordenboek bij **Juke.** wat dus afstamt van een jukebox met een platenspeler. Ook hebben we samen met het hele team een user requirement list gemaakt om te gaan kijken wat de gebruiker wilt en nodig heeft. DIt zijn de bronnen die ik deze week heb gebruikt:
 
 - https://huemint.com/
@@ -23,7 +23,7 @@ Voor Conceptualiseren, prototype en evalueren hebben we nog niks gedaan, omdat w
 <img width="500" alt="Screenshot 2024-06-13 at 16 49 06" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/191d9230-df36-4236-b4f3-6f7dc6c15f67">
 <img width="500" alt="Screenshot 2024-06-13 at 16 55 13" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/35da4f8d-bfc9-442c-b92e-65babf0d9479">
 
-# Week 5
+## Week 5
 Voor als evaluatie aan het begin van de week, hebben we afgesproken dat we op de telefoon versie zouden beginnen en dan verder zouden werken naar desktop. 
 
 Deze week heb ik een goede start kunnen maken. Ik heb namelijk voor het eerst gecodeerd aan het project. Ik ben begonnen met de aanmeldpagina met een aanmeldformulier en de swipepagina.
@@ -66,7 +66,7 @@ Dit was de andere optie:
 
 <img height="200" alt="Screenshot 2024-06-13 at 17 24 43" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/c3ec61ee-d673-4812-9901-71e528404ba5">
 
-# Week 6
+## Week 6
 
 FYI Ik weet dat ik veel ChatGPT gebruik, maar heb op gemerkt deze week dat het me super heeft geholpen. Ik heb deze week namelijk een domme fout gemaakt en niks opgeslagen in github en in de verkeerde branch gezeten dus ik was al mijn werk kwijt die ik deze week had gemaakt, maar door chatGPT kon ik grootendeels weer terug vinden:)
 
@@ -102,7 +102,7 @@ Zoals je hierboven kan zien, heb ik deze week de aanmeldpagina veranderd doormid
 >  willen we de button nu zwart of orange?
 > - om meer aandacht te trekken voor de connect button is juke. logo nu zwart en de button orange!
 
-# Week 7
+## Week 7
 Deze week begon goed, omdat ik meteen een error kreeg dat de nodemon was gecrasht!- not. Door het verleden dacht ik dat het aan mij zou liggen, maar gelukkig lag het aan de backend code die sep had gemaakt en moest ik iets installeren om het op te lossen. Ik was wel even bang dat alles weer kapot was en weer al mijn werk was kwijt geraakt. 
 
 <img width="800" alt="Screenshot 2024-06-06 at 21 42 27" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/42bc0127-f580-4209-8452-b25727db7b0c">
@@ -145,9 +145,13 @@ Mijn vragen van week 7 zijn:
 > wat moet er nog meer gebeuren?
 > - light/darkmode vooral.
 
-# Week 8
+## Week 8
+Dit is de week van afronding. Vanaf deze week had ik wel tijd om de hartjes animatie toe te voegen, waarom ik dus me weer heb georienteerd op de tutorial van de svg. Wat ik wel jammer vind is dat ik een andere svg moest gebruiken dan de icoon die we al hadden. Ik heb namelijk expliciet de tutorial gevolgd en in de hartjes svg zat andere code in de svg zelf dan de icoon die de tutorial had. Ook had ik problemen met de border van het hartje, want die ging niet helemaal rond. Ik vond dat best vreemd, maar ik heb de stroke-dasharray(wat de gaten in de border maken) en de stroke-daskoffset(waar het begint) op 100 gezet en toen werkte het wel. 
 
-Deze week heb ik me georienteerd op de animatie en de laatste punthjes op de i. 
+<img width="100" alt="Screenshot 2024-06-13 at 19 13 56" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/6e39c92c-4ac3-4487-829d-1135c055c6ce">
+
+<img width="100" alt="Screenshot 2024-06-13 at 19 14 11" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/83531362-3d60-49f5-983e-c84aa3ea3fba">
+
 https://codepen.io/patriciamolnar/pen/NWgPZJq?editors=1100
 
 deze tutorial heb ik dus gevolgd en hij werkt gelukkig! - wel met een andere svg, omdat de svg die we al hadden had andere code in de svg zelf en toen werkte het niet. 
