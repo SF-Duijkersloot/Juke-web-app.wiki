@@ -94,7 +94,7 @@ Zoals je hierboven kan zien, heb ik deze week de aanmeldpagina veranderd doormid
 <img height="300" alt="Screenshot 2024-06-02 at 20 55 04" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/79492e58-1e31-4ce2-8041-a0ec7734bd0a">
 <img height="300" alt="Screenshot 2024-06-02 at 20 54 37" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/b239cd20-c974-41c8-b44d-a2da88b9cc2e">
 
-**Vragen van week 6**
+### Vragen van week 6
 
 >  is de aanmeld pagina nu zo goed? 
 > - ja team is heel tevreden over hoe het er nu uit ziet!
@@ -128,10 +128,10 @@ Ook heb ik de activiteit blokken/'cards' op de profiel pagina opnieuw gestyled, 
 Ik deze week de liked en disliked pagina gemaakt, waarbij het een lijstje is met alle nummers die je of links of rechts hebt geswiped. Op deze pagina kan je als gebruiker toch een gelikete nummer 'disliken' en dat het nummer naar de disliked pagina gaat en andersom. 
 Dit is een heel belangrijk onderdeel voor de responsiveness en heb gebruik gemaakt van display flex en een widht en height te geven zodat het op de mobiele versie 2 kollomen zijn en als er meer ruimte is, meer kollomen komt. 
 
-<img width="500" alt="Screenshot 2024-06-10 at 13 14 30" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/fae56434-fb9e-42c1-a152-842b2ac19347">
-<img width="500" alt="Screenshot 2024-06-10 at 13 14 47" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/99bb3e18-14a0-44b9-9dc5-584249651b25">
+<img height="400" alt="Screenshot 2024-06-10 at 13 14 30" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/fae56434-fb9e-42c1-a152-842b2ac19347">
+<img height="400" alt="Screenshot 2024-06-10 at 13 14 47" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/99bb3e18-14a0-44b9-9dc5-584249651b25">
 
-<img width="200" alt="Screenshot 2024-06-10 at 13 15 18" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/dedc6b27-47e6-45f2-ad11-4561006280f5">
+<img height="200" alt="Screenshot 2024-06-10 at 13 15 18" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/dedc6b27-47e6-45f2-ad11-4561006280f5">
 
 Dit is de css code die ik ervoor heb gebruikt. 
 
