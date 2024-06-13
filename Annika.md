@@ -41,13 +41,13 @@ Na de wireframes te hebben gemaakt ben ik begonnen aan het coderen van de swipe 
 
 Dit is de javascript code van de swipe functie: 
 
-<img width="500" alt="Screenshot 2024-05-20 at 13 53 53" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/8d3383ff-9e38-42ac-a803-4045b07469c6">
-<img width="500" alt="Screenshot 2024-05-20 at 13 55 09" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/09e4d75a-0777-434d-a5b3-de581f8cc524">
-<img width="500" alt="Screenshot 2024-05-20 at 13 55 32" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/e20432e1-c101-4665-9db1-b6ae5e335e5d">
+<img width="400" alt="Screenshot 2024-05-20 at 13 53 53" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/8d3383ff-9e38-42ac-a803-4045b07469c6">
+<img width="400" alt="Screenshot 2024-05-20 at 13 55 09" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/09e4d75a-0777-434d-a5b3-de581f8cc524">
+<img width="400" alt="Screenshot 2024-05-20 at 13 55 32" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/e20432e1-c101-4665-9db1-b6ae5e335e5d">
 
-<img width="500" alt="Screenshot 2024-05-20 at 13 56 06" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/65b91653-ae23-4b08-ad58-f12530b4e962">
+<img width="300" alt="Screenshot 2024-05-20 at 13 56 06" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/65b91653-ae23-4b08-ad58-f12530b4e962">
 
-<img width="530" alt="Screenshot 2024-05-20 at 14 50 05" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/ed4eeb20-5256-442c-85f4-e9238e1735bd">
+<img width="300" alt="Screenshot 2024-05-20 at 14 50 05" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/ed4eeb20-5256-442c-85f4-e9238e1735bd">
 
 Zo ziet het er uit met onze eigen icons:
 
