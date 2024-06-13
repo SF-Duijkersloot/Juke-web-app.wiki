@@ -29,8 +29,10 @@ Deze week zijn we begonnen met het maken van de Lo-Fi ontwerpen op Figma en heb 
 
 - **Prototypen & uitwerken** -> Verder ben ik begonnen met hoe we ons Style Guide om konden zetten naar coden. Hiervoor heb ik gebruik gemaakt van de var() function in css.
 bron:https://www.w3schools.com/css/css3_variables.asp
+
 ![image 28](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/4fe39db7-3da4-491a-8308-1509756f1959)
 ![image 29](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/b6f87377-c863-465a-970c-69b86e11f4a1)
+
 Ook stelde ik voor aan Annika dat we gebruik zullen maken van partials voor de nav, zodat wij deze niet overal op elke pagina opnieuw der in hoefde te zetten.
 bron: https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application#step-2-creating-the-ejs-partials
 
@@ -38,6 +40,7 @@ bron: https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-templat
 ![image 30](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/43a53a58-f33c-48df-8f41-a31e4250b4bb)
 
 Als laatst heb ik ook een start gemaakt met het maken van de zoek-pagina.
+
 ![image 27](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/85eca482-36b1-4ba1-a73e-06922a01dd1e)
 
 - **Orienteren & Begrijpen** -> Samen met Annika hebben wij nagedacht over hoe de navigatie er uit zou komen te zien. Wij hadden 2 opties en zijn op basis van gebruiksvriendelijkheid en funcionaliteit voor de eerste onderstaande Lo-Fi nav gegaan. 
