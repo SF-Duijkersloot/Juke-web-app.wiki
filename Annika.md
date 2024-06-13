@@ -146,7 +146,7 @@ Mijn vragen van week 7 zijn:
 > - light/darkmode vooral.
 
 ## Week 8
-Dit is de week van afronding. Vanaf deze week had ik wel tijd om de hartjes animatie toe te voegen, waarom ik dus me weer heb georienteerd op de tutorial van de svg. Wat ik wel jammer vind is dat ik een andere svg moest gebruiken dan de icoon die we al hadden. Ik heb namelijk expliciet de tutorial gevolgd en in de hartjes svg zat andere code in de svg zelf dan de icoon die de tutorial had. Ook had ik problemen met de border van het hartje, want die ging niet helemaal rond. Ik vond dat best vreemd, maar ik heb de stroke-dasharray(wat de gaten in de border maken) en de stroke-daskoffset(waar het begint) op 100 gezet en toen werkte het wel. 
+Dit is de week van afronding. Vanaf deze week had ik wel tijd om de hartjes animatie toe te voegen, waarom ik dus me weer heb georienteerd op de tutorial van de svg. _Tutorial: https://codepen.io/patriciamolnar/pen/NWgPZJq?editors=1100_. Wat ik wel jammer vind is dat ik een andere svg moest gebruiken dan de icoon die we al hadden. Ik heb namelijk expliciet de tutorial gevolgd en in de hartjes svg zat andere code in de svg zelf dan de icoon die de tutorial had. Ook had ik problemen met de border van het hartje, want die ging niet helemaal rond. Ik vond dat best vreemd, maar ik heb de stroke-dasharray(wat de gaten in de border maken) en de stroke-daskoffset(waar het begint) op 100 gezet en toen werkte het wel. 
 
 <img height="250" alt="Screenshot 2024-06-13 at 19 13 56" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/6e39c92c-4ac3-4487-829d-1135c055c6ce">
 <img height="250" alt="Screenshot 2024-06-13 at 19 14 11" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/83531362-3d60-49f5-983e-c84aa3ea3fba">
@@ -158,11 +158,6 @@ Ernaast hebben Joost en ik problemen gehad met de dark-light modes, omdat de nav
 En hebben we de navigatie er zo uitlaten zien: 
 
 <img width="800" alt="Screenshot 2024-06-13 at 19 26 00" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/781ffa84-130b-4446-b3c1-c1f38d2ac4f7">
-
-
-https://codepen.io/patriciamolnar/pen/NWgPZJq?editors=1100
-
-deze tutorial heb ik dus gevolgd en hij werkt gelukkig! - wel met een andere svg, omdat de svg die we al hadden had andere code in de svg zelf en toen werkte het niet. 
 
 # Technisch onderzoek
 ## Naam onderwerp
