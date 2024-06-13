@@ -82,8 +82,8 @@ Zo ziet het er nu uit:
 Ik heb dus ook goed kunnen conceptualiseren deze week. Ik moest deze week goed nadenken welke kleuren waar ik moet gebruiken en de positionering van de elementen. 
 Met de navigatie heb ik er voor gekozen om het beneden aan de rechterkant te zetten , omdat het de standaard kant is voor een menu en niet in de weg zit van het swipe gebeuren. De navigatie valt ook goed op door de orange kleur en is makkelijk te gebruiken. 
 
-<img height="500" alt="Screenshot 2024-06-02 at 20 39 35" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/8e497f58-50da-4a0f-a5e9-1020eb62fe1e">
-<img height="500" alt="Screenshot 2024-06-02 at 20 48 38" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/c5cdceb6-496e-49c6-9d8a-f52978ac5cc8">
+<img height="300" alt="Screenshot 2024-06-02 at 20 39 35" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/8e497f58-50da-4a0f-a5e9-1020eb62fe1e">
+<img height="300" alt="Screenshot 2024-06-02 at 20 48 38" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/c5cdceb6-496e-49c6-9d8a-f52978ac5cc8">
 
 
 Hier de fotos (desktop en telefoon versie), waar je het logo, uitleg, button en een animatie ziet. Voor de gebruiksvriendelijkheid heb ik een uitleg bij geschreven om met spotify te kunnen connecten zodat mensen weten dat dat essentieel is en mensen aan te trekken om de website te gebruiken. Daarnaast heb ik de nadruk gelegd op de button, omdat die natuurlijk het belangrijkste is van de pagina en die je als eerste moet zien ook voor mensen die het al vaker gebruiken niet worden afgeleid door alle niet belangrijke elementen die de pagina moeten opvullen. 
