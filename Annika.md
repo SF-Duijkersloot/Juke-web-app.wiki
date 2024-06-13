@@ -1,5 +1,5 @@
 # _Welkom_ bij mijn Wiki :)
-
+**
 
 # Week 3
 Deze week hebben we vrij weinig gedaan, omdat we nog aan het orienteren waren wat we wilden doen. We waren toen in week 3 ook niet met het hele team aanwezig en hebben gewacht tot we met iedereen konden beginnen met het ontwerpen. 
