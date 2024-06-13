@@ -56,6 +56,15 @@ Alleen ik kreeg wel als feedback dat het formulier weg moest, omdat we alleen ee
 --- we hebben besloten om te beginnen met light mode en dan last minute de darkmode feature toe te voegen. 
 
 
+Samen met Joost heb ik ook voor gekozen om deze navigatie te gebruiken, omdat we naar de gebruiksvriendelijkheid en de functionaliteit hebben gekeken en de navigatie met de verschillende de bollen pakte te veel ruimte in en vonden we de navigatie die alleen naar boven slide handiger. 
+
+Dit is hem geworden:
+
+<img height="200" alt="Screenshot 2024-06-13 at 17 24 31" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/4fe44037-9a2b-4b71-9ebf-62d5606ee5f8">
+Dit was de andere optie:
+
+<img height="200" alt="Screenshot 2024-06-13 at 17 24 43" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/c3ec61ee-d673-4812-9901-71e528404ba5">
+
 # Week 6
 FYI Ik weet dat ik veel ChatGPT gebruik, maar heb op gemerkt deze week dat het me super heeft geholpen. Ik heb deze week namelijk een domme fout gemaakt en niks opgeslagen in github en in de verkeerde branch gezeten dus ik was al mijn werk kwijt die ik deze week had gemaakt, maar door chatGPT kon ik grootendeels weer terug vinden:)
 
