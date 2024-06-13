@@ -9,12 +9,6 @@ _Elk teamlid maakt een eigen persoonlijke pagina._
 ### Welke hulpvragen heb ik?
 > Wat is MongoDB precies. Database?
 
-### Welke feedbackvragen heb ik?
-/
-
-### Welke feedback heb ik ontvangen?
-/
-
 ## Week 4
 _Herhaal deze structuur voor elke projectweek_
 
@@ -133,14 +127,17 @@ Searchresults.ejs:
 
 Nu zou ik alleen nog de "get recommendations" knop op de searchResults pagina moeten laten werken door de track.id mee te geven in de parameter.
 
-
-### Welke feedbackvragen heb ik?
-
-> Hoe moet ik nu verder? Ik heb nooit eerder met backend code gewerkt en het is me niet duidelijk waar ik nu moet beginnen. Vooral omdat Sep ook wel al wat dingen had opgezet. Hier was ik nog maar een klein beetje over ingelicht.
-
-### Welke feedback heb ik ontvangen?
-> Sep heeft wat uitleg gegeven over hoe verder en wat hij al had opgezet qua code. Ook heb ik gehoord dat het handig was om de uitleg video over Github te kijken. Dit zou later in het project minder chaos veroorzaken.
 ## Week 7
+
+### Wat heb ik deze week gedaan per competentie?
+
+> **Prototypen en uitwerken**: 
+
+**searchRecommendations**
+Ik heb het voor elkaar gekregen om te kunnen swipen gebaseerd op een searchResult. Maar tot nu toe alleen voor een nummer. En niet een artiest. Dit zou moeten werken maar hij doet het niet. Ik snap ook niet goed waarom hij het niet doet.
+
+update: Ik heb Sep zijn hulp gevraagd en die heeft wat aanpassingen gemaakt in de code gebaseerd op de code die ik al had geschreven. Van een <a> tag heeft hij een form method: get. gemaakt, en de benodigde aanpassingen in de server.js gemaakt. 
+
 ## Week 8
 
 # Technisch onderzoek
