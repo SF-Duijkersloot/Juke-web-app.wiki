@@ -1,4 +1,5 @@
 # Verslag per week
+
 ## Week 3
 ### Wat heb ik deze week gedaan per competentie?
 - **Orienteren en begrijpen** -> Ik heb deze week op mijzelf onderzoek gedaan naar de OAuth van spotify en de diverse endpoints die hun Web API heeft, meer info is te vinden bij het [onderzoek](##spotify-api-oauth-(&-Endpoints)). Daarnaast heb ik verder de volgende tutorials gevolgd om github beter te begrijpen/leren: [Github crashcourse](https://www.youtube.com/watch?v=RGOj5yH7evk)
@@ -283,17 +284,10 @@ Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je 
 ### Wat heb ik deze week gedaan per competentie?
 Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
 
-Topics:
-- Optimization: alleen nodige track info versturen. [D]
-  - Welke verbeteringen zou je in een volgende iteratie van het ontwerpproces willen doorvoeren? [E]
-- Github branches: ervoor gezorgd dat iedereen steeds in aparte branches werkt, zodat de samenwerkt soepel verloopt [E]
-- Samen werken: laten zien waar ik de andere mee heb geholpen.
+- **Evalueren** -> Tijdens het testen van de site kwam Vivanne erachter dat niet elke recommendation die wij opvragen van de Spotify web API, een preview_url heeft die wij kunnen gebruiken om een kort voorstuk van het nummer te laten horen aan de gebruiker. Dit zou voor een slechte gebruikers ervaring zorgen, daarom vroeg Vivanne aan mij: "Sommige recommendations hebben geen preview link, zou je ervoor kunnen zorgen dat we alleen de nummers gebruiken die wel een preview hebben?". Daarom ben ik aan de slag gegaan met het maken van een functie die de recommendation filtert. Tijdens dit process was ik erachter gekomen dat nummers soms dubbel werden aanbevolen, terwijl je ze al had geliked of disliked. Dit zou ook echt vervelend zijn voor de gebruikers ervaring. Dus ben ik gaan door itereren op de filter functionaliteit en hier een oplossing voor gemaakt.
 
-Todo:
-- Voorbeelden geven bij oude competenties bv:
-  - Onderzoek
-  - URL?
-
+- **Prototypen en uitwerken** -> Zoals ik net had vermeld bij de competentie: evalueren, Om de functionaliteit en gebruikers vriendelijkheid heb ik de functionaliteit van de recommendations fetchen aangepast. Ik heb een functionaliteit gemaakt die de recommendations, die geen preview_url hebben en recommendations die al eerder zijn aanbevolen, eruit filtert. Ik was begonnen met het maken van de filter voor de preview_urls, maar toen eenmaal bezig was kwam ik erachter dat sommige recommendations meerdere malen voor voorgesteld aan de gebruiker terwijl ze deze al eerder hebben geliked/disliked. Ik heb dus meteen dit meegepakt in de filterRecommendation functie.\
+Dit is de vernieuwde code geworden voor het fetchen van de recommendations, inclusief filter:
 ```
 async function getRecommendations(req, seedTracks, limit) {
     try {
@@ -355,18 +349,89 @@ function hasPreviewUrl(track) {
 }
 ```
 
-### Welke hulpvragen heb ik?
-Welke dingen zijn nog niet duidelijk of moeilijk, waarbij kun je hulp gebruiken?
-
-### Welke feedbackvragen heb ik?
-Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je teamgenoten en/of docenten wilt stellen
-
-### Welke feedback heb ik ontvangen?
-Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
-
 ## Week 8
 ### Wat heb ik deze week gedaan per competentie?
 Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
+
+- **Samen ontwerpen** -> Vivanne was bezig met het maken van functionaliteit waar de gebruiker kan zoeken op nummers en artiesten, zodat ze vervolgens op een specifiek nummer/artiest recommendations kunnen krijgen. Zij had de zoekbalk en resultaten al helemaal werkend, ze had alleen hulp nodig met het goed werkend krijgen van deze specifieke recommendations, ze had het aanbevelen op basis van nummers al redelijk werkend, maar de artiesten wou maar niet lukken. Ze vroeg het volgende aan mij: "Kan je mij helpen om deze recommendations te laten werken? Ik krijg de artiesten maar niet werkend". Ik ben vervolgens gaan door itereren op haar eigen code en heb de volgende aanpassingen gemaakt:
+  - Form method naar GET,
+  - getRecommendations functie laten werken met diverse parameters
+  - seed_uri van het (gezoekte) nummers ophalen uit de url.
+Met deze aanpassing heb ik samen met Vivanne deze functionaliteit werkend gekregen.
+
+- **Prototypen en uitwerken** -> Ik heb door geïtereerd op de zoek-functionaliteit van Vivanne. Zij had de zoekbalk en resultaten al helemaal werkend, ze had alleen hulp nodig met het goed werkend krijgen van deze specifieke recommendations. De aanpassing wat ik heb gemaakt, om dit te laten werken zijn:
+  - Form method van de "swipe" knop naar GET veranderd, dit heb ik gedaan zodat de parameters in de url komen. Een vraag die ik mijzelf stelde was namelijk: "Hoe kan ik het beste de gegevens van het nummer waar ik recommendations op zoek, opslaan", de conclusie hiervan was de url, aangezien deze globaal beschikbaar is en niet weggaat als er een nummer wordt geliked/disliked.
+  - De getRecommendations functie aangepast zodat deze werkt met allerlei verschillende parameters. Nu kan het in dezelfde functie beide gevallen: seed_tracks & seed_artists, afhandelen.
+  - In de front-end code de parameters uit de url halen, zodat deze gebruikt kan worden om een nieuw nummer aan te maken gebaseert op het juiste nummer/artiest. \
+### Dit is de code geworden:
+Server.js:
+```
+/*==========================================\
+
+           Searched recommendations
+
+===========================================*/
+app.get('/search-recommendations', async (req, res) => {
+    try {
+        const { seed_uri, seed_type, seed_name } = req.query
+
+        if (!seed_uri || !seed_type) {
+            return res.status(400).json({ error: 'No query provided' })
+        }
+        const limit = 2
+        const recommendedTracks = await getRecommendations(req, limit, seed_type, [seed_uri])
+        res.render('pages/recommendations', { tracks: recommendedTracks, user: req.session.user, seed_name: seed_name })
+    } catch (error) {
+        console.error('Error fetching recommendations:', error)
+        res.status(500).json({ error: 'An error occurred while fetching recommendations.' })
+    }
+})
+
+app.get('/new-search-recommendation', async (req, res) => {
+    try {
+        const { seed_type, seed_uri } = req.query
+
+        if (!seed_type || !seed_uri) {
+            return res.status(400).json({ error: 'Missing seed_type or seed_uri' })
+        }
+
+        const limit = 1
+        const recommendedTracks = await getRecommendations(req, limit, seed_type, [seed_uri])
+        res.json({ recommendation: recommendedTracks[0] })
+    } catch (error) {
+        console.error('Error fetching new recommendation:', error)
+        res.status(500).json({ error: 'An error occurred while fetching a new recommendation.' })
+    }
+})
+
+
+async function getRecommendations(req, limit, seed_type, seed_uri) {
+    try {
+        let approvedRecommendations = []
+        let remainingLimit = limit
+        
+        while (remainingLimit > 0) {
+                const recommendations = (
+                    await fetchWebApi(
+                        req,
+                        `v1/recommendations?limit=${remainingLimit}&${seed_type}=${seed_uri.join(',')}`,
+                        'GET'
+                    )
+                ).tracks
+
+            const filteredRecommendations = await filterRecommendations(req, recommendations)
+            approvedRecommendations.push(...filteredRecommendations)
+            remainingLimit = limit - approvedRecommendations.length
+        }
+
+        return approvedRecommendations.slice(0, limit)
+    } catch (error) {
+        console.error('Error getting recommendations:', error)
+    }
+}
+```
+
+
 
 ### Welke hulpvragen heb ik?
 Welke dingen zijn nog niet duidelijk of moeilijk, waarbij kun je hulp gebruiken?
@@ -391,22 +456,6 @@ Beschrijf het volgende:
 * - Bij mijn eerste onderzoek had ik de "Authorization code with PKCE" flow gebruikt. Maar die flow was blijkbaar bedoelt voor client-side code. Tijdens mijn onderzoek ben ik erachter gekomen dat we de "Authoruization flow" kunnen gebruiken en daar een server-side secret key te gebruiken. Daarnaast had ik een probleem met het laten zien van de scopes zodat gebruiker hierop kan agree-en. Dit kon ik oplossen door paramater: "show_dialog: true" mee te geven aan "https://accounts.spotify.com/authorize?"
 * Ik kreeg een tijd de authorization niet werkend met de "Authorization flow" en had daarom de "Authorization flow PKCE" geprobeerd. deze werkte wel met voorbereide code van spotify, maar dit bleek toch niet de juiste en gepaste flow te zijn voor onze app.
 * Wij gaan dus verder met de authorization flow aangezien we deze veilig werkend kunnen krijgen op onze server-side code en dit maakt de code voor het inloggen ook een stukje eenvoudiger dan met PKCE
-
-## Naam onderwerp
-Beschrijf het volgende:
-* Welk technisch onderwerp heb je onderzocht?
-* Welke bronnen heb je geraadpleegd?
-* Wat heb je geleerd over het onderwerp, welke conclusies heb je getrokken?
-* Welke alternatieve oplossingen heb je onderzocht? Denk bv aan verschillende libraries of modules, frontend of backend oplossingen, verschillende manieren om je data te organiseren etc.
-* Welke oplossing heb je gekozen en waarom?
-
-## Naam onderwerp
-Beschrijf het volgende:
-* Welk technisch onderwerp heb je onderzocht?
-* Welke bronnen heb je geraadpleegd?
-* Wat heb je geleerd over het onderwerp, welke conclusies heb je getrokken?
-* Welke alternatieve oplossingen heb je onderzocht? Denk bv aan verschillende libraries of modules, frontend of backend oplossingen, verschillende manieren om je data te organiseren etc.
-* Welke oplossing heb je gekozen en waarom?
 
 # Evaluatie
 Beschrijf het volgende:
