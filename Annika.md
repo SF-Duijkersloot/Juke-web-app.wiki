@@ -2,7 +2,7 @@
 
 ## Week 3
 Deze week hebben we vrij weinig gedaan, omdat we nog aan het orienteren waren wat we wilden doen. We waren toen in week 3 ook niet met het hele team aanwezig en hebben gewacht tot we met iedereen konden beginnen met het ontwerpen. 
-Deze week was dus les volgen en de benodigde dingen die we in de les moesten doen uitwerken, daarnaast dus ook de repository aangemaakt. 
+Deze week was dus les volgen en de benodigde dingen die we in de les moesten doen uitwerken, daarnaast heeft Sep ook de repository aangemaakt. 
 
 
 ## Week 4
