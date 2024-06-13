@@ -1,7 +1,5 @@
 # _Welkom_ bij mijn Wiki :)
 
-***
-
 # Week 3
 Deze week hebben we vrij weinig gedaan, omdat we nog aan het orienteren waren wat we wilden doen. We waren toen in week 3 ook niet met het hele team aanwezig en hebben gewacht tot we met iedereen konden beginnen met het ontwerpen. 
 Deze week was dus les volgen en de benodigde dingen die we in de les moesten doen uitwerken, daarnaast dus ook de repository aangemaakt. 
@@ -127,10 +125,8 @@ Ook heb ik de activiteit blokken/'cards' op de profiel pagina opnieuw gestyled, 
 <img height="200" alt="Screenshot 2024-06-10 at 13 10 16" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/14513b85-909c-4f82-97fc-ceee5acea337">
 <img height="400" alt="Screenshot 2024-06-10 at 13 28 35" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/7819b96a-0555-4ef1-b4ba-7b5a9199e185">
 
-
-### prototype en uitwerken
-
-ik heb deze week geprobeerd met display flex responsive the maken als je genoeg ruimte hebt om zo veel mogelijk naast elkaar te hebben en anders twee collumns hebt. 
+Ik deze week de liked en disliked pagina gemaakt, waarbij het een lijstje is met alle nummers die je of links of rechts hebt geswiped. Op deze pagina kan je als gebruiker toch een gelikete nummer 'disliken' en dat het nummer naar de disliked pagina gaat en andersom. 
+Dit is een heel belangrijk onderdeel voor de responsiveness en heb gebruik gemaakt van display flex en een widht en height te geven zodat het op de mobiele versie 2 kollomen zijn en als er meer ruimte is, meer kollomen komt. 
 
 <img width="500" alt="Screenshot 2024-06-10 at 13 14 30" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/fae56434-fb9e-42c1-a152-842b2ac19347">
 <img width="500" alt="Screenshot 2024-06-10 at 13 14 47" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/99bb3e18-14a0-44b9-9dc5-584249651b25">
