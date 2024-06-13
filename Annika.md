@@ -102,9 +102,7 @@ Zoals je hierboven kan zien, heb ik deze week de aanmeldpagina veranderd doormid
 >  willen we de button nu zwart of orange?
 > - om meer aandacht te trekken voor de connect button is juke. logo nu zwart en de button orange!
 
-
-
-## Week 7
+# Week 7
 Deze week begon goed, omdat ik meteen een error kreeg dat de nodemon was gecrasht!- not. Door het verleden dacht ik dat het aan mij zou liggen, maar gelukkig lag het aan de backend code die sep had gemaakt en moest ik iets installeren om het op te lossen. Ik was wel even bang dat alles weer kapot was en weer al mijn werk was kwijt geraakt. 
 
 <img width="800" alt="Screenshot 2024-06-06 at 21 42 27" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/42bc0127-f580-4209-8452-b25727db7b0c">
@@ -139,14 +137,15 @@ Dit is de css code die ik ervoor heb gebruikt.
 
 Mijn vragen van week 7 zijn:
 > moet er nog een hart icoon komen of houden we disliked en liked text op activiteit?
-> ja, en er moet duidelijk te zien zijn dat het gefavoriet is en nog onzeker hoe we dat willen doen
+> - ja, en er moet duidelijk te zien zijn dat het gefavoriet is en nog onzeker hoe we dat willen doen
 
 > als we icoon doen, willen we een animatie bij toevoegen?
-> het is wel leuk, maar alleen als er tijd vrij is. 
+> - het is wel leuk, maar alleen als er tijd vrij is. 
 
 > wat moet er nog meer gebeuren?
-> light/darkmode vooral.
-## Week 8
+> - light/darkmode vooral.
+
+# Week 8
 
 Deze week heb ik me georienteerd op de animatie en de laatste punthjes op de i. 
 https://codepen.io/patriciamolnar/pen/NWgPZJq?editors=1100
