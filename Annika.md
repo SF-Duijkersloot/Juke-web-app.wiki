@@ -144,6 +144,11 @@ Dit is de css code die ik ervoor heb gebruikt.
 
 ## Week 8
 
+Deze week heb ik me georienteerd op de animatie en de laatste punthjes op de i. 
+https://codepen.io/patriciamolnar/pen/NWgPZJq?editors=1100
+
+deze tutorial heb ik dus gevolgd en hij werkt gelukkig! - wel met een andere svg, omdat de svg die we al hadden had andere code in de svg zelf en toen werkte het niet. 
+
 # Technisch onderzoek
 ## Naam onderwerp
 
