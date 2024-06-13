@@ -18,6 +18,13 @@ In deze week hadden we niet veel les door een paar feestdagen, daarom hebben wij
 Al ons werk van deze week is te zien in de Wiki/Ontwerp
 
 ## Week 5
+Deze week zijn we begonnen met het maken van de Lo-Fi ontwerpen op Figma en heb ik basis gestart voor de Front-End coden.
+
+- **Verbeelden & Conceptualiseren** -> Annika en ik zijn in de les de Lo-Fi schermen gaan uitwerken in Figma. Hiervoor hebben wij gekeken wat de gebruiker allemaal wel en niet nodig heeft om onze app te gebruiken. Ook had ik een snelle schetsen hiervoor gebruikt hoe de gebruiker door de app zal ga
+![92432270-2542-45d9-8473-18426fe15440](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/aa578e27-bb5e-4eb6-bad5-e6b236acb704)
+an.
+![image](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/fc115c6a-e99f-42c8-b365-dc65dbdf4d73)
+
 ## Week 6
 ## Week 7
 ## Week 8
