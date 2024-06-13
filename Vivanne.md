@@ -152,19 +152,12 @@ Deze week heb ik de hele profiel pagina werkend gekregen.
 
 <img width="324" alt="image" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/58852113/22b23697-443a-49ed-97ff-0e0e7ec47576">
 
-
+ 
 # Technisch onderzoek
 ## Genres
-Beschrijf het volgende:
-* Welk technisch onderwerp heb je onderzocht?
-* Welke bronnen heb je geraadpleegd?
-* Wat heb je geleerd over het onderwerp, welke conclusies heb je getrokken?
-* Welke alternatieve oplossingen heb je onderzocht? Denk bv aan verschillende libraries of modules, frontend of backend oplossingen, verschillende manieren om je data te organiseren etc.
-* Welke oplossing heb je gekozen en waarom?
 
-## Naam onderwerp
-## Naam onderwerp
-_Vul naar behoefte aan met meer onderwerpen_
+ik heb onderzoek gedaan naar de verschillende manieren om te swipen. Op basis van zoekresultaten, artiesten, tracks en je toptracks. Het enige probleem was dat we eigenlijk genres er ook in wilde verwerken. Nou was ik daar al twijfelachtig over vanwege het nut: op een genre swipen leek me wat te algemeen, en hetzelfde zou je bereiken als je zou swipen gebaseerd op een artiest(die dan een bepaald genre gevoel zou hebben). Maar na wat onderzoek gedaan te hebben kwam ik er ook achter dat je niet kon swipen genre. Vanuit de API stond er alleen bij een artiest een genre aangegeven. Niet bij tracks. Dit zou dus net te moeilijk worden. Wel wilden we heel graag ergens je topgenres aangeven. Toen heb ik er samen met Annika en Joost voor gekozen om dit alleen op de profiel pagina te doen. En niet op de zoekpagina, net als topartiesten en top nummers (die dus wel worden getoond op de zoekpagina). Het ophalen van topgenres zou ik dan via de topartiesten moeten vinden. Waaraan dus genres staan gekoppeld vanuit de API.
+
 
 # Evaluatie
 Beschrijf het volgende:
