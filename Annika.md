@@ -1,12 +1,12 @@
 # _Welkom_ bij mijn Wiki :)
 
 
-## Week 3
+# Week 3
 Deze week hebben we vrij weinig gedaan, omdat we nog aan het orienteren waren wat we wilden doen. We waren toen in week 3 ook niet met het hele team aanwezig en hebben gewacht tot we met iedereen konden beginnen met het ontwerpen. 
 Deze week was dus les volgen en de benodigde dingen die we in de les moesten doen uitwerken, daarnaast dus ook de repository aangemaakt. 
 
 
-## Week 4
+# Week 4
 Deze week zijn we begonnen met de naam en ontwerp te bedenken. Voor Orienteren & Begrijpen en Samen ontwerpen heb ik dus deze week met mijn team een moodboard gemaakt om te kijken hoe een muziek app er uit ziet en wat wij er van willen gebruiken, met de juiste kleuren. Daarna hebben we lang nagedacht over hoe we het willen noemen en kwamen uiteindelijk door een woordenboek bij **Juke.** wat dus afstamt van een jukebox met een platenspeler. Ook hebben we samen met het hele team een user requirement list gemaakt om te gaan kijken wat de gebruiker wilt en nodig heeft. DIt zijn de bronnen die ik deze week heb gebruikt:
 
 - https://huemint.com/
@@ -24,7 +24,7 @@ Voor Conceptualiseren, prototype en evalueren hebben we nog niks gedaan, omdat w
 <img width="500" alt="Screenshot 2024-06-13 at 16 49 06" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/191d9230-df36-4236-b4f3-6f7dc6c15f67">
 <img width="500" alt="Screenshot 2024-06-13 at 16 55 13" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/35da4f8d-bfc9-442c-b92e-65babf0d9479">
 
-## Week 5
+# Week 5
 Voor als evaluatie aan het begin van de week, hebben we afgesproken dat we op de telefoon versie zouden beginnen en dan verder zouden werken naar desktop. 
 
 Deze week heb ik een goede start kunnen maken. Ik heb namelijk voor het eerst gecodeerd aan het project. Ik ben begonnen met de aanmeldpagina met een aanmeldformulier en de swipepagina.
@@ -36,20 +36,27 @@ Ik heb deze week onderzoek gedaan naar de formulieren, omdat ik zelf niet goed w
 
 Daarnaast zijn Joost en ik deze week begonnen met de lo-fi wireframes om een beeld te krijgen wat we precies willen en waar het moet zitten. Dit zijn de wireframes die we ik week 5 hebben gemaakt:
 
-<img width="500" alt="Screenshot 2024-05-24 at 14 00 03" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/1ace78f7-6205-42f9-b144-c847ce21062c">
+<img height="500" alt="Screenshot 2024-05-24 at 14 00 03" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/1ace78f7-6205-42f9-b144-c847ce21062c">
 
-Na de wireframes te hebben gemaakt ben ik begonnen aan het coderen van de swipe en aanmeld pagina. Door Chatgpt is het me best goed gelukt om de swipefunctie te krijgen met het effect van tinder, dus daar was ik super blij mee! 
+Na de wireframes te hebben gemaakt ben ik begonnen aan het coderen van de swipe en aanmeld pagina. Door Chatgpt is het me best goed gelukt om de swipefunctie te krijgen met het effect van tinder, dus daar was ik super blij mee! Ik was super trots op mezelf over hoe het aanmeld formulier en uit zag en was er zeker tevreden mee. 
 
 <img height="500" alt="Screenshot 2024-05-24 at 14 01 30" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/7480affa-d9f1-43d3-9a03-3f22c3edc044">
 <img height="500" alt="Screenshot 2024-05-24 at 14 02 23" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/fa82b1d4-73f4-4514-8fdd-4e02a4838c5d">
 
-## Hulpvragen
-Willen we een aanmeld scherm of een verbind met spotify pagina?
-wat is de regel voor dit project voor de aanmelden pagina?
-willen we beginnen met dark of lightmode?
+Ik heb aan het einde van de week laten zien wat ik heb gedaan en mijn team vond dat ik goed werk had gedaan en waren er blij mee. 
+Alleen ik kreeg wel als feedback dat het formulier weg moest, omdat we alleen een knop met 'verbind met spotify' op de pagina wilden en niet een heel formulier. 
+
+### Dit waren ook mijn vragen van week 5:
+- Willen we een aanmeld scherm of een verbind met spotify pagina?
+--- dus de verbind met spotify button en geen aanmeldformulier, omdat je dan makkelijk met spotify kan connecten en je ook alleen de website kan gebruiken als je een spotify account hebt. 
+
+- wat is de regel voor dit project voor de aanmelden pagina?
+--- de button verbind met spotify is goed gekeurd en hoefden geen formulier te gebruiken per se. 
+- willen we beginnen met dark of lightmode?
+--- we hebben besloten om te beginnen met light mode en dan last minute de darkmode feature toe te voegen. 
 
 
-## Week 6
+# Week 6
 FYI Ik weet dat ik veel ChatGPT gebruik, maar heb op gemerkt deze week dat het me super heeft geholpen. Ik heb deze week namelijk een domme fout gemaakt en niks opgeslagen in github en in de verkeerde branch gezeten dus ik was al mijn werk kwijt die ik deze week had gemaakt, maar door chatGPT kon ik grootendeels weer terug vinden:)
 
 ### orienteren
