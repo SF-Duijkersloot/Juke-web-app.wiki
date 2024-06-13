@@ -106,16 +106,15 @@ Zoals je hierboven kan zien, heb ik deze week de aanmeldpagina veranderd doormid
 
 
 ## Week 7
-Deze week begon goed, omdat ik meteen een error kreeg dat de browser was gecrasht!- not
+Deze week begon goed, omdat ik meteen een error kreeg dat de nodemon was gecrasht!- not. Door het verleden dacht ik dat het aan mij zou liggen, maar gelukkig lag het aan de backend code die sep had gemaakt en moest ik iets installeren om het op te lossen. Ik was wel even bang dat alles weer kapot was en weer al mijn werk was kwijt geraakt. 
+
 <img width="500" alt="Screenshot 2024-06-06 at 21 42 27" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/42bc0127-f580-4209-8452-b25727db7b0c">
 
-Deze week is deze error in mijn terminal gekomen, en wil gaan uitzoeken wat er aan de hand is. - dit was omdat de route van de back end is veranderd. 
-### Begrijpen
-
+Verder wilde ik deze week graag kijken of we animaties konden toepassen op onze website, en dacht aan een favorieten animatie. We hadden namelijk al een heart svg van spotify en wilde dus onderzoeken of ik met een svg een animatie kon toevoegen. Dit is een codepen die ik heb gevonden waar ze laten zien wat ze ervoor hebben gebruikt en een link naar een youtube video voor een uitgebreidere tutorial:
 https://codepen.io/patriciamolnar/pen/NWgPZJq
-Ik wilde graag een animatie aan de favorieten icon toevoegen, maar deze heb ik voor deze week laten liggen omdat er andere dingen belangrijker waren dan een animatie toevoegen. Hier heb ik dan wel onderzoek gedaan om te kijken hoe ik een animatie aan een svg kan toevoegen. 
 
-Ook vroeg ik me af hoe ik een icon kleur veranderen als het een andere screenwidth heeft(in de navigatie), en heb dit ook toegepast op de images van de links naar liked en disliked, omdat het origineel witte icons waren en die ik daar zwart wil hebben. 
+Ik had het erover met Joost en we zeiden allebei dat het niet een high important ding op het moment was en heb ik het deze week laten liggen en als we er tijd voor gaan hebben en wel gaan toepassen. 
+Ook vroeg ik me af hoe ik een icon kleur kan veranderen als het een andere screenwidth heeft(in de navigatie), en heb dit ook toegepast op de images van de links naar liked en disliked, omdat het origineel witte icons waren en die ik daar zwart wil hebben. 
 
 <img width="500" alt="Screenshot 2024-06-10 at 13 37 43" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/77386eaa-7106-45a7-9035-134867e26d0a">
 
