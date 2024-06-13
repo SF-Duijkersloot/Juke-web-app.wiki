@@ -20,10 +20,35 @@ Al ons werk van deze week is te zien in de Wiki/Ontwerp
 ## Week 5
 Deze week zijn we begonnen met het maken van de Lo-Fi ontwerpen op Figma en heb ik basis gestart voor de Front-End coden.
 
-- **Verbeelden & Conceptualiseren** -> Annika en ik zijn in de les de Lo-Fi schermen gaan uitwerken in Figma. Hiervoor hebben wij gekeken wat de gebruiker allemaal wel en niet nodig heeft om onze app te gebruiken. Ook had ik een snelle schetsen hiervoor gebruikt hoe de gebruiker door de app zal ga
+- **Verbeelden & Conceptualiseren** -> Annika en ik zijn in de les de Lo-Fi schermen gaan uitwerken in Figma. Hiervoor hebben wij gekeken wat de gebruiker allemaal wel en niet nodig heeft om onze app te gebruiken. Ook had ik een snelle schetsen hiervoor gebruikt hoe de gebruiker door de app zal gaan.
 ![92432270-2542-45d9-8473-18426fe15440](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/aa578e27-bb5e-4eb6-bad5-e6b236acb704)
-an.
+
 ![image](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/fc115c6a-e99f-42c8-b365-dc65dbdf4d73)
+
+- **Evalueren** -> Voor dat we begonnen met coderen had ik met Annika voorgesteld en afgesproken dat we mobile first zouden en doen en later uitwerken naar desktop. Wij hebben hiervoor gekozen omdat ons concept meer app/mobile gericht is en het überhaupt makkelijker is om mobile eerst te doen.
+
+- **Prototypen & uitwerken** -> Verder ben ik begonnen met hoe we ons Style Guide om konden zetten naar coden. Hiervoor heb ik gebruik gemaakt van de var() function in css.
+bron:https://www.w3schools.com/css/css3_variables.asp
+![image 28](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/4fe39db7-3da4-491a-8308-1509756f1959)
+![image 29](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/b6f87377-c863-465a-970c-69b86e11f4a1)
+Ook stelde ik voor aan Annika dat we gebruik zullen maken van partials voor de nav, zodat wij deze niet overal op elke pagina opnieuw der in hoefde te zetten.
+bron: https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application#step-2-creating-the-ejs-partials
+![image 33](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/856c1207-8bfe-4b16-941e-3e98714146c0)
+![image 30](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/43a53a58-f33c-48df-8f41-a31e4250b4bb)
+Als laatst heb ik ook een start gemaakt met het maken van de zoek-pagina.
+![image 27](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/85eca482-36b1-4ba1-a73e-06922a01dd1e)
+
+- **Orienteren & Begrijpen** -> Samen met Annika hebben wij nagedacht over hoe de navigatie er uit zou komen te zien. Wij hadden 2 opties en zijn op basis van gebruiksvriendelijkheid en funcionaliteit voor de eerste onderstaande Lo-Fi nav gegaan. 
+![image](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/08edd8b0-4883-4c9b-8a3f-bd2f43b3ecfa)
+![image](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/82f16dc6-f636-4c40-ab11-f82a5ddb33a2)
+
+### Welke hulpvragen heb ik?
+Moeten we nou .index of .ejs bestanden schrijven?
+- sep: .ejs!
+
+### Welke feedbackvragen heb ik?
+Hoe zien we het swipen op desktop voor ons? Ook swipen of met toetsenbord? Misschien video op desktop?
+- Video is niet handig, en kunnen zowel swipen als met toetsenbord en ook buttons.
 
 ## Week 6
 ## Week 7
