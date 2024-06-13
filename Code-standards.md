@@ -1,6 +1,6 @@
 Beschrijf de binnen het team afgesproken code standards.
 
-
+# css
 kleuren: 
 *     --primary: #EB8802;
 *     --secondary: #FFC570;
@@ -21,3 +21,14 @@ typografie:
 
 - altijd em gebruiken. 
 - altijd aan deze typografie houden
+
+
+# Javascript
+
+### Naamgeving
+- Functies moeten duidelijke namen krijgen die aangeven wat ze doen, indien nodig moeten er comments worden bijgevoegd voor verdere verduidelijking
+- Variabelen moeten d.m.v. hun naam kunnen aangeven wat hun doel is en waar het gebruikt voor kan worden
+
+### Commenting
+- Grotere secties code moeten een comment block krijgen die de onderdelen visueel onderscheiden en die verduidelijking geven over de betreffende sectie
+- Voor onduidelijke regels code, schrijf een korte verduidelijkende comment achter of boven de regel code.
