@@ -23,7 +23,6 @@ _Herhaal deze structuur voor elke projectweek_
 
 > **Oriënteren en begrijpen**: We hebben deze week gespard over ons concept en schermen flow, zodat iedereen op een lijn zat met welke pagina's we zouden gaan maken en wisten wat wel en niet mogelijk was met de app. Bijvoorbeeld muziek swipen gebaseerd op genre. We hebben dus de keuze gemaakt om alleen te kunnen swipen op tracks en artiesten.
 
-### Welke hulpvragen heb ik? /
 ### Welke feedbackvragen heb ik?
 
 > Hoe moet ik nu verder? Ik heb nooit eerder met backend code gewerkt en het is me niet duidelijk waar ik nu moet beginnen. Vooral omdat Sep ook wel al wat dingen had opgezet. Hier was ik nog maar een klein beetje over ingelicht.
@@ -34,7 +33,7 @@ _Herhaal deze structuur voor elke projectweek_
 ## Week 5
 
 ### Wat heb ik deze week gedaan per competentie?
-> Prototypen en uitwerken: MongoDB aangemaakt!
+> Prototypen en uitwerken: MongoDB aangemaakt! (als oefening)
 > Samen ontwerpen / Oriënteren en begrijpen: Ik heb samen met Sep de User Requirement list opgesteld. Om daaruit prioriteiten te stellen hebben we de MoSCoW methode toegepast op de lijst.
 
 ### Welke hulpvragen heb ik?
