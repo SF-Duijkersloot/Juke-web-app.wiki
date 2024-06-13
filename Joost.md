@@ -1,7 +1,32 @@
-_Elk teamlid maakt een eigen persoonlijke pagina._
-
-# Verslag per week
+# Wiki Joost :)
+ 
 ## Week 3
+In deze week hadden we niet veel les door een paar feestdagen, daarom hebben wij dan ook niet veel deze week gedaan naast het oriënteren van wat wij als team aan willen werken en maken. Wij hebben uiteindelijk gekozen om met de Spotify API te gaan werken. Ook hebben we nog de een dev branch aangemaakt en een read.me toegevoegd.
+
+
+## Week 4
+### Wat heb ik deze week gedaan per competentie?
+- **Verbeelden & Conceptualiseren** -> Ik heb deze week samen met ons team aam ons eerste concept gewerkt, hiervoor hebben wij een Moodboard samen gemaakt en vanuit daar een logo, naam en font gekozen. Ik heb daarna een Style Guide uitgewerkt die de basis legde voor onze site.  
+
+- **Orienteren & Begrijpen** -> Als team hebben wij ook nog een User Requirement List en Empathy Map gemaakt om de wensen en doelen van de doelgroep te verbeelden. 
+
+### Moodboard
+![moodboard](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/4702c41f-3c7f-4172-bc63-5dc08476bcc6)
+### Style Guide
+![Style Guide](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/ed0d16b2-9068-4fab-8296-32e687f11ea1)
+
+Al ons werk van deze week is te zien in de Wiki/Ontwerp
+
+## Week 5
+## Week 6
+## Week 7
+## Week 8
+
+
+
+
+
+
 ### Wat heb ik deze week gedaan per competentie?
 Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
 
@@ -14,18 +39,7 @@ Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je
 ### Welke feedback heb ik ontvangen?
 Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
 
-## Week 4
-_Herhaal deze structuur voor elke projectweek_
 
-### Wat heb ik deze week gedaan per competentie?
-### Welke hulpvragen heb ik?
-### Welke feedbackvragen heb ik?
-### Welke feedback heb ik ontvangen?
-
-## Week 5
-## Week 6
-## Week 7
-## Week 8
 
 # Technisch onderzoek
 ## Naam onderwerp
