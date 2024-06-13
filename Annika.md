@@ -25,17 +25,16 @@ Voor Conceptualiseren, prototype en evalueren hebben we nog niks gedaan, omdat w
 <img width="500" alt="Screenshot 2024-06-13 at 16 55 13" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/35da4f8d-bfc9-442c-b92e-65babf0d9479">
 
 ## Week 5
+Voor als evaluatie aan het begin van de week, hebben we afgesproken dat we op de telefoon versie zouden beginnen en dan verder zouden werken naar desktop. 
+
 Deze week heb ik een goede start kunnen maken. Ik heb namelijk deze week voor het eerst gecodereerd van het project. ik ben begonnen met de aanmeld pagina met een aanmeld formulier en de swipe pagina. 
 
-Ik heb deze week onderzoek gedaan naar de formulieren, omdat ik zelf niet goed wist hoe ik die moest gebruiken en vooral moest stijlen. 
+Ik heb deze week onderzoek gedaan naar de formulieren, omdat ik zelf niet goed wist hoe ik die moest gebruiken en vooral moest stijlen. Dit zijn een paar bronnen die ik heb gebruikt voor het stylen van de form en vooral de input:
+-https://developer.mozilla.org/en-US/docs/Learn/Forms/Styling_web_forms
+-https://stackoverflow.com/questions/9326352/is-it-possible-to-style-a-value-of-an-input-text
+-https://www.w3schools.com/css/tryit.asp?filename=trycss_form_button
 
-https://stackoverflow.com/questions/9326352/is-it-possible-to-style-a-value-of-an-input-text
-
-ik ben bezig geweest met twee paginas te stylen. De aanmeld Pagina en de swipe pagina. En zelf wist ik nog niet hoe ik precies de input kon stylen, maar is dus gelukt met typografie en kleur en vorm.
-
-### conceptualiseren:
-
-Ik heb deze week een paar wireframes gemaakt
+Daarnaast zijn Joost en ik deze week begonnen met de lo-fi wireframes om een beeld te krijgen wat we precies willen en waar het moet zitten. 
 
 <img width="300" alt="Screenshot 2024-05-24 at 14 00 03" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/1ace78f7-6205-42f9-b144-c847ce21062c">
 
