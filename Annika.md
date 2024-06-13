@@ -79,8 +79,9 @@ Zo ziet het er nu uit:
 <img height="400" alt="Screenshot 2024-06-02 at 20 31 54" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/709ae071-0471-45ad-8b1b-a14f33029251">
 <img height="400" alt="Screenshot 2024-06-02 at 20 32 10" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/081d3b21-5b6f-4978-a446-992812394fe2">
 
-### Conceptualiseren 
-Met de aanmeld pagina heb ik goed onderzocht hoe ik de belangrijkste dingen goed kon highlighten en wat secondair was. 
+Ik heb dus ook goed kunnen conceptualiseren deze week. Ik moest deze week goed nadenken welke kleuren waar ik moet gebruiken en de positionering van de elementen. 
+Met de navigatie heb ik er voor gekozen om het beneden aan de rechterkant te zetten , omdat het de standaard kant is voor een menu en niet in de weg zit van het swipe gebeuren. De navigatie valt ook goed op door de orange kleur en is makkelijk te gebruiken. 
+
 <img width="300" alt="Screenshot 2024-06-02 at 20 39 35" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/8e497f58-50da-4a0f-a5e9-1020eb62fe1e">
 <img width="1000" alt="Screenshot 2024-06-02 at 20 48 38" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/c5cdceb6-496e-49c6-9d8a-f52978ac5cc8">
 
