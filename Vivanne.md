@@ -39,13 +39,28 @@ _Herhaal deze structuur voor elke projectweek_
 ### Welke hulpvragen heb ik?
 > Wat is MongoDB precies. Database?
 
+## Week 6
+
+### Wat heb ik deze week gedaan per competentie?
+> **Evalueren**: Sep en ik hebben geïttereerd over wat handig zou zijn met swipen. Alleen op je toptracks en artiesten (wat we al aan het bouwen waren > "is dit goed genoeg?"), of ook op eventuele zoekresultaten, zodat je je beeld meer kan verbreden in de app. Omdat de gebruiker zijn/haar doel is om nieuwe muziek te leren kennen, vonden we het een goed idee om swipen gebaseerd op zoekresultaten, in onze website toe te voegen. Zo kan de gebruiker evt nog nieuwe genres leren kennen die hij/zij in eerste instantie nooit zou beluisteren, en zijn 'muziekscope' verbreden.
+
+> **Prototypen en uitwerken**: Deze week heb ik gewerkt aan wat simpele functies waarvan we ook zeker wisten dat we dit wilde verwerken in de website. Denk aan een logout button, het ophalen van profielgegevens en ik heb een begin gemaakt aan het toevoegen van een nummer in een playlist.
+
+Logout:
+<img width="492" alt="Scherm­afbeelding 2024-06-13 om 17 14 08" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/58852113/42d081d5-d3bf-4376-98fd-16f435443dd2">
+
+Profielgegevens opvragen: 
+<img width="460" alt="Scherm­afbeelding 2024-06-13 om 17 15 37" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/58852113/79b3ddba-e44c-450c-9c88-54cf83c38875">
+
+
+> **Oriënteren en begrijpen**: We hebben deze week gespard over ons concept en schermen flow, zodat iedereen op een lijn zat met welke pagina's we zouden gaan maken en wisten wat wel en niet mogelijk was met de app. Bijvoorbeeld muziek swipen gebaseerd op genre. We hebben dus de keuze gemaakt om alleen te kunnen swipen op tracks en artiesten.
+
 ### Welke feedbackvragen heb ik?
-/
+
+> Hoe moet ik nu verder? Ik heb nooit eerder met backend code gewerkt en het is me niet duidelijk waar ik nu moet beginnen. Vooral omdat Sep ook wel al wat dingen had opgezet. Hier was ik nog maar een klein beetje over ingelicht.
 
 ### Welke feedback heb ik ontvangen?
-/
-
-## Week 6
+> Sep heeft wat uitleg gegeven over hoe verder en wat hij al had opgezet qua code. Ook heb ik gehoord dat het handig was om de uitleg video over Github te kijken. Dit zou later in het project minder chaos veroorzaken.
 ## Week 7
 ## Week 8
 
