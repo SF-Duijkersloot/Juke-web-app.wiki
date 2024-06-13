@@ -47,6 +47,8 @@ Als laatst heb ik ook een start gemaakt met het maken van de zoek-pagina.
 ![image](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/08edd8b0-4883-4c9b-8a3f-bd2f43b3ecfa)
 ![image](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/82f16dc6-f636-4c40-ab11-f82a5ddb33a2)
 
+- **Samen ontwerpen** -> Deze week heb ik veel samengewerkt met Annika in de lessen en heb daar toen veel kleinen ontwerp vragen aan elkaar gesteld en samen over ontwerp keuzes nagedacht.
+
 ### Welke hulpvragen heb ik?
 Moeten we nou .index of .ejs bestanden schrijven?
 - sep: .ejs!
@@ -56,7 +58,44 @@ Hoe zien we het swipen op desktop voor ons? Ook swipen of met toetsenbord? Missc
 - Video is niet handig, en kunnen zowel swipen als met toetsenbord en ook buttons.
 
 ## Week 6
+Ik ben verder gegaan met het uitwerken van ons prototypen deze week. En verder verbeeld na maten van functies die wij toch niet of juist wel nog willen.
+
+- **Prototypen & uitwerken** -> Ik heb deze week allen de Genre pagina gemaakt aangezien ik het naast school deze week wat drukker had.
+
+![image 32](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/ff52fa29-a036-47d2-813b-2eb6fb98f7af)
+![image 34](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/a505e5e5-5a5d-4ee9-bbbc-9ecf0c123d3d)
+
+- **Verbeelden & Conceptualiseren** -> Ook heb ik de Lo-fi aangepast op figma nadat we hadden besloten toch geen afspeellijst uit Spotify toe te voegen.
+
+![image](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/d92cbf72-fca9-436b-9f85-7f08a2c56fa4)
+
+- **Samen ontwerpen** ->
+### Welke feedbackvragen heb ik?
+Als we geen Afspeellijsten doen, wat willen we daarvoor in de plaats op de profiel-pagina? Misschien iets van statistieken?
+- Ja statestieken zijn prima.
+- Sep: misschien je top-genre met een horizontale scroll.
+
 ## Week 7
+- **Prototypen & uitwerken** -> Deze week ben ik begonnen met het uitwerken van de Profiel-pagina en list.js gebruikt voor de genre-pagina.
+
+![image 35](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/b52c826d-22c9-4b57-9a05-d225d66748a5)
+
+Daarnaast heb ik ook geleerd hoe ik er voor zorg dat een tekst op een regel blijft en hidden is wanneer het uit de container gaat.
+
+![image](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/8d6c4d64-0237-414b-90cb-b1f6acf7714a)
+
+
+bron: https://www.w3schools.com/howto/howto_css_hide_scrollbars.asp
+
+- **Samen ontwerpen** ->
+### Welke feedbackvragen heb ik?
+Aan Vivanne: Hebben we een zoekknop nodig bij de searchbar?
+- Ja dat is wel zo handig voor een betere User Interface.
+- Voor de list.js Genre is het niet nodig aangezien je toch al direct resultaat ziet wanneer er ingetypt wordt.
+
+
+
+
 ## Week 8
 
 
