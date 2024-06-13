@@ -2,7 +2,7 @@ Beschrijf de binnen het team afgesproken code standards.
 
 
 kleuren: 
-*    --primary: #EB8802;
+*     --primary: #EB8802;
 *     --secondary: #FFC570;
 *     --accent: #FFD774;
 *     --dark: #292929;
