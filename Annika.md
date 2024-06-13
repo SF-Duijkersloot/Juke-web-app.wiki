@@ -38,7 +38,6 @@ Daarnaast zijn Joost en ik deze week begonnen met de lo-fi wireframes om een bee
 
 <img height="300" alt="Screenshot 2024-05-24 at 14 00 03" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/1ace78f7-6205-42f9-b144-c847ce21062c">
 
-Ik heb ook individueel 
 Na de wireframes te hebben gemaakt ben ik begonnen aan het coderen van de swipe en aanmeld pagina. Door Chatgpt is het me best goed gelukt om de swipefunctie te krijgen met het effect van tinder, dus daar was ik super blij mee! Ik was super trots op mezelf over hoe het aanmeld formulier en uit zag en was er zeker tevreden mee. 
 
 <img height="500" alt="Screenshot 2024-05-24 at 14 01 30" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/7480affa-d9f1-43d3-9a03-3f22c3edc044">
@@ -68,7 +67,14 @@ Dit was de andere optie:
 <img height="200" alt="Screenshot 2024-06-13 at 17 24 43" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/c3ec61ee-d673-4812-9901-71e528404ba5">
 
 # Week 6
+
 FYI Ik weet dat ik veel ChatGPT gebruik, maar heb op gemerkt deze week dat het me super heeft geholpen. Ik heb deze week namelijk een domme fout gemaakt en niks opgeslagen in github en in de verkeerde branch gezeten dus ik was al mijn werk kwijt die ik deze week had gemaakt, maar door chatGPT kon ik grootendeels weer terug vinden:)
+
+Deze week heb ik me gefocust op de navigatie. Joost heeft onderzoek gedaan naar de partials, en hoe die moet worden toegepast in een ejs bestand en ben ik dus aan de slag geweest om de navigatie te bouwen. Ik kon gelukkig spieken bij mijn oude project van FED, waar ik ook een hamburger menu heb gebruikt met de spannetjes. De javascript code is wel ongeveer hetzelfde, maar de html en css is natuurlijk anders. Met de css heb ik ChatGPT om hulp gevraagd. 
+
+Dit is een link naar mijn openbare chat geschiedenis met chatGPT hoe de animatie werkt etc. Daarna vroeg ik wel een ander onderdeel over de swipe pagina. 
+https://chatgpt.com/share/d7ad8eef-dae0-43ee-a875-06ac4fed1530
+
 
 ### orienteren
 Ik heb deze week onderzoek gedaan naar de navigatie. Ik heb vooral gekeken naar mijn vorige project bij FED met de hamburger menu en die deels overgenomen, maar omdat het wel de standaard menu was en dit weer totaal andere heb ik daarnaast ChatGPT gevraagd of die mij kon helpen. 
