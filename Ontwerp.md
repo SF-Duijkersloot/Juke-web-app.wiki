@@ -10,14 +10,8 @@ Een app die de gebruikers helpt om reisgezelschap te zoeken voor hun volgende av
 Deze app koppelt taalstudenten aan moedertaalsprekers voor conversatie en taaluitwisseling op basis van gedeelde interessegebieden en beschikbaarheid. Gebruikers geven aan welke talen ze willen leren en welke ze kunnen onderwijzen, waarna ze gematcht worden op basis van hun taalniveau. Dit biedt studenten praktijkervaring en de mogelijkheid om direct met moedertaalsprekers te oefenen, terwijl taaldocenten anderen kunnen helpen en hun eigen kennis kunnen delen.
 
 # Onderbouwde keuze voor definitief concept
-Ons definitieve concept wordt de **Muziek ontdekkings app**, wij gaan door met dit concept omdat het ten eerste ook relevant is voor ons...
-
-#### Mogelijke naam: 
-* SoundScout
-* Chorus
-* Resonate
-* JukeBox
-* Juke
+Ons definitieve concept wordt de **Muziek ontdekkings app**, wij gaan door met dit concept omdat het ten eerste ook relevant is voor ons. Wij zijn muziek liefhebbers en wij zijn dus al deel van de doelgroep. Na een klein onderzoekje hebben wij gevonden dat de Spotify web API perfect hiervoor is, hier kunnen wij ook recommendations opvragen.
+#### Onze app zal "**Juke.**" heten
 
 # Beschrijving van de doelgroep
 - Kenmerken:
