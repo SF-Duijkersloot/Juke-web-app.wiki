@@ -148,13 +148,17 @@ Mijn vragen van week 7 zijn:
 ## Week 8
 Dit is de week van afronding. Vanaf deze week had ik wel tijd om de hartjes animatie toe te voegen, waarom ik dus me weer heb georienteerd op de tutorial van de svg. Wat ik wel jammer vind is dat ik een andere svg moest gebruiken dan de icoon die we al hadden. Ik heb namelijk expliciet de tutorial gevolgd en in de hartjes svg zat andere code in de svg zelf dan de icoon die de tutorial had. Ook had ik problemen met de border van het hartje, want die ging niet helemaal rond. Ik vond dat best vreemd, maar ik heb de stroke-dasharray(wat de gaten in de border maken) en de stroke-daskoffset(waar het begint) op 100 gezet en toen werkte het wel. 
 
+<img width="400" alt="Screenshot 2024-06-13 at 19 13 56" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/6e39c92c-4ac3-4487-829d-1135c055c6ce">
+<img width="400" alt="Screenshot 2024-06-13 at 19 14 11" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/83531362-3d60-49f5-983e-c84aa3ea3fba">
+
 Ernaast hebben Joost en ik problemen gehad met de dark-light modes, omdat de navigatie 3 verschillende onderdelen is en ik heb daar voor verschillende widths verschillende kleuren gegeven en het zag er niet meer uit. Joost heeft dit onderdeel grotendeels gemaakt/opgelost en alleen de navigatie hebben we moeten lopen zoeken hoe we het moeten fixen. En uiteindelijk kwamen we met de oplossing met media prefered darkmode en min-width 992px:
 
-<img width="500" alt="Screenshot 2024-06-13 at 19 24 19" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/598c3582-7364-4437-946d-5327200c7ce0">
+<img width="800" alt="Screenshot 2024-06-13 at 19 24 19" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/598c3582-7364-4437-946d-5327200c7ce0">
 
+En hebben we de navigatie er zo uitlaten zien: 
 
-<img width="300" alt="Screenshot 2024-06-13 at 19 13 56" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/6e39c92c-4ac3-4487-829d-1135c055c6ce">
-<img width="300" alt="Screenshot 2024-06-13 at 19 14 11" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/83531362-3d60-49f5-983e-c84aa3ea3fba">
+<img width="800" alt="Screenshot 2024-06-13 at 19 26 00" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/781ffa84-130b-4446-b3c1-c1f38d2ac4f7">
+
 
 https://codepen.io/patriciamolnar/pen/NWgPZJq?editors=1100
 
