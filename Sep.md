@@ -11,6 +11,8 @@
 
 ***
 
+- **Samen ontwerpen** -> Ik heb samen met joost protection op de main branch gezet. Er moet minimaal 1 reviewer zijn als je iets wil mergen in de main, ook mag je niet direct een bestand toevoegen aan de main, hier moet eerst een branch voor worden aangemaakt zodat je deze kan mergen met de main. Daarnaast heb ik wat verduidelijking gegeven aan ons team over het gebruik van branches, GitHub Desktop en commits.
+
 - **Verbeelden en conceptualiseren** -> Ik heb gewerkt (samen met het team) aan ons concept, wat nu Juke is geworden. Hier heb ik meegeholpen aan een moodboard, logo ideatie. Daarnaast heb ik een persona, empathy map en job stories gemaakt, wat aansluit bij ons persona en hun benodigheden. Resultaten zijn te zien op de **ontwerp pagina** (Moodboard, logo, stylesheet)
 
 #### Beschrijving van de doelgroep
@@ -132,7 +134,8 @@ Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je 
 ### Wat heb ik deze week gedaan per competentie?
 Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
 
-- **Samen ontwerpen** -> Ik had met Vivanne gewerkt aan een ToDo list voor onze back-end taken, zodat we deze konden verdelen, om zo een goede balans te behouden tussen ons werk.
+- **Samen ontwerpen** -> Ik heb een GitHub Project aangemaakt en uitgelegd hoe dit werkt aan de rest van het team, zodat wij als team een goede teamverdeling konden behouden en zodat we een goed overzicht hebben van alle taken wat nog gedaan moet worden en wie waar mee bezig is.
+![Screenshot 2024-06-13 at 21 35 14](https://github.com/SF-Duijkersloot/Juke-web-app/assets/43574905/4eefca84-0f9b-4dab-b981-e49d55857a7c)
 
 - **Oriënteren en begrijpen** -> Ik heb mijzelf verdiept in database structuren. Voor onze applicatie willen we voornamelijk: de recommended nummers en gebruikers activiteit opslaan in de database. Ik heb dit geprompt bij wat AI-tools:
 
@@ -498,36 +501,38 @@ async function getRecommendations(req, seedTracks, limit) {
 
 async function filterRecommendations(req, recommendations) {
     try {
-        const filteredRecommendations = recommendations.filter(async (track) => {
-            if (!hasPreviewUrl(track)) {
-                console.log(`Track "${track.name}" doesn't have a preview_url`);
-                return null;
-            }
+        const filteredRecommendations = await Promise.all(
+            recommendations.map(async (track) => {
+                if (!hasPreviewUrl(track)) {
+                    console.log(`Track "${track.name}" doesn't have a preview_url`)
+                    return null
+                }
 
-            const userRecommendations = await usersCollection.findOne(
-                {
-                    _id: req.session.user.id,
-                    'recommendations._id': track.id
-                },
-                { projection: { _id: 1 } }
-            );
+                const userRecommendations = await usersCollection.findOne(
+                    {
+                        _id: req.session.user.id,
+                        'recommendations._id': track.id
+                    },
+                    { projection: { _id: 1 } }
+                )
 
-            if (userRecommendations) {
-                console.log(`Track "${track.name}" already registered.`);
-                return null;
-            }
+                if (userRecommendations) {
+                    console.log(`Track "${track.name}" already registered.`)
+                    return null
+                }
 
-            return track;
-        });
+                return track
+            })
+        )
 
-        return filteredRecommendations.filter(Boolean);
+        return filteredRecommendations.filter(Boolean)
     } catch (error) {
-        console.error('Error filtering recommendations:', error);
+        console.error('Error filtering recommendations:', error)
     }
 }
 
 function hasPreviewUrl(track) {
-    return track.preview_url !== null && track.preview_url !== '';
+    return track.preview_url !== null && track.preview_url !== ''
 }
 ```
 
@@ -667,6 +672,128 @@ async function fetchNewRecommendation(isSearch, seed_type, seed_uri) {
     return null;
 }
 ```
+
+***
+
+- **Prototypen en uitwerken** -> Ik kreeg het volgende van Vivanne te horen: "De website stuurt nu te veel request naar de API, zou je dit kunnen verbeteren?". En het klopte wat ze zei, de code voor het halen van recommendations uit de Spotify API was niet geoptimaliseerd. Hier heb ik het volgende aan veranderd:
+  - Persoonlijke TopTracks cachen met een expiration time van 1 uur
+  - Recommendations opvragen in grote batches ipv, per 1 of 2.
+  - De goed recommended tracks opslaan in de req.session voor makkelijke toegang en persistence.
+
+TopTracks cache:
+```
+async function getTopTracks(req) {
+    const cacheTimeTillExpiration = 60 * 60 * 1000; // 1 hour in milliseconds
+
+    // Check if top tracks are in the session and not expired
+    if (req.session.topTracks && new Date() < new Date(req.session.topTracksExpiry)) {
+        return req.session.topTracks;
+    }
+
+    // Fetch top tracks from Spotify API
+    const topTracks = (await fetchWebApi(
+        req,
+        'v1/me/top/tracks?time_range=short_term&limit=5', 'GET'
+    )).items;
+
+    // Store top tracks and expiry time in session
+    req.session.topTracks = topTracks;
+    req.session.topTracksExpiry = new Date(new Date().getTime() + cacheTimeTillExpiration);
+
+    return topTracks;
+}
+```
+
+recommendations functie aanpassing:
+```
+async function getRecommendations(req, seed_type, seed_uri) {
+    try {
+        const maxBatchAmount = 20
+        const minBatchAmount = 10
+    
+        let approvedRecommendations = []
+    
+        console.log('Fetching initial recommendations...')
+        while (approvedRecommendations.length < minBatchAmount) {
+            console.log('approvedRecommendations lentgh:', approvedRecommendations.length)
+            const recommendations = (
+                await fetchWebApi(
+                    req,
+                    `v1/recommendations?limit=${maxBatchAmount}&${seed_type}=${seed_uri.join(',')}`,
+                    'GET'
+                )
+            ).tracks
+    
+            console.log(`Received ${recommendations.length} recommendations`)
+    
+            const filteredRecommendations = await filterRecommendations(req, recommendations)
+            approvedRecommendations.push(...filteredRecommendations)
+    
+        }
+    
+        // Put the approved recommendations in the session
+        req.session.recommendationTracks = approvedRecommendations
+        console.log('Initial recommendations fetched:', approvedRecommendations.length)
+    
+    } catch (error) {
+        console.error('Error getting recommendations:', error)
+    }
+}
+```
+
+recommendations routes aanpassing:
+```
+app.get('/recommendations', async (req, res) => {
+    try {
+        const recommendationsAmount = 2
+        const seed_type = 'seed_tracks'
+        const topTracks = await getTopTracks(req)
+        const seed_uri = topTracks.map((track) => track.id)
+
+        await getRecommendations(req, seed_type, seed_uri)
+
+        // Get first 2 recommendations and remove them from the session
+        const recommendedTracks = req.session.recommendationTracks.slice(0, recommendationsAmount)
+        req.session.recommendationTracks = req.session.recommendationTracks.slice(recommendationsAmount)
+
+        // Debugging
+        console.log('length:', req.session.recommendationTracks.length)
+        console.log('showing recommended tracks:', recommendedTracks.map(track => track.name))
+
+        // Render page with recommendations
+        res.render('pages/verkennen', { tracks: recommendedTracks, user: req.session.user })
+    } catch (error) {
+        console.error('Error fetching recommendations:', error)
+        res.status(500).json({ error: 'An error occurred while fetching recommendations.' })
+    }
+})
+
+app.get('/new-recommendation', async (req, res) => {
+    try {
+        const seed_type = 'seed_tracks'
+        const topTracks = await getTopTracks(req)
+        const seed_uri = topTracks.map((track) => track.id)
+
+        // Fetch new recommendations if there are less than 5 left in the session batch
+        if (req.session.recommendationTracks.length < 5) {
+            await getRecommendations(req, seed_type, seed_uri)
+        }
+        
+        // Get the first recommendation from the session and remove it from the session
+        const newRecommendation = req.session.recommendationTracks.shift()
+        console.log('recommendationTracks length:', req.session.recommendationTracks.length)
+
+        // Send the new recommendation to the frontend
+        res.json({ recommendation: newRecommendation })
+    } catch (error) {
+        console.error('Error fetching new recommendation:', error)
+        res.status(500).json({ error: 'An error occurred while fetching a new recommendation.' })
+    }
+})
+```
+
+Wat er nu gebeurt, is dat we eerst 20 recommendations opvragen van de API, vervolgens in een while loop kijken we of de approvedRecommendations (die gefiltered zijn) groter is dan minBatchAmount (=10). Zo ja dan worden ze gestopt in req.session.recommendationTracks. \
+Vervolgens kan je swipen op de nummers en dan wordt er steeds uit deze array een nummer gehaald en naar de pagina gestuurd, wanneer de lengte van de req.session.recommendationTracks < 5, wordt er weer een nieuwe batch opgevraagd. Hiermee verminderen we het aantal request naar de API enorm!
 
 # Technisch onderzoek
 ## Spotify API OAuth (& Endpoints)
