@@ -1,23 +1,19 @@
 # _Welkom_ bij mijn Wiki :)
 
-# Verslag per week
+
 ## Week 3
-### Wat heb ik deze week gedaan per competentie?
-Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
+Deze week hebben we vrij weinig gedaan, omdat we nog aan het orienteren waren wat we wilden doen. We waren toen in week 3 ook niet met het hele team aanwezig en hebben gewacht tot we met iedereen konden beginnen met het ontwerpen. 
+Deze week was dus les volgen en de benodigde dingen die we in de les moesten doen uitwerken, daarnaast dus ook de repository aangemaakt. 
 
-### Welke hulpvragen heb ik?
-Welke dingen zijn nog niet duidelijk of moeilijk, waarbij kun je hulp gebruiken?
-
-### Welke feedbackvragen heb ik?
-Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je teamgenoten en/of docenten wilt stellen
-
-### Welke feedback heb ik ontvangen?
-Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
 
 ## Week 4
-_Herhaal deze structuur voor elke projectweek_
+Deze week zijn we begonnen met de naam en ontwerp te bedenken. Voor Orienteren & Begrijpen en Samen ontwerpen heb ik dus deze week met mijn team een moodboard gemaakt om te kijken hoe een muziek app er uit ziet en wat wij er van willen gebruiken, met de juiste kleuren. Daarna hebben we lang nagedacht over hoe we het willen noemen en kwamen uiteindelijk door een woordenboek bij ##### **Juke.** wat dus afstamt van een jukebox met een platenspeler. 
 
-### Wat heb ik deze week gedaan per competentie?
+<img width="500" alt="Screenshot 2024-06-13 at 16 48 45" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/ee7f158f-a4b9-4908-85c9-d2a6cdc0cabf">
+<img width="500" alt="Screenshot 2024-06-13 at 16 48 57" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/8ef8d60e-a3af-4767-a6ba-1977795cbbc4">
+<img width="500" alt="Screenshot 2024-06-13 at 16 49 06" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/191d9230-df36-4236-b4f3-6f7dc6c15f67">
+
+
 ### Orienteren & Begrijpen:
 Ik heb Onderzoek gedaan naar bestaande muziek apps om met mijn team tot een idee te komen, waar we dus de naam, de kleuren en de uiteindelijke stijlblad hebben gemaakt.
 
