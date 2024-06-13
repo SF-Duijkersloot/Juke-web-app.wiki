@@ -136,12 +136,25 @@ Nu zou ik alleen nog de "get recommendations" knop op de searchResults pagina mo
 **searchRecommendations**
 Ik heb het voor elkaar gekregen om te kunnen swipen gebaseerd op een searchResult. Maar tot nu toe alleen voor een nummer. En niet een artiest. Dit zou moeten werken maar hij doet het niet. Ik snap ook niet goed waarom hij het niet doet.
 
-update: Ik heb Sep zijn hulp gevraagd en die heeft wat aanpassingen gemaakt in de code gebaseerd op de code die ik al had geschreven. Van een <a> tag heeft hij een form method: get. gemaakt, en de benodigde aanpassingen in de server.js gemaakt. 
+<img width="425" alt="image" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/58852113/a126c74c-74cb-4441-bbf9-939122935f3b">
+
+<img width="471" alt="image" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/58852113/17d52152-673a-4b3c-8368-e8ac23a6d9d2">
+
+
+update: Ik heb Sep zijn hulp gevraagd en die heeft wat aanpassingen gemaakt in de code gebaseerd op de code die ik al had geschreven. Van een <a> tag heeft hij een form method: get. gemaakt, en de benodigde aanpassingen in de server.js en handleSwiping.js gemaakt. 
+Zie sep zijn WIKI voor alle aanpassingen.
 
 ## Week 8
 
+Deze week heb ik de hele profiel pagina werkend gekregen.
+
+<img width="261" alt="image" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/58852113/d56de35b-397d-47fc-83c0-82940b7e5800">
+
+<img width="324" alt="image" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/58852113/22b23697-443a-49ed-97ff-0e0e7ec47576">
+
+
 # Technisch onderzoek
-## Naam onderwerp
+## Genres
 Beschrijf het volgende:
 * Welk technisch onderwerp heb je onderzocht?
 * Welke bronnen heb je geraadpleegd?
