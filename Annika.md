@@ -148,7 +148,7 @@ Dit is de css code die ik ervoor heb gebruikt.
 
 <img width="500" alt="Screenshot 2024-06-10 at 13 32 50" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/4deb0de5-4804-473d-84e6-8f086b686458">
 
-Mijn vragen van week 7 zijn:
+### Mijn vragen van week 7 zijn:
 > moet er nog een hart icoon komen of houden we disliked en liked text op activiteit?
 > - ja, en er moet duidelijk te zien zijn dat het gefavoriet is en nog onzeker hoe we dat willen doen
 
@@ -187,10 +187,6 @@ Beschrijf het volgende:
 * Wat heb je geleerd over het onderwerp, welke conclusies heb je getrokken?
 * Welke alternatieve oplossingen heb je onderzocht? Denk bv aan verschillende libraries of modules, frontend of backend oplossingen, verschillende manieren om je data te organiseren etc.
 * Welke oplossing heb je gekozen en waarom?
-
-## Naam onderwerp
-## Naam onderwerp
-_Vul naar behoefte aan met meer onderwerpen_
 
 # Evaluatie
 Beschrijf het volgende:
