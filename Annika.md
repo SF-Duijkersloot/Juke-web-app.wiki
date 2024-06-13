@@ -131,7 +131,7 @@ Dit is een heel belangrijk onderdeel voor de responsiveness en heb gebruik gemaa
 <img height="400" alt="Screenshot 2024-06-10 at 13 14 30" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/fae56434-fb9e-42c1-a152-842b2ac19347">
 <img height="400" alt="Screenshot 2024-06-10 at 13 14 47" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/99bb3e18-14a0-44b9-9dc5-584249651b25">
 
-<img height="200" alt="Screenshot 2024-06-10 at 13 15 18" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/dedc6b27-47e6-45f2-ad11-4561006280f5">
+<img height="400" alt="Screenshot 2024-06-10 at 13 15 18" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/dedc6b27-47e6-45f2-ad11-4561006280f5">
 
 Dit is de css code die ik ervoor heb gebruikt. 
 
