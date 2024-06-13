@@ -99,38 +99,83 @@ Als laatst wou ik deze week ook nog listJs gebruiken voor de genre pagina omdat 
 
 Dit had ik nog eens nagevraagd aan Ivo en die zei inderdaad dat npm install niet nodig is.
   
-bron:
+bronnen:
 - https://listjs.com/
 - https://codepen.io/shooft/pen/PodJmzy  
 - https://chatgpt.com/
 
-- **Samen ontwerpen** ->
+
 ### Welke feedbackvragen heb ik?
 Aan Vivanne: Hebben we een zoekknop nodig bij de searchbar?
 - Ja dat is wel zo handig voor een betere User Interface.
 - Voor de list.js Genre is het niet nodig aangezien je toch al direct resultaat ziet wanneer er ingetypt wordt.
 
 
-
-
 ## Week 8
+In de laatste week heb ik nog veel stappen gemaakt en nieuwe dingen geleerd! Ook was er een besluit gemaakt dat het swipen op genre niet mogelijk was en dus hebben we nagedacht en besloten om mijn listjs deel naar de liked/disliked pagina te verplaatsen.
+
+- **Samen ontwerpen** -> Deze week hadden we de keuze gemaakt dat de setting eigenlijk niet hoefde aangezien we de bio weg lieten en daarnaast toch alleen maar de darkmode knop hadden. Dus we hebben toen samen besloten dat we de darkmode alleen op basis van systeem voorkeuren zouden doen en de settings knop naar een uitlog knop veranderde aangezien wij die nog miste. 
+
+Ook was ik tijdens het bezig zijn met het maken van de darkmode tegen veel visuele problemen aangelopen waarna ik heb geappt met Annika wat bij sommige items beter was. Dit hebben wij de les daarna ook nog mondiaal gedaan.
+
+![image 81](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/4c953246-1af1-48bd-9c9b-78011f1253e5)
 
 
+- **Prototypen & uitwerken** -> Ik heb mij deze week bezig gehouden met de Counter-animatie, Darkmode, Liked-pagina listjs en het finetune van de laatste dingen.
+
+- Code counter animatie:
+
+![image 57](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/9a0c00a9-d57f-4c74-938d-e9853957bfc4)
+
+![image 58](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/1df0c734-f94a-417f-9526-b015c73d343f)
+
+gebruikte bron hiervoor: https://codepen.io/JoostLocher/pen/rNgGqBr
+
+- Listjs op liked pagina hoefde ik alleen listArtiest toe te voegen:
+
+![image 63](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/3090712b-5edb-49f9-9994-545a1c1af554)
+
+![image 22](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/29b9f217-3e7c-4e6e-8714-24644ea7c029)
 
 
+Uiteindelijk resultaat:
+
+![image 82](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/9e6c7491-76f7-4cf3-a79a-a177a6fdcce3)
 
 
-### Wat heb ik deze week gedaan per competentie?
-Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
+- Darkmode was in het begin vrij makkelijk aangezien we al gebruik maakten van de kleur in var() op te slaan. Alleen moest dit op sommige plekken weer aangepast omdat het soms niet meer leesbaar werd of de aandacht weg trok van de belangrijke acties. Ook pakte hij de icons niet mee en moest die ik ook nog aanpassen.
 
-### Welke hulpvragen heb ik?
-Welke dingen zijn nog niet duidelijk of moeilijk, waarbij kun je hulp gebruiken?
+bronnen:
+-https://dev.to/whitep4nth3r/light-and-dark-mode-in-just-14-lines-of-css-424e
+-https://web.dev/articles/light-dark
+
+Code:
+
+![image 64](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/e5f26acc-bd0c-4df4-9fec-41ed3f997b07)
+
+![image 65](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/dd8d6c33-0fc5-4614-a246-7555c4110c1d)
+
+Voor de desktop versie zag de nav er niet uit en was de volgende code nodig met @media query's.
+
+![image 78](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/435655f0-382d-4d5c-82cb-5ace91a2b0b7)
+
+![image 66](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/92452313-e091-4ad7-846d-c1602d4706c3)
+
+![image 75](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/ec10fa2f-8952-4b47-b454-bdb718a6bfbe)
+
+andere element aanpassingen:
+
+![image](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/bee7ecea-e984-4054-bf0f-19f67a90ac82)
+
+![image](https://github.com/SF-Duijkersloot/Juke-web-app/assets/143999972/c001459e-1189-4645-aea7-b610d68250e7)
+
 
 ### Welke feedbackvragen heb ik?
-Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je teamgenoten en/of docenten wilt stellen
+Wat voorn animatie zou ik allemaal nog kunnen toevoegen?
+- Vivanne: Je kan de statiestiken van swipes, liket en disliket met een counter op laten tellen/animeren. (ze liet een voorbeeld zien van website van haar werk.)
 
-### Welke feedback heb ik ontvangen?
-Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
+willen we de settings een apparte pagina?
+- Nee want eigenlijk 
 
 
 
