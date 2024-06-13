@@ -34,7 +34,54 @@ _Herhaal deze structuur voor elke projectweek_
 
 ### Wat heb ik deze week gedaan per competentie?
 > Prototypen en uitwerken: MongoDB aangemaakt! (als oefening)
-> Samen ontwerpen / Oriënteren en begrijpen: Ik heb samen met Sep de User Requirement list opgesteld. Om daaruit prioriteiten te stellen hebben we de MoSCoW methode toegepast op de lijst.
+> Samen ontwerpen / Oriënteren en begrijpen: Ik heb samen met Sep de User Requirement list opgesteld. Om daaruit prioriteiten te stellen hebben we de MoSCoW methode toegepast op de lijst. (zie hieronder)
+
+**User requirement list:**
+
+M -> Must have
+
+S -> Should have
+
+C -> Could have
+
+W -> Won't have
+
+Aanmeldings- en Gebruikersbeheer
+
+(M) Gebruikers moeten zich kunnen aanmelden met hun Spotify-account.
+(M) Gebruikers moeten hun profiel kunnen bekijken.
+(M) Gebruikers moeten zich kunnen afmelden van de web-app.
+Muziekaanbevelingen
+
+(M) Aanbevelingen op Basis van Luistergeschiedenis: De web-app moet aanbevelingen doen op basis van de recente luistergeschiedenis van de gebruiker op Spotify.
+(M) Aanbevelingen op Basis van persoonlijke top Nummers: De web-app moet aanbevelingen doen op basis van de top nummers van de gebruiker op Spotify.
+(C) Populaire Aanbevelingen: De web-app moet populaire nummers aanbevelen die veel worden beluisterd door andere gebruikers met vergelijkbare smaak.
+Interactie met Aanbevelingen
+
+(M) Swipe Functie: Gebruikers moeten nummers naar rechts kunnen swipen als ze het nummer leuk vinden en naar links kunnen swipen als ze het nummer niet leuk vinden.
+(M) Nummer Opslaan: Gebruikers moeten de optie hebben om een nummer dat ze leuk vinden op te slaan in een Spotify-afspeellijst.
+(M) Nummer Overslaan: Gebruikers moeten de optie hebben om een nummer over te slaan als ze het niet leuk vinden.
+Gebruikerservaring
+
+(S) Zoekfunctie: Gebruikers moeten handmatig naar nummers of artiesten kunnen zoeken binnen de web-app.
+(M) Afspelen van Fragmenten: Gebruikers moeten een fragment van elk aanbevolen nummer kunnen beluisteren voordat ze besluiten het leuk te vinden of over te slaan.
+Feedback en Optimalisatie
+
+(W) Feedback Functie: Gebruikers moeten feedback kunnen geven over de nauwkeurigheid van de aanbevelingen.
+(C) Voorkeuren Instellen: Gebruikers moeten hun muziekvoorkeuren kunnen instellen of aanpassen voor betere aanbevelingen.
+Integratie met Spotify
+
+(S) Synchronisatie met Spotify: De web-app moet naadloos synchroniseren met de Spotify-bibliotheek van de gebruiker.
+(C) Afspelen op Spotify: Gebruikers moeten de mogelijkheid hebben om een aanbevolen nummer direct af te spelen op Spotify.
+(C) Afspeellijsten Beheren: Gebruikers moeten hun Spotify-afspeellijsten kunnen beheren binnen de web-app.
+Beveiliging en Privacy
+
+(S) Gegevensbescherming: De web-app moet voldoen aan de GDPR en andere relevante regelgeving omtrent gegevensbescherming.
+(S) Privacy Instellingen: Gebruikers moeten hun privacy-instellingen kunnen beheren, zoals welke gegevens worden gedeeld en hoe hun gegevens worden gebruikt.
+Ondersteuning en Hulp
+
+(C) Helpsectie: De web-app moet een helpsectie bevatten waar gebruikers antwoorden kunnen vinden op veelgestelde vragen.
+(C) Contact Ondersteuning: Gebruikers moeten contact kunnen opnemen met de ondersteuningsteam voor hulp en technische ondersteuning.
 
 ### Welke hulpvragen heb ik?
 > Wat is MongoDB precies. Database?
@@ -70,6 +117,8 @@ Terwijl Sep bezig was met dat te fixen ben ik verder gegaan met een playPreview 
 <img width="736" alt="Scherm­afbeelding 2024-06-13 om 20 11 45" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/58852113/59023801-78e4-4f75-af02-41f6defb3183">
 
 Na deze code te hebben geschreven en het werkte kwam ik erachter dat niet elk nummer een preview heeft. Ik heb voorgesteld aan sep om dat ergens eruit te filteren. Vervolgens heeft Sep de filterRecommendations functie geschreven in de server.js.
+<img width="230" alt="image" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/58852113/31bc1d44-13c1-4909-91d5-0082fdd4969c">
+
 
 Searchbar op de zoek.ejs: 
 Aan het eind van de week ben ik ook nog begonnen aan de searchResults en zoek pagina. Allereerst heb ik bij verkennen een zoekbalk erin gecodeerd. We hebben er voor besloten om dit niet met list.js te doen, maar via de backend. List.js hebben we uiteindelijk wel op andere plekken nog toe kunnen passen (Joost zijn code). 
@@ -84,8 +133,6 @@ Searchresults.ejs:
 
 Nu zou ik alleen nog de "get recommendations" knop op de searchResults pagina moeten laten werken door de track.id mee te geven in de parameter.
 
-
-> **Oriënteren en begrijpen**: We hebben deze week gespard over ons concept en schermen flow, zodat iedereen op een lijn zat met welke pagina's we zouden gaan maken en wisten wat wel en niet mogelijk was met de app. Bijvoorbeeld muziek swipen gebaseerd op genre. We hebben dus de keuze gemaakt om alleen te kunnen swipen op tracks en artiesten.
 
 ### Welke feedbackvragen heb ik?
 
