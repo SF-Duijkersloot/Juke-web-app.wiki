@@ -98,6 +98,7 @@ Zoals je hierboven kan zien, heb ik deze week de aanmeldpagina veranderd doormid
 
 >  is de aanmeld pagina nu zo goed? 
 > - ja team is heel tevreden over hoe het er nu uit ziet!
+
 >  willen we de button nu zwart of orange?
 > - om meer aandacht te trekken voor de connect button is juke. logo nu zwart en de button orange!
 
