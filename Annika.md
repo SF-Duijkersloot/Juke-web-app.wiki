@@ -74,13 +74,10 @@ Deze week heb ik me gefocust op de navigatie. Joost heeft onderzoek gedaan naar 
 
 Dit is een link naar mijn openbare chat geschiedenis met chatGPT hoe de animatie werkt etc. Daarna vroeg ik wel een ander onderdeel over de swipe pagina. 
 https://chatgpt.com/share/d7ad8eef-dae0-43ee-a875-06ac4fed1530
+Zo ziet het er nu uit: 
 
-
-### orienteren
-Ik heb deze week onderzoek gedaan naar de navigatie. Ik heb vooral gekeken naar mijn vorige project bij FED met de hamburger menu en die deels overgenomen, maar omdat het wel de standaard menu was en dit weer totaal andere heb ik daarnaast ChatGPT gevraagd of die mij kon helpen. 
-
-<img width="300" alt="Screenshot 2024-06-02 at 20 31 54" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/709ae071-0471-45ad-8b1b-a14f33029251">
-<img width="300" alt="Screenshot 2024-06-02 at 20 32 10" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/081d3b21-5b6f-4978-a446-992812394fe2">
+<img height="400" alt="Screenshot 2024-06-02 at 20 31 54" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/709ae071-0471-45ad-8b1b-a14f33029251">
+<img height="400" alt="Screenshot 2024-06-02 at 20 32 10" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/081d3b21-5b6f-4978-a446-992812394fe2">
 
 ### Conceptualiseren 
 Met de aanmeld pagina heb ik goed onderzocht hoe ik de belangrijkste dingen goed kon highlighten en wat secondair was. 
