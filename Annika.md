@@ -89,12 +89,10 @@ Om echt de aandacht te trekken heb ik een animatie in het logo toegevoegd wat ee
 <img height="300" alt="Screenshot 2024-06-02 at 20 39 35" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/8e497f58-50da-4a0f-a5e9-1020eb62fe1e">
 <img height="300" alt="Screenshot 2024-06-02 at 20 48 38" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/c5cdceb6-496e-49c6-9d8a-f52978ac5cc8">
 
-### Prototype
+Zoals je hierboven kan zien, heb ik deze week de aanmeldpagina veranderd doormiddel van het feedback van vorige week en dus alleen de button 'verbind met spotify' gemaakt met pagina opvulling en een animatie op de platenspeler in de footer. Deze pagina heb ik meteen ook responsive gemaakt, waarbij de navigatie nu aan de linkerkant staat zoals een dashboard en dus alles kan zien. Dit is geinspireerd door Spotify. 
 
-Ik heb deze week aanmeldpagina veranderd naar het begin scherm zonder formulier en alleen een button met 'verbind met spotify' en die ook meteen responsive gemaakt (zie fotos bij conceptualiseren) en ook de swipe pagina meteen afgemaakt. 
-
-<img width="300" alt="Screenshot 2024-06-02 at 20 55 04" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/79492e58-1e31-4ce2-8041-a0ec7734bd0a">
-<img width="1000" alt="Screenshot 2024-06-02 at 20 54 37" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/b239cd20-c974-41c8-b44d-a2da88b9cc2e">
+<img height="300" alt="Screenshot 2024-06-02 at 20 55 04" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/79492e58-1e31-4ce2-8041-a0ec7734bd0a">
+<img height="300" alt="Screenshot 2024-06-02 at 20 54 37" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/b239cd20-c974-41c8-b44d-a2da88b9cc2e">
 
 
 ### Vragen
