@@ -61,6 +61,7 @@ Samen met Joost heb ik ook voor gekozen om deze navigatie te gebruiken, omdat we
 Dit is hem geworden:
 
 <img height="200" alt="Screenshot 2024-06-13 at 17 24 31" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/4fe44037-9a2b-4b71-9ebf-62d5606ee5f8">
+
 Dit was de andere optie:
 
 <img height="200" alt="Screenshot 2024-06-13 at 17 24 43" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/c3ec61ee-d673-4812-9901-71e528404ba5">
