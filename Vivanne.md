@@ -180,11 +180,3 @@ Op de profiel pagina stond eerst de activiteit zonder dat je er iets mee kon, na
 Bron: https://developer.spotify.com/documentation/web-api
 
 ik heb onderzoek gedaan naar de verschillende manieren om te swipen. Op basis van zoekresultaten, artiesten, tracks en je toptracks. Het enige probleem was dat we eigenlijk genres er ook in wilde verwerken. Nou was ik daar al twijfelachtig over vanwege het nut: op een genre swipen leek me wat te algemeen, en hetzelfde zou je bereiken als je zou swipen gebaseerd op een artiest(die dan een bepaald genre gevoel zou hebben). Maar na wat onderzoek gedaan te hebben kwam ik er ook achter dat je niet kon swipen genre. Vanuit de API stond er alleen bij een artiest een genre aangegeven. Niet bij tracks. Dit zou dus net te moeilijk worden. Wel wilden we heel graag ergens je topgenres aangeven. Toen heb ik er samen met Annika en Joost voor gekozen om dit alleen op de profiel pagina te doen. En niet op de zoekpagina, net als topartiesten en top nummers (die dus wel worden getoond op de zoekpagina). Het ophalen van topgenres zou ik dan via de topartiesten moeten vinden. Waaraan dus genres staan gekoppeld vanuit de API.
-
-
-# Evaluatie
-Beschrijf het volgende:
-* Op welke manieren heb je je prototype geevalueerd? Benoem gebruikte [CMD methods](https://cmdmethods.nl/)
-* Beschrijf de aanpak van je test / evaluatie
-* Beschrijf de resultaten van je test / evaluatie
-* Hoe ga je deze resultaten gebruiken om je prototype verder te verbeteren?
