@@ -116,7 +116,15 @@ Hieronder is onze user requirement list te zien, de verschillende requirements h
 # Wireframes en schermontwerpen
 Maak wireframes en schermontwerpen voor de verschillende pagina's in je interface. Het kan heel nuttig zijn om, voordat je gaat coderen, van de verschillende pagina's van je site een wireflow of flowchart te maken, zodat je een goed beeld krijgt hoe de gebruiker door je site heen navigeert en hoe de verschillende onderdelen van je site met elkaar samenhangen.
 
+### Lofi en MeFi schermen
 <img width="1192" alt="image" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/43574905/cdb199f2-3149-4aca-a1e6-728da45f5289">
+
+### Probeersel voor de inlog pagina styling
+<img width="1236" alt="image" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/43574905/7337d127-0cac-4af4-8bab-9e9cdae05862">
+
+
+### Een paar HiFi schermen
+<img width="1337" alt="image" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/43574905/232d722f-6e01-4717-b34e-95da3c557517">
 
 
 ## Moodboard
