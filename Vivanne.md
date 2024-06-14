@@ -15,6 +15,13 @@ _Herhaal deze structuur voor elke projectweek_
 ### Wat heb ik deze week gedaan per competentie?
 > **Verbeelden en conceptualiseren**: Ik heb onderzoek gedaan naar de Spotify API. En vanuit het perspectief van de gebruiker bepaald welke endpoints en requests we allemaal nodig gingen hebben. En daar een lijstje van gemaakt. Dit zal er voor zorgen dat we tijdens het bouwen makkelijker weten wat we wel en niet kunnen bouwen en linkjes naar de info ervan hebben. Op deze manier ben ik ook bekender geworden met de termen uit de api.
 
+> Ook hebben we wat schetsen gemaakt om duidelijker te krijgen hoe we het menu eruit wilde laten zien, en hoe het swipen eruit zou zien. Zie bijlage hieronder. 
+
+<img width="128" alt="image" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/58852113/6681e6e2-6331-4a9b-b595-36b2f874ea3a">
+
+<img width="128" alt="image" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/58852113/14d8267d-784c-43a3-8ab5-26a3435b0bcb">
+
+
 > **Oriënteren en begrijpen**: We hebben deze week gespard over ons concept en schermen flow, zodat iedereen op een lijn zat met welke pagina's we zouden gaan maken en wisten wat wel en niet mogelijk was met de app. Bijvoorbeeld muziek swipen gebaseerd op genre. We hebben dus de keuze gemaakt om alleen te kunnen swipen op tracks en artiesten.
 
 ### Welke feedbackvragen heb ik?
