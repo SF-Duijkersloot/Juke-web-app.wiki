@@ -176,21 +176,3 @@ En hebben we de navigatie er zo uitlaten zien:
 Later zat ik me te bedenken dat ik het helemaal niet zo mooi vond en niet op een navigatie vond, waardoor ik dus met Joost het overlegd om het een donkere grijs/ lichtere zwart te geven zoals dit:
 
 <img width="800" alt="Screenshot 2024-06-13 at 19 39 19" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/144127346/eaaf0210-c669-4dd3-99d0-2c6b16b201f8">
-
- 
-
-
-
-Beschrijf het volgende:
-* Welk technisch onderwerp heb je onderzocht?
-* Welke bronnen heb je geraadpleegd?
-* Wat heb je geleerd over het onderwerp, welke conclusies heb je getrokken?
-* Welke alternatieve oplossingen heb je onderzocht? Denk bv aan verschillende libraries of modules, frontend of backend oplossingen, verschillende manieren om je data te organiseren etc.
-* Welke oplossing heb je gekozen en waarom?
-
-# Evaluatie
-Beschrijf het volgende:
-* Op welke manieren heb je je prototype geevalueerd? Benoem gebruikte [CMD methods](https://cmdmethods.nl/)
-* Beschrijf de aanpak van je test / evaluatie
-* Beschrijf de resultaten van je test / evaluatie
-* Hoe ga je deze resultaten gebruiken om je prototype verder te verbeteren?
