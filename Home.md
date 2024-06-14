@@ -1,10 +1,9 @@
-Welkom welkom 
-
-bij de 4 biggetjes...
+## Welkom welkom 
+## bij de 4 biggetjes...
 
 Hallo allemaal leuk dat je dit leest. 
 
-Onze website heet **JUKE. ** en is een muziek matching website speciaal voor jou.
+Onze website heet ** JUKE. ** en is een muziek matching website speciaal voor jou.
 
 een speciale sneakpeak voor jou:
 
