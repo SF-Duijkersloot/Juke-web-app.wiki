@@ -177,24 +177,3 @@ Wat voorn animatie zou ik allemaal nog kunnen toevoegen?
 willen we de settings een apparte pagina?
 - Nee want eigenlijk 
 
-
-
-# Technisch onderzoek
-## Naam onderwerp
-Beschrijf het volgende:
-* Welk technisch onderwerp heb je onderzocht?
-* Welke bronnen heb je geraadpleegd?
-* Wat heb je geleerd over het onderwerp, welke conclusies heb je getrokken?
-* Welke alternatieve oplossingen heb je onderzocht? Denk bv aan verschillende libraries of modules, frontend of backend oplossingen, verschillende manieren om je data te organiseren etc.
-* Welke oplossing heb je gekozen en waarom?
-
-## Naam onderwerp
-## Naam onderwerp
-_Vul naar behoefte aan met meer onderwerpen_
-
-# Evaluatie
-Beschrijf het volgende:
-* Op welke manieren heb je je prototype geevalueerd? Benoem gebruikte [CMD methods](https://cmdmethods.nl/)
-* Beschrijf de aanpak van je test / evaluatie
-* Beschrijf de resultaten van je test / evaluatie
-* Hoe ga je deze resultaten gebruiken om je prototype verder te verbeteren?
