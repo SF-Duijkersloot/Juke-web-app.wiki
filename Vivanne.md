@@ -147,6 +147,17 @@ Zie sep zijn WIKI voor alle aanpassingen.
 ## Week 8
 
 Deze week heb ik de hele profiel pagina werkend gekregen.
+Code die ik heb geschreven:
+> Opvragen top genres
+> opvragen Liked en disliked vanuit de database
+> het unliken en liken van nummers (en ze laten overspringen naar de dislike of like pagina)
+
+topgenres: 
+
+<img width="1093" alt="Scherm­afbeelding 2024-06-14 om 10 39 18" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/58852113/05641387-7a0e-4e93-8b16-612bdd21e486">
+
+
+unliken:
 
 <img width="261" alt="image" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/58852113/d56de35b-397d-47fc-83c0-82940b7e5800">
 
