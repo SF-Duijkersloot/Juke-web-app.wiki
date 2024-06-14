@@ -159,6 +159,9 @@ topgenres:
 
 unliken:
 
+Op de profiel pagina stond eerst de activiteit zonder dat je er iets mee kon, naast het zien van de geswipte nummers. Toen zijn Annika Joost en ik ons af gaan vragen of we daar niet iets meer mee konden en het toch net iets makkelijker maken voor de gebruiker om zijn/haar ‘errors’ te herstellen. Uiteindelijk kwamen we op de conclusie om vanuit de activiteit de tracks alsnog te kunnen liken en disliken, in samenhang met de playlist in Spotify.
+
+
 <img width="261" alt="image" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/58852113/d56de35b-397d-47fc-83c0-82940b7e5800">
 
 <img width="324" alt="image" src="https://github.com/SF-Duijkersloot/Juke-web-app/assets/58852113/22b23697-443a-49ed-97ff-0e0e7ec47576">
